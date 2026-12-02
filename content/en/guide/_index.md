@@ -9,7 +9,7 @@ Your notes aren't locked in a database or a cloud service. They're ordinary `.md
 
 ![The main window in three-column layout: the sidebar with views, folders, and the calendar, the notes in the Projects folder, and the Garden Redesign note with a picture, a task list, and a tag](/assets/screenshots/01-main-window.webp)
 
-## Contentsas
+## Contents
 
 {{< cards section="/guide" cols=2 >}}
 

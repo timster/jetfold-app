@@ -1,3 +1,4 @@
+{{ define "main" }}
 {{- $section := .CurrentSection -}}
 {{- $chapters := slice $section | append $section.Pages.ByWeight -}}
 
@@ -35,3 +36,4 @@
     {{- end }}
   </article>
 </div>
+{{ end }}

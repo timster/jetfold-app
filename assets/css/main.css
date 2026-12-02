@@ -12,6 +12,7 @@
   --link: #1556c8;
   --on-jet: #ffffff;
   --key: #f2f4f9;
+  --shadow: rgba(20, 40, 90, 0.16);
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -25,6 +26,7 @@
     --link: #8db6ff;
     --on-jet: #071027;
     --key: #111f40;
+    --shadow: rgba(0, 0, 0, 0.45);
   }
 }
 
@@ -67,5 +69,11 @@
   & :where(:not(pre) > code) {
     @apply rounded-sm bg-key px-1 font-normal;
     &::before, &::after { content: none; }
+  }
+
+  /* Screenshots are centered, with a soft shadow that follows the window's rounded corners and transparent edges. */
+  & :where(img) {
+    margin-inline: auto;
+    filter: drop-shadow(0 8px 22px var(--shadow));
   }
 }

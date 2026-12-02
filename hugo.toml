@@ -7,7 +7,7 @@ defaultContentLanguageInSubdir = false
 
 [params]
   description = 'Jetfold, a native Mac app for folders of plain Markdown notes.'
-  images = ['assets/screenshots/01-main-window.png']
+  images = ['og-image.png']
   supportEmail = 'support@jetfold.app'
   appStoreURL = 'https://apps.apple.com/app/jetfold/id6822765270?pt=129616495&ct=app-website&mt=8'
 

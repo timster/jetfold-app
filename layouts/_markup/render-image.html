@@ -1,0 +1,22 @@
+{{- /* Screenshots are taken on a Retina screen, so they're shown at half their pixel size, which also stops the page jumping while they load. */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := .Destination -}}
+{{- $width := 0 -}}
+{{- $height := 0 -}}
+{{- if strings.HasPrefix $u.Path "/assets/" -}}
+  {{- $path := strings.TrimPrefix "/assets/" $u.Path -}}
+  {{- with resources.Get $path -}}
+    {{- $src = (. | fingerprint).RelPermalink -}}
+    {{- if strings.HasPrefix $path "screenshots/" -}}
+      {{- $width = div .Width 2 -}}
+      {{- $height = div .Height 2 -}}
+    {{- end -}}
+  {{- else -}}
+    {{- errorf "image %q not found in assets/ (%s)" $u.Path .Page.File.Path -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $src }}" alt="{{ .Text | plainify }}"
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- with $width }} width="{{ . }}"{{ end }}
+  {{- with $height }} height="{{ . }}"{{ end }}
+  {{- range $k, $v := .Attributes }} {{ $k }}="{{ $v }}"{{ end }} loading="lazy" decoding="async">
