@@ -14,7 +14,7 @@ Ansichten und Tags listen Notizen aus allen deinen Ordnern. Damit siehst du offe
 
 Klicke auf eine Zeile, um die Notiz an dieser Stelle zu öffnen. Drücke die **Leertaste**, um eine Aufgabe abzuhaken.
 
-Ein Datum an einer Aufgabe ist eine Frist. Ein Datum an jeder anderen Stelle ist ein Termin, der aus der Ansicht verschwindet, sobald der Tag vorbei ist. Siehe [Daten und die Agenda](finding.md#dates-and-the-agenda).
+Ein Datum an einer Aufgabe ist eine Frist. Ein Datum an jeder anderen Stelle ist ein Termin, der aus der Ansicht verschwindet, sobald der Tag vorbei ist. Siehe [Daten und die Agenda](finding#dates-and-the-agenda).
 
 ### Die Seitenleiste anordnen {#arranging-the-sidebar}
 
@@ -22,7 +22,7 @@ Ziehe Bereiche der Seitenleiste, um ihre Reihenfolge zu ändern.
 
 ## Eigene Ansichten {#your-own-views}
 
-Du kannst eigene Ansichten anlegen, etwa für Arbeitsaufgaben, die Termine dieser Woche oder die Notizen mit `status: active` im Front Matter. Wähle **Darstellung → Seitenleiste → Neue Ansicht …**, um Aufgaben, Termine oder Notizen zu listen, gefiltert nach Tag, Ordner, Titel, Text oder [Front Matter](formatting.md#properties).
+Du kannst eigene Ansichten anlegen, etwa für Arbeitsaufgaben, die Termine dieser Woche oder die Notizen mit `status: active` im Front Matter. Wähle **Darstellung → Seitenleiste → Neue Ansicht …**, um Aufgaben, Termine oder Notizen zu listen, gefiltert nach Tag, Ordner, Titel, Text oder [Front Matter](formatting#properties).
 
 ![Der Ansichtseditor mit Symbol, Name, der Wahl zwischen Aufgaben, Agenda und Notizen, Tag- und Ordner-Chips und einer Live-Vorschau der passenden Aufgaben](/assets/screenshots/60-view-editor.webp)
 
@@ -53,7 +53,7 @@ Filter schränken ein, was eine Ansicht listet. Eine Notiz oder Zeile muss alle 
 | `folder` | Notizen im Ordner und in Unterordnern | `"folder": ["Projects", "Areas"]` |
 | `title` | Notizen mit den Wörtern im Namen | `"title": "self review"` |
 | `text` | Zeilen oder Notizen mit den Wörtern | `"text": "invoice"` |
-| `property` | Notizen, deren [Front Matter](formatting.md#properties) einen der Werte enthält | `"property": { "status": ["active", "waiting"] }` |
+| `property` | Notizen, deren [Front Matter](formatting#properties) einen der Werte enthält | `"property": { "status": ["active", "waiting"] }` |
 | `within` | Aufgaben, die innerhalb dieser Zeit ab jetzt fällig sind, oder Termine in diesem Zeitraum | `"within": "2 weeks"` |
 | `allTags` | Notizen oder Zeilen mit jedem Tag aus `tag` statt nur einem | `"allTags": true` |
 | `done` | Auch abgehakte Aufgaben | `"done": true` |
@@ -63,7 +63,7 @@ Wenn Jetfold einen Teil der Datei nicht verwenden kann, erscheint in der Seitenl
 
 ## Tags in der Seitenleiste {#tags-in-the-sidebar}
 
-Deine [#Tags](finding.md#tags) werden in der Seitenleiste unter deinen Ordnern aufgelistet. Klicke auf einen Tag, um die Notizen aus allen Ordnern zu listen, die ihn verwenden.
+Deine [#Tags](finding#tags) werden in der Seitenleiste unter deinen Ordnern aufgelistet. Klicke auf einen Tag, um die Notizen aus allen Ordnern zu listen, die ihn verwenden.
 
 ![Die aufgeklappte Gruppe „Tags“ in der Seitenleiste mit Notizanzahl und einem verschachtelten Tag unter dem übergeordneten Tag](/assets/screenshots/06-tags.webp)
 

@@ -4,7 +4,7 @@ weight: 15
 description: Themes, fonts, and where things go
 ---
 
-Settings are saved in the notes folder of the open [workspace](getting-started.md#choosing-your-notes-folder), so they apply wherever you open that folder.
+Settings are saved in the notes folder of the open [workspace](getting-started#choosing-your-notes-folder), so they apply wherever you open that folder.
 
 ## Appearance
 
@@ -66,11 +66,11 @@ To give a workspace a custom theme, add a file called `theme.json` to the `.jetf
 
 ## Notes
 
-In the **Notes** settings, you can set the [daily note path](daily-notes-and-inbox.md#where-daily-notes-are-saved) and [daily template](daily-notes-and-inbox.md#a-template-for-daily-notes), the [templates folder](daily-notes-and-inbox.md#templates), the [inbox folder](daily-notes-and-inbox.md#the-inbox), and the [image path](images.md#where-images-are-saved).
+In the **Notes** settings, you can set the [daily note path](daily-notes-and-inbox#where-daily-notes-are-saved) and [daily template](daily-notes-and-inbox#a-template-for-daily-notes), the [templates folder](daily-notes-and-inbox#templates), the [inbox folder](daily-notes-and-inbox#the-inbox), and the [image path](images#where-images-are-saved).
 
 ### Find text in images and PDFs
 
-On by default. Text is recognized on your Mac. See [Text in images and PDFs](images.md#text-in-images-and-pdfs).
+On by default. Text is recognized on your Mac. See [Text in images and PDFs](images#text-in-images-and-pdfs).
 
 ### Deleted notes
 

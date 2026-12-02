@@ -59,7 +59,7 @@ Cuando una sección crece demasiado, selecciónala y elige **Nota → Extraer se
 
 ## Enlaces entrantes {#backlinks}
 
-La pestaña **Enlaces entrantes** de [Información de la nota](finding.md#note-info) (**ⓘ**, o ⌥⌘O) muestra las notas que enlazan con la nota actual, con el texto que rodea cada enlace.
+La pestaña **Enlaces entrantes** de [Información de la nota](finding#note-info) (**ⓘ**, o ⌥⌘O) muestra las notas que enlazan con la nota actual, con el texto que rodea cada enlace.
 
 ![Información de la nota en la pestaña Enlaces entrantes, con dos notas que enlazan y sus fragmentos de texto](/assets/screenshots/22-backlinks.webp)
 
@@ -69,4 +69,4 @@ Los enlaces de Markdown estándar también funcionan, como `[Jetfold](https://ex
 
 ## Enlaces desde fuera de Jetfold {#links-from-outside-jetfold}
 
-Elige **Nota → Copiar enlace** para copiar un enlace `jetfold://` que abre la nota desde otras apps. Consulta [Abrir Jetfold desde otras apps](url-scheme.md).
+Elige **Nota → Copiar enlace** para copiar un enlace `jetfold://` que abre la nota desde otras apps. Consulta [Abrir Jetfold desde otras apps](url-scheme).

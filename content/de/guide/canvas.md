@@ -43,10 +43,10 @@ Ziehe vom Punkt am Rand einer Karte zu einer anderen Karte, um die beiden zu ver
 
 ## Tasten auf einer Leinwand {#keys-on-a-canvas}
 
-Die Tasten findest du unter [Auf einer Leinwand](shortcuts.md#on-a-canvas).
+Die Tasten findest du unter [Auf einer Leinwand](shortcuts#on-a-canvas).
 
 Klicke mit der rechten Maustaste auf eine Karte für weitere Optionen, etwa **In Notiz umwandeln**, das aus einer Textkarte eine eigene Notiz macht.
 
 ## Leinwände und der Rest von Jetfold {#canvases-and-the-rest-of-jetfold}
 
-Du kannst eine Leinwand über den Text auf ihren Karten finden. Liegt eine Notiz auf einer Leinwand, erscheint die Leinwand in den Rückverweisen der Notiz, und wenn du die Notiz umbenennst, wird die Leinwand aktualisiert. Mit **Ablage → Exportieren** sicherst du eine Leinwand als PDF, PNG-Bild, Webseite oder Markdown (siehe [Exportieren](exporting.md#canvases)).
+Du kannst eine Leinwand über den Text auf ihren Karten finden. Liegt eine Notiz auf einer Leinwand, erscheint die Leinwand in den Rückverweisen der Notiz, und wenn du die Notiz umbenennst, wird die Leinwand aktualisiert. Mit **Ablage → Exportieren** sicherst du eine Leinwand als PDF, PNG-Bild, Webseite oder Markdown (siehe [Exportieren](exporting#canvases)).

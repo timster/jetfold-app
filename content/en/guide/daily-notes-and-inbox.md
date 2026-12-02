@@ -81,4 +81,4 @@ To start daily notes from a template, choose it in **Settings → Notes → Dail
 
 Select text in any app, right-click it, and choose **Services → New Jetfold Note with Selection**. Jetfold saves the text as a new note in your **inbox folder**.
 
-For capturing from scripts and Shortcuts, see [Opening Jetfold from Other Apps](url-scheme.md).
+For capturing from scripts and Shortcuts, see [Opening Jetfold from Other Apps](url-scheme).

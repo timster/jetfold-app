@@ -52,7 +52,7 @@ Si una nota cambia en el disco **mientras tienes cambios sin guardar**, Jetfold 
 
 ## Apariencia {#appearance}
 
-Jetfold usa la apariencia clara u oscura que tengas configurada en tu Mac. Elige otro tema en **Ajustes → Apariencia**. Consulta [Ajustes y temas](settings.md#appearance-and-theme).
+Jetfold usa la apariencia clara u oscura que tengas configurada en tu Mac. Elige otro tema en **Ajustes → Apariencia**. Consulta [Ajustes y temas](settings#appearance-and-theme).
 
 ## Idioma {#language}
 

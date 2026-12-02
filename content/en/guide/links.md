@@ -59,7 +59,7 @@ When a section gets too big, select it and choose **Note → Extract Selection t
 
 ## Backlinks
 
-The **Backlinks** tab in [Note Info](finding.md#note-info) (**ⓘ**, or ⌥⌘O) lists the notes that link to the current note, with the text around each link.
+The **Backlinks** tab in [Note Info](finding#note-info) (**ⓘ**, or ⌥⌘O) lists the notes that link to the current note, with the text around each link.
 
 ![Note Info on the Backlinks tab, listing two linking notes with snippets](/assets/screenshots/22-backlinks.webp)
 
@@ -69,4 +69,4 @@ Standard Markdown links also work, like `[Jetfold](https://example.com)`. Press 
 
 ## Links from outside Jetfold
 
-Choose **Note → Copy Link** to copy a `jetfold://` link that opens the note from other apps. See [Opening Jetfold from Other Apps](url-scheme.md).
+Choose **Note → Copy Link** to copy a `jetfold://` link that opens the note from other apps. See [Opening Jetfold from Other Apps](url-scheme).

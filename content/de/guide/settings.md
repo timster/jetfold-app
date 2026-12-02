@@ -4,7 +4,7 @@ weight: 15
 description: Themen, Schriften und wo was gespeichert wird
 ---
 
-Einstellungen werden im Notizordner des geöffneten [Arbeitsbereichs](getting-started.md#choosing-your-notes-folder) gesichert. Sie gelten also überall, wo du diesen Ordner öffnest.
+Einstellungen werden im Notizordner des geöffneten [Arbeitsbereichs](getting-started#choosing-your-notes-folder) gesichert. Sie gelten also überall, wo du diesen Ordner öffnest.
 
 ## Erscheinungsbild {#appearance}
 
@@ -66,11 +66,11 @@ Um einem Arbeitsbereich ein eigenes Thema zu geben, lege eine Datei namens `them
 
 ## Notizen {#notes}
 
-In den Einstellungen unter **Notizen** legst du den [Pfad der Tagesnotiz](daily-notes-and-inbox.md#where-daily-notes-are-saved) und die [Vorlage für Tagesnotizen](daily-notes-and-inbox.md#a-template-for-daily-notes), den [Vorlagenordner](daily-notes-and-inbox.md#templates), den [Eingangsordner](daily-notes-and-inbox.md#the-inbox) und den [Bildpfad](images.md#where-images-are-saved) fest.
+In den Einstellungen unter **Notizen** legst du den [Pfad der Tagesnotiz](daily-notes-and-inbox#where-daily-notes-are-saved) und die [Vorlage für Tagesnotizen](daily-notes-and-inbox#a-template-for-daily-notes), den [Vorlagenordner](daily-notes-and-inbox#templates), den [Eingangsordner](daily-notes-and-inbox#the-inbox) und den [Bildpfad](images#where-images-are-saved) fest.
 
 ### Text in Bildern und PDFs finden {#find-text-in-images-and-pdfs}
 
-Standardmäßig eingeschaltet. Der Text wird auf deinem Mac erkannt. Siehe [Text in Bildern und PDFs](images.md#text-in-images-and-pdfs).
+Standardmäßig eingeschaltet. Der Text wird auf deinem Mac erkannt. Siehe [Text in Bildern und PDFs](images#text-in-images-and-pdfs).
 
 ### Gelöschte Notizen {#deleted-notes}
 

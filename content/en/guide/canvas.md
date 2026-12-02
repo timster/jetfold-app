@@ -43,10 +43,10 @@ Drag from the dot on a card's edge to another card to connect them, or to empty 
 
 ## Keys on a canvas
 
-See [On a canvas](shortcuts.md#on-a-canvas) for the keys.
+See [On a canvas](shortcuts#on-a-canvas) for the keys.
 
 Right-click a card for more options, such as **Convert to Note**, which turns a text card into a separate note.
 
 ## Canvases and the rest of Jetfold
 
-You can search for a canvas by the text on the cards. If a note is on a canvas, the canvas is listed in the backlinks for the note, and renaming the note updates the canvas. Use **File → Export** to save a canvas as a PDF, a PNG image, a web page, or Markdown (see [Exporting](exporting.md#canvases)).
+You can search for a canvas by the text on the cards. If a note is on a canvas, the canvas is listed in the backlinks for the note, and renaming the note updates the canvas. Use **File → Export** to save a canvas as a PDF, a PNG image, a web page, or Markdown (see [Exporting](exporting#canvases)).

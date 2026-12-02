@@ -14,7 +14,7 @@ Views and tags list notes from all your folders. Use them to see open tasks and 
 
 Click a row to open the note at that line. Press **Space** to tick off a task.
 
-A date on a task is a deadline. A date anywhere else is an event, which disappears from the view once the day is over. See [Dates and the agenda](finding.md#dates-and-the-agenda).
+A date on a task is a deadline. A date anywhere else is an event, which disappears from the view once the day is over. See [Dates and the agenda](finding#dates-and-the-agenda).
 
 ### Arranging the sidebar
 
@@ -22,7 +22,7 @@ Drag sidebar sections to reorder them.
 
 ## Your own views
 
-You can make custom views, such as work tasks, the dates coming up this week, or the notes with `status: active` in their front matter. Choose **View → Sidebar → New View…** to list tasks, dates, or notes, filtered by tag, folder, title, text, or [front matter](formatting.md#properties).
+You can make custom views, such as work tasks, the dates coming up this week, or the notes with `status: active` in their front matter. Choose **View → Sidebar → New View…** to list tasks, dates, or notes, filtered by tag, folder, title, text, or [front matter](formatting#properties).
 
 ![The view editor with an icon, name, Tasks / Agenda / Notes choice, tag and folder chips, and a live preview of matching tasks](/assets/screenshots/60-view-editor.webp)
 
@@ -53,7 +53,7 @@ Filters limit what a view lists. A note or line has to match all the filters. A 
 | `folder` | Notes in the folder and subfolders | `"folder": ["Projects", "Areas"]` |
 | `title` | Notes with the words in their name | `"title": "self review"` |
 | `text` | Lines or notes with the words | `"text": "invoice"` |
-| `property` | Notes whose [front matter](formatting.md#properties) has one of the values | `"property": { "status": ["active", "waiting"] }` |
+| `property` | Notes whose [front matter](formatting#properties) has one of the values | `"property": { "status": ["active", "waiting"] }` |
 | `within` | Tasks due, or dates, within that time from now | `"within": "2 weeks"` |
 | `allTags` | Notes or lines that have every tag in `tag`, instead of just one | `"allTags": true` |
 | `done` | Ticked tasks too | `"done": true` |
@@ -63,7 +63,7 @@ If Jetfold can't use part of the file, a **views.json has problems** row appears
 
 ## Tags in the sidebar
 
-Your [#tags](finding.md#tags) are listed in the sidebar, under your folders. Click a tag to list the notes that use it, from all folders.
+Your [#tags](finding#tags) are listed in the sidebar, under your folders. Click a tag to list the notes that use it, from all folders.
 
 ![The expanded Tags group in the sidebar, with note counts and a nested tag opened under the parent tag](/assets/screenshots/06-tags.webp)
 

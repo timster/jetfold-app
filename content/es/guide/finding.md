@@ -35,7 +35,7 @@ Buscar en las notas busca en el texto completo de tus notas con rapidez, incluso
 
 ![Buscar en las notas con resultados para «load test» y fragmentos resaltados](/assets/screenshots/25-search.webp)
 
-La búsqueda también encuentra palabras en **imágenes y PDF escaneados**, así que puedes encontrar la foto de una pizarra por lo que hay escrito en ella. Consulta [Texto en imágenes](images.md#text-in-images-and-pdfs).
+La búsqueda también encuentra palabras en **imágenes y PDF escaneados**, así que puedes encontrar la foto de una pizarra por lo que hay escrito en ella. Consulta [Texto en imágenes](images#text-in-images-and-pdfs).
 
 ## Ir al encabezado (⇧⌘O) {#go-to-heading-o}
 
@@ -47,7 +47,7 @@ Ir al encabezado muestra los encabezados de la nota actual.
 
 Para etiquetar una nota, escribe `#` seguido de una palabra en cualquier parte de la nota: `#dinner`, `#project/atlas`. Las etiquetas se guardan como texto normal en tus notas.
 
-Tus etiquetas también aparecen en la barra lateral; consulta [Etiquetas en la barra lateral](views-and-tags.md#tags-in-the-sidebar).
+Tus etiquetas también aparecen en la barra lateral; consulta [Etiquetas en la barra lateral](views-and-tags#tags-in-the-sidebar).
 
 ## Fechas y la agenda {#dates-and-the-agenda}
 
@@ -71,14 +71,14 @@ No hace falta escribir la fecha completa. Escribe `@` y una palabra para ver las
 
 Jetfold escribe la fecha real en la nota, así que la fecha no cambia más adelante.
 
-**Ir → Agenda** (⌥⌘A) muestra las fechas de tus notas, con las atrasadas primero (consulta [Tareas y Agenda](views-and-tags.md#tasks-and-agenda)). Haz clic en una fecha de una nota para ver todo lo de ese día.
+**Ir → Agenda** (⌥⌘A) muestra las fechas de tus notas, con las atrasadas primero (consulta [Tareas y Agenda](views-and-tags#tasks-and-agenda)). Haz clic en una fecha de una nota para ver todo lo de ese día.
 
 - **En una tarea**, la fecha es una fecha límite: `- [ ] Send the invoice @2026-10-10` pasa a estar atrasada cuando ha pasado ese día.
 - **En cualquier otro lugar**, la fecha es un evento, como una reunión o un viaje.
 
 ## Tareas {#tasks}
 
-**Ir → Tareas** (⌥⌘L) muestra las tareas abiertas de todas tus notas, con las atrasadas primero y las que no tienen fecha al final (consulta [Tareas y Agenda](views-and-tags.md#tasks-and-agenda)).
+**Ir → Tareas** (⌥⌘L) muestra las tareas abiertas de todas tus notas, con las atrasadas primero y las que no tienen fecha al final (consulta [Tareas y Agenda](views-and-tags#tasks-and-agenda)).
 
 ## Atrás y adelante {#back-and-forward}
 
@@ -86,7 +86,7 @@ Jetfold escribe la fecha real en la nota, así que la fecha no cambia más adela
 
 ## Información de la nota {#note-info}
 
-Haz clic en **ⓘ** en la parte superior del editor, o pulsa **⌥⌘O**, para ver el número de palabras, el tiempo de lectura, un índice y los [enlaces entrantes](links.md#backlinks) de la nota actual.
+Haz clic en **ⓘ** en la parte superior del editor, o pulsa **⌥⌘O**, para ver el número de palabras, el tiempo de lectura, un índice y los [enlaces entrantes](links#backlinks) de la nota actual.
 
 ![Información de la nota en la pestaña Estadísticas, con el número de palabras, caracteres y párrafos, el tiempo de lectura y las fechas de creación y modificación](/assets/screenshots/30-note-info-stats.webp)
 

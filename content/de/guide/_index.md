@@ -20,4 +20,4 @@ Deine Notizen stecken nicht in einer Datenbank oder einem Cloud-Dienst fest. Es 
 - **Schalte aus, was du nicht brauchst.** Blende Aufgaben, die Agenda, Tags, den Kalender und deine Ansichten aus. Ist alles aus, siehst du nur deine Ordner, deine Notizen und den Editor.
 - **Alles ist nur einen Tastendruck entfernt.** Fast alle Aktionen findest du in den Menüs mit einem Kurzbefehl, und jede davon kannst du aus der Befehlspalette (⌘P) ausführen.
 
-[Bereit? Dann lass uns loslegen!](getting-started.md)
+[Bereit? Dann lass uns loslegen!](getting-started)

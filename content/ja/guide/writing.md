@@ -10,7 +10,7 @@ Jetfoldのエディタは**ライブプレビュー**のMarkdownエディタで�
 
 Jetfoldは入力した文字をそのまま保存するので、ほかのエディタ、git、同期サービスと安心して併用できます。
 
-各書式のMarkdown記法は、[書式](formatting.md)を参照してください。
+各書式のMarkdown記法は、[書式](formatting)を参照してください。
 
 ## フォーマットメニュー {#the-format-menu}
 
@@ -20,7 +20,7 @@ Jetfoldは入力した文字をそのまま保存するので、ほかのエデ�
 
 ## スラッシュメニュー {#the-slash-menu}
 
-行頭で`/`を入力すると、Markdownを覚えていなくても、見出し、リスト、コールアウト、表、ダイアグラム、日付、[テンプレート](daily-notes-and-inbox.md#templates)を挿入できます。
+行頭で`/`を入力すると、Markdownを覚えていなくても、見出し、リスト、コールアウト、表、ダイアグラム、日付、[テンプレート](daily-notes-and-inbox#templates)を挿入できます。
 
 ![「/」の下に開いたスラッシュメニュー。テキスト、リスト、コールアウト、ブロック、挿入、テンプレートに分かれています](/assets/screenshots/48-slash-menu.webp)
 
@@ -56,7 +56,7 @@ Webページ、メール、ワープロからコピーしたテキストをペ�
 
 ### マルチカーソル {#multiple-cursors}
 
-入力、削除、書式設定は、すべてのカーソル位置に適用されます。ショートカットは[選択と編集](shortcuts.md#selection-and-editing)を参照してください。
+入力、削除、書式設定は、すべてのカーソル位置に適用されます。ショートカットは[選択と編集](shortcuts#selection-and-editing)を参照してください。
 
 ## 検索と置換 {#find-and-replace}
 
@@ -64,7 +64,7 @@ Webページ、メール、ワープロからコピーしたテキストをペ�
 
 ![Pythonのコードブロック上の検索と置換バー。「row」に対して「2/5」と表示され、Aa、W、.*のオプションがあります](/assets/screenshots/19-find-replace.webp)
 
-「すべての」ノートを検索するには、**ノート内を検索**（⇧⌘F）を使います。[探す](finding.md)を参照してください。
+「すべての」ノートを検索するには、**ノート内を検索**（⇧⌘F）を使います。[探す](finding)を参照してください。
 
 ## 集中モード {#focus-mode}
 

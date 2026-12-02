@@ -10,7 +10,7 @@ Run any command from the command palette (⌘P), including commands without a sh
 
 You can customize keyboard shortcuts in **Settings → Shortcuts**. If another command already uses those keys, Jetfold asks before moving the shortcut. You can't use shortcuts that macOS reserves, like ⌘Q.
 
-Your shortcuts apply in all workspaces and are saved in a `shortcuts.json` file. See the [shortcuts.json reference](shortcuts-file.md), which lists every command.
+Your shortcuts apply in all workspaces and are saved in a `shortcuts.json` file. See the [shortcuts.json reference](shortcuts-file), which lists every command.
 
 ## Notes and windows
 

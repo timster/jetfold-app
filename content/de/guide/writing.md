@@ -10,7 +10,7 @@ Jetfold hat einen Markdown-Editor mit **Live-Vorschau**. Du schreibst ganz norma
 
 Jetfold sichert genau die Zeichen, die du getippt hast. Deine Dateien kannst du also bedenkenlos mit anderen Editoren, Git oder jedem Sync-Dienst verwenden.
 
-Die Markdown-Syntax für jedes Format findest du unter [Formatierung](formatting.md).
+Die Markdown-Syntax für jedes Format findest du unter [Formatierung](formatting).
 
 ## Das Menü „Format“ {#the-format-menu}
 
@@ -20,7 +20,7 @@ Formatbefehle sind **Schalter**: Führe einen Befehl noch einmal aus, um die For
 
 ## Das Slash-Menü {#the-slash-menu}
 
-Tippe `/` am Anfang einer Zeile, um eine Überschrift, Liste, einen Hinweis, eine Tabelle, ein Diagramm, ein Datum oder eine deiner [Vorlagen](daily-notes-and-inbox.md#templates) einzufügen, ohne dir das Markdown merken zu müssen.
+Tippe `/` am Anfang einer Zeile, um eine Überschrift, Liste, einen Hinweis, eine Tabelle, ein Diagramm, ein Datum oder eine deiner [Vorlagen](daily-notes-and-inbox#templates) einzufügen, ohne dir das Markdown merken zu müssen.
 
 ![Das Slash-Menü unter „/“, gruppiert in Text, Listen, Hinweise, Blöcke, Einfügen und Vorlagen](/assets/screenshots/48-slash-menu.webp)
 
@@ -56,7 +56,7 @@ Mit **Auswahl erweitern** (⌃⇧⌘→) wählst du ein größeres Stück Text u
 
 ### Mehrere Cursor {#multiple-cursors}
 
-Tippen, Löschen und Formatieren wirken an allen Cursorn. Die Kurzbefehle findest du unter [Auswahl und Bearbeiten](shortcuts.md#selection-and-editing).
+Tippen, Löschen und Formatieren wirken an allen Cursorn. Die Kurzbefehle findest du unter [Auswahl und Bearbeiten](shortcuts#selection-and-editing).
 
 ## Suchen und ersetzen {#find-and-replace}
 
@@ -64,7 +64,7 @@ Drücke in der Suchleiste **⌥Return**, um an jeden Treffer einen Cursor zu set
 
 ![Die Leiste zum Suchen und Ersetzen über einem Python-Codeblock mit „2 von 5“ für „row“ und den Optionen Aa, W und .*](/assets/screenshots/19-find-replace.webp)
 
-Um in *allen* Notizen zu suchen, verwende **In Notizen suchen** (⇧⌘F); siehe [Dinge finden](finding.md).
+Um in *allen* Notizen zu suchen, verwende **In Notizen suchen** (⇧⌘F); siehe [Dinge finden](finding).
 
 ## Fokusmodus {#focus-mode}
 

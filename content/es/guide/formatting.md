@@ -4,7 +4,7 @@ weight: 5
 description: Encabezados, listas, tablas, fórmulas matemáticas y más
 ---
 
-Esta página recoge el Markdown que puedes escribir en una nota y cómo lo muestra Jetfold. Escríbelo a mano o usa el [menú Formato](writing.md#the-format-menu) y el [menú de barra](writing.md#the-slash-menu).
+Esta página recoge el Markdown que puedes escribir en una nota y cómo lo muestra Jetfold. Escríbelo a mano o usa el [menú Formato](writing#the-format-menu) y el [menú de barra](writing#the-slash-menu).
 
 ## Encabezados {#headings}
 
@@ -37,7 +37,7 @@ Pulsa **⌥↑** o **⌥↓** para subir o bajar un elemento de lista junto con 
 
 Empieza una línea con `- [ ] ` para una tarea, o con `- [x] ` para una tarea completada. Pulsa **⌘.** para marcarla como hecha.
 
-Las tareas de todas tus notas aparecen en la [vista Tareas](views-and-tags.md#tasks-and-agenda). Para ponerle una fecha límite a una tarea, añade una [@fecha](finding.md#dates-and-the-agenda).
+Las tareas de todas tus notas aparecen en la [vista Tareas](views-and-tags#tasks-and-agenda). Para ponerle una fecha límite a una tarea, añade una [@fecha](finding#dates-and-the-agenda).
 
 ## Citas {#quotes}
 
@@ -72,7 +72,7 @@ Una línea que solo contiene `---` se muestra como un separador horizontal.
 - **Pega una dirección web** para insertar un enlace que muestra el título de la página.
 - **Pega una URL sobre un texto seleccionado** para enlazar ese texto a la URL.
 
-Para enlazar notas entre sí, los [wikilinks](links.md) suelen ser más cómodos.
+Para enlazar notas entre sí, los [wikilinks](links) suelen ser más cómodos.
 
 ## Código {#code}
 
@@ -150,7 +150,7 @@ Quita `fa-` del nombre cuando el icono sea el nodo. Empieza por `far:` en lugar 
 
 ## Imágenes {#images}
 
-Jetfold muestra `![description](path/to/image.png)` como una imagen dentro de la nota. Para añadir una, suéltala o pégala; consulta [Imágenes](images.md).
+Jetfold muestra `![description](path/to/image.png)` como una imagen dentro de la nota. Para añadir una, suéltala o pégala; consulta [Imágenes](images).
 
 ## Notas al pie {#footnotes}
 

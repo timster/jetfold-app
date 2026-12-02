@@ -10,7 +10,7 @@ Jetfold tiene un editor de Markdown con **previsualización en directo**. Escrib
 
 Jetfold guarda exactamente los caracteres que escribiste, así que puedes usar tus archivos sin problema con otros editores, con git o con cualquier servicio de sincronización.
 
-Para ver la sintaxis Markdown de cada formato, consulta [Formato](formatting.md).
+Para ver la sintaxis Markdown de cada formato, consulta [Formato](formatting).
 
 ## El menú Formato {#the-format-menu}
 
@@ -20,7 +20,7 @@ Los comandos de formato **se activan y desactivan**: ejecuta uno otra vez para q
 
 ## El menú de barra {#the-slash-menu}
 
-Escribe `/` al principio de una línea para insertar un encabezado, una lista, un aviso, una tabla, un diagrama, una fecha o una de tus [plantillas](daily-notes-and-inbox.md#templates) sin tener que recordar el Markdown.
+Escribe `/` al principio de una línea para insertar un encabezado, una lista, un aviso, una tabla, un diagrama, una fecha o una de tus [plantillas](daily-notes-and-inbox#templates) sin tener que recordar el Markdown.
 
 ![El menú de barra abierto bajo «/», agrupado en Texto, Listas, Avisos, Bloques, Insertar y Plantillas](/assets/screenshots/48-slash-menu.webp)
 
@@ -56,7 +56,7 @@ Usa **Ampliar selección** (⌃⇧⌘→) para seleccionar un fragmento de texto
 
 ### Cursores múltiples {#multiple-cursors}
 
-Lo que escribes, borras o formateas se aplica en todos los cursores. Consulta [Selección y edición](shortcuts.md#selection-and-editing) para ver los atajos.
+Lo que escribes, borras o formateas se aplica en todos los cursores. Consulta [Selección y edición](shortcuts#selection-and-editing) para ver los atajos.
 
 ## Buscar y reemplazar {#find-and-replace}
 
@@ -64,7 +64,7 @@ En la barra de búsqueda, pulsa **⌥Retorno** para poner un cursor en cada coin
 
 ![La barra de buscar y reemplazar sobre un bloque de código Python, que muestra «2 of 5» para «row» y las opciones Aa, W y .*](/assets/screenshots/19-find-replace.webp)
 
-Para buscar en *todas* las notas, usa **Buscar en las notas** (⇧⌘F); consulta [Encontrar cosas](finding.md).
+Para buscar en *todas* las notas, usa **Buscar en las notas** (⇧⌘F); consulta [Encontrar cosas](finding).
 
 ## Modo concentración {#focus-mode}
 

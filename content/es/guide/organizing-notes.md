@@ -12,7 +12,7 @@ Las carpetas de Jetfold son carpetas reales de tu disco, y las notas son archivo
 
 Haz clic derecho en una carpeta para crear dentro una nota, un lienzo o una subcarpeta. Arrastra una carpeta sobre otra para moverla.
 
-> Cuando renombras o mueves una carpeta, Jetfold actualiza los [wikilinks](links.md) que apuntan a las notas que contiene, así que tus enlaces siguen funcionando.
+> Cuando renombras o mueves una carpeta, Jetfold actualiza los [wikilinks](links) que apuntan a las notas que contiene, así que tus enlaces siguen funcionando.
 
 ## La lista de notas {#the-note-list}
 
@@ -34,7 +34,7 @@ Jetfold guarda las notas fijadas y las de solo lectura en los ajustes del espaci
 
 ## Eliminar notas {#deleting-notes}
 
-Las notas eliminadas se mueven a la Papelera de macOS o, si lo prefieres, a una [carpeta de papelera](settings.md#deleted-notes) dentro de tu carpeta de notas.
+Las notas eliminadas se mueven a la Papelera de macOS o, si lo prefieres, a una [carpeta de papelera](settings#deleted-notes) dentro de tu carpeta de notas.
 
 ## Ventanas de notas {#note-windows}
 

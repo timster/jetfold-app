@@ -4,7 +4,7 @@ weight: 15
 description: Temas, tipos de letra y dónde se guarda cada cosa
 ---
 
-Los ajustes se guardan en la carpeta de notas del [espacio de trabajo](getting-started.md#choosing-your-notes-folder) abierto, así que se aplican dondequiera que abras esa carpeta.
+Los ajustes se guardan en la carpeta de notas del [espacio de trabajo](getting-started#choosing-your-notes-folder) abierto, así que se aplican dondequiera que abras esa carpeta.
 
 ## Apariencia {#appearance}
 
@@ -66,11 +66,11 @@ Para darle a un espacio de trabajo un tema personalizado, añade un archivo llam
 
 ## Notas {#notes}
 
-En los ajustes de **Notas**, puedes configurar la [ruta de la nota diaria](daily-notes-and-inbox.md#where-daily-notes-are-saved) y la [plantilla diaria](daily-notes-and-inbox.md#a-template-for-daily-notes), la [carpeta de plantillas](daily-notes-and-inbox.md#templates), la [carpeta de entrada](daily-notes-and-inbox.md#the-inbox) y la [ruta de las imágenes](images.md#where-images-are-saved).
+En los ajustes de **Notas**, puedes configurar la [ruta de la nota diaria](daily-notes-and-inbox#where-daily-notes-are-saved) y la [plantilla diaria](daily-notes-and-inbox#a-template-for-daily-notes), la [carpeta de plantillas](daily-notes-and-inbox#templates), la [carpeta de entrada](daily-notes-and-inbox#the-inbox) y la [ruta de las imágenes](images#where-images-are-saved).
 
 ### Buscar texto en imágenes y PDF {#find-text-in-images-and-pdfs}
 
-Activado de forma predeterminada. El texto se reconoce en tu Mac. Consulta [Texto en imágenes y PDF](images.md#text-in-images-and-pdfs).
+Activado de forma predeterminada. El texto se reconoce en tu Mac. Consulta [Texto en imágenes y PDF](images#text-in-images-and-pdfs).
 
 ### Notas eliminadas {#deleted-notes}
 

@@ -52,7 +52,7 @@ Jetfoldは14日間無料で使えます。その後も書き続けるには、�
 
 ## 外観 {#appearance}
 
-JetfoldはMacで設定されたライトまたはダークの外観に合わせて表示されます。別のテーマは **設定 → 外観** で選べます。[設定とテーマ](settings.md#appearance-and-theme)を参照してください。
+JetfoldはMacで設定されたライトまたはダークの外観に合わせて表示されます。別のテーマは **設定 → 外観** で選べます。[設定とテーマ](settings#appearance-and-theme)を参照してください。
 
 ## 言語 {#language}
 

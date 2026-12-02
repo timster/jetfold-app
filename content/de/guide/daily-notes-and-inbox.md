@@ -81,4 +81,4 @@ Um Tagesnotizen mit einer Vorlage zu beginnen, wähle sie unter **Einstellungen 
 
 Wähle in einer beliebigen App Text aus, klicke mit der rechten Maustaste darauf und wähle **Dienste → Neue Jetfold-Notiz mit Auswahl**. Jetfold sichert den Text als neue Notiz in deinem **Eingangsordner**.
 
-Wie du aus Skripten und Kurzbefehlen Notizen erfasst, liest du unter [Jetfold aus anderen Apps öffnen](url-scheme.md).
+Wie du aus Skripten und Kurzbefehlen Notizen erfasst, liest du unter [Jetfold aus anderen Apps öffnen](url-scheme).

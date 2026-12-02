@@ -20,4 +20,4 @@ Your notes aren't locked in a database or a cloud service. They're ordinary `.md
 - **Turn off what you don't use.** Hide tasks, the agenda, tags, the calendar, and your views. With all of them off, you see only your folders, your notes, and the editor.
 - **Everything is a keystroke away.** Almost all actions are in the menus with a shortcut, and you can run any of them from the command palette (⌘P).
 
-[Ready to dive in? Let’s get started!](getting-started.md)
+[Ready to dive in? Let’s get started!](getting-started)

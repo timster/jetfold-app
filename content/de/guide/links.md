@@ -59,7 +59,7 @@ Wird ein Abschnitt zu groß, wähle ihn aus und wähle **Notiz → Auswahl in ne
 
 ## Rückverweise {#backlinks}
 
-Der Tab **Rückverweise** in der [Notizinfo](finding.md#note-info) (**ⓘ** oder ⌥⌘O) listet die Notizen, die auf die aktuelle Notiz verlinken, mit dem Text rund um den Link.
+Der Tab **Rückverweise** in der [Notizinfo](finding#note-info) (**ⓘ** oder ⌥⌘O) listet die Notizen, die auf die aktuelle Notiz verlinken, mit dem Text rund um den Link.
 
 ![Die Notizinfo mit dem Tab „Rückverweise“, der zwei verlinkende Notizen mit Textausschnitten listet](/assets/screenshots/22-backlinks.webp)
 
@@ -69,4 +69,4 @@ Normale Markdown-Links funktionieren auch, etwa `[Jetfold](https://example.com)`
 
 ## Links von außerhalb von Jetfold {#links-from-outside-jetfold}
 
-Wähle **Notiz → Link kopieren**, um einen `jetfold://`-Link zu kopieren, der die Notiz aus anderen Apps öffnet. Siehe [Jetfold aus anderen Apps öffnen](url-scheme.md).
+Wähle **Notiz → Link kopieren**, um einen `jetfold://`-Link zu kopieren, der die Notiz aus anderen Apps öffnet. Siehe [Jetfold aus anderen Apps öffnen](url-scheme).

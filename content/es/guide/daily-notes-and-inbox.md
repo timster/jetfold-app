@@ -81,4 +81,4 @@ Para empezar las notas diarias a partir de una plantilla, elígela en **Ajustes 
 
 Selecciona texto en cualquier app, haz clic derecho y elige **Servicios → Nueva nota de Jetfold con la selección**. Jetfold guarda el texto como una nota nueva en tu **carpeta de entrada**.
 
-Para capturar desde scripts y Atajos, consulta [Abrir Jetfold desde otras apps](url-scheme.md).
+Para capturar desde scripts y Atajos, consulta [Abrir Jetfold desde otras apps](url-scheme).

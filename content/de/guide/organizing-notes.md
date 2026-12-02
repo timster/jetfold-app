@@ -12,7 +12,7 @@ Ordner in Jetfold sind echte Ordner auf deinem Datenträger, und Notizen sind ec
 
 Klicke mit der rechten Maustaste auf einen Ordner, um darin eine Notiz, eine Leinwand oder einen Unterordner zu erstellen. Ziehe einen Ordner auf einen anderen Ordner, um ihn zu bewegen.
 
-> Wenn du einen Ordner umbenennst oder bewegst, aktualisiert Jetfold die [Wikilinks](links.md), die auf Notizen darin verweisen, damit deine Links weiter funktionieren.
+> Wenn du einen Ordner umbenennst oder bewegst, aktualisiert Jetfold die [Wikilinks](links), die auf Notizen darin verweisen, damit deine Links weiter funktionieren.
 
 ## Die Notizliste {#the-note-list}
 
@@ -34,7 +34,7 @@ Jetfold speichert angeheftete und schreibgeschützte Notizen in den Einstellunge
 
 ## Notizen löschen {#deleting-notes}
 
-Gelöschte Notizen werden in den macOS-Papierkorb gelegt oder, wenn du möchtest, in einen [Papierkorbordner](settings.md#deleted-notes) in deinem Notizordner.
+Gelöschte Notizen werden in den macOS-Papierkorb gelegt oder, wenn du möchtest, in einen [Papierkorbordner](settings#deleted-notes) in deinem Notizordner.
 
 ## Notizfenster {#note-windows}
 

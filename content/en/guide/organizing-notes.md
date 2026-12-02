@@ -12,7 +12,7 @@ Folders in Jetfold are real folders on your disk, and notes are real files. Chan
 
 Right-click a folder to create a note, canvas, or subfolder in it. Drag a folder onto another folder to move it.
 
-> When you rename or move a folder, Jetfold updates the [wikilinks](links.md) that point to notes in it, so your links keep working.
+> When you rename or move a folder, Jetfold updates the [wikilinks](links) that point to notes in it, so your links keep working.
 
 ## The note list
 
@@ -34,7 +34,7 @@ Jetfold saves pins and read-only status in the workspace settings, so your files
 
 ## Deleting notes
 
-Deleted notes are moved to the macOS Trash, or to a [trash folder](settings.md#deleted-notes) in your notes folder if you prefer.
+Deleted notes are moved to the macOS Trash, or to a [trash folder](settings#deleted-notes) in your notes folder if you prefer.
 
 ## Note windows
 

@@ -52,7 +52,7 @@ Wenn du eine Notiz in einer anderen App bearbeitest oder ein Sync-Dienst eine ne
 
 ## Erscheinungsbild {#appearance}
 
-Jetfold übernimmt das Erscheinungsbild „Hell“ oder „Dunkel“, das auf deinem Mac eingestellt ist. Ein anderes Thema wählst du unter **Einstellungen → Erscheinungsbild**. Siehe [Einstellungen und Themen](settings.md#appearance-and-theme).
+Jetfold übernimmt das Erscheinungsbild „Hell“ oder „Dunkel“, das auf deinem Mac eingestellt ist. Ein anderes Thema wählst du unter **Einstellungen → Erscheinungsbild**. Siehe [Einstellungen und Themen](settings#appearance-and-theme).
 
 ## Sprache {#language}
 

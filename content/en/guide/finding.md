@@ -35,7 +35,7 @@ Search in Notes searches the full text of your notes quickly, even with thousand
 
 ![Search in Notes showing results for "load test" with highlighted snippets](/assets/screenshots/25-search.webp)
 
-Search also finds words in **pictures and scanned PDFs**, so you can find a photo of a whiteboard by what's written on it. See [Text in images](images.md#text-in-images-and-pdfs).
+Search also finds words in **pictures and scanned PDFs**, so you can find a photo of a whiteboard by what's written on it. See [Text in images](images#text-in-images-and-pdfs).
 
 ## Go to Heading (⇧⌘O)
 
@@ -47,7 +47,7 @@ Go to Heading lists the headings in the current note.
 
 To tag a note, type `#` followed by a word anywhere in the note: `#dinner`, `#project/atlas`. Tags are stored as plain text in your notes.
 
-Your tags are also listed in the sidebar; see [Tags in the sidebar](views-and-tags.md#tags-in-the-sidebar).
+Your tags are also listed in the sidebar; see [Tags in the sidebar](views-and-tags#tags-in-the-sidebar).
 
 ## Dates and the agenda
 
@@ -71,14 +71,14 @@ You don't have to type the date out. Type `@` and a word to see matching dates:
 
 Jetfold writes the actual date into the note, so the date doesn't change later.
 
-**Go → Agenda** (⌥⌘A) lists the dates in your notes, with overdue dates first (see [Tasks and Agenda](views-and-tags.md#tasks-and-agenda)). Click a date in a note to see everything on that day.
+**Go → Agenda** (⌥⌘A) lists the dates in your notes, with overdue dates first (see [Tasks and Agenda](views-and-tags#tasks-and-agenda)). Click a date in a note to see everything on that day.
 
 - **On a task**, the date is a deadline: `- [ ] Send the invoice @2026-10-10` is overdue once the day has passed.
 - **Anywhere else**, the date is an event, like a meeting or a trip.
 
 ## Tasks
 
-**Go → Tasks** (⌥⌘L) lists the open tasks in all your notes, with overdue tasks first and undated tasks last (see [Tasks and Agenda](views-and-tags.md#tasks-and-agenda)).
+**Go → Tasks** (⌥⌘L) lists the open tasks in all your notes, with overdue tasks first and undated tasks last (see [Tasks and Agenda](views-and-tags#tasks-and-agenda)).
 
 ## Back and forward
 
@@ -86,7 +86,7 @@ Jetfold writes the actual date into the note, so the date doesn't change later.
 
 ## Note Info
 
-Click **ⓘ** at the top of the editor, or press **⌥⌘O**, to see word counts, reading time, a table of contents, and [backlinks](links.md#backlinks) for the current note.
+Click **ⓘ** at the top of the editor, or press **⌥⌘O**, to see word counts, reading time, a table of contents, and [backlinks](links#backlinks) for the current note.
 
 ![Note Info on the Statistics tab, with word, character, and paragraph counts, read time, and created and modified dates](/assets/screenshots/30-note-info-stats.webp)
 

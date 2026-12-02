@@ -35,7 +35,7 @@ Springe nach Namen zu jeder Notiz oder jedem Ordner. Bevor du etwas tippst, list
 
 ![„In Notizen suchen“ mit Ergebnissen für „load test“ und hervorgehobenen Textausschnitten](/assets/screenshots/25-search.webp)
 
-Die Suche findet auch Wörter in **Bildern und gescannten PDFs**. So findest du das Foto eines Whiteboards anhand dessen, was darauf steht. Siehe [Text in Bildern](images.md#text-in-images-and-pdfs).
+Die Suche findet auch Wörter in **Bildern und gescannten PDFs**. So findest du das Foto eines Whiteboards anhand dessen, was darauf steht. Siehe [Text in Bildern](images#text-in-images-and-pdfs).
 
 ## Zur Überschrift (⇧⌘O) {#go-to-heading-o}
 
@@ -47,7 +47,7 @@ Die Suche findet auch Wörter in **Bildern und gescannten PDFs**. So findest du 
 
 Um eine Notiz zu taggen, tippe irgendwo in der Notiz `#` und ein Wort: `#dinner`, `#project/atlas`. Tags werden als reiner Text in deinen Notizen gespeichert.
 
-Deine Tags werden außerdem in der Seitenleiste aufgelistet; siehe [Tags in der Seitenleiste](views-and-tags.md#tags-in-the-sidebar).
+Deine Tags werden außerdem in der Seitenleiste aufgelistet; siehe [Tags in der Seitenleiste](views-and-tags#tags-in-the-sidebar).
 
 ## Daten und die Agenda {#dates-and-the-agenda}
 
@@ -71,14 +71,14 @@ Du musst das Datum nicht ausschreiben. Tippe `@` und ein Wort, um passende Daten
 
 Jetfold schreibt das tatsächliche Datum in die Notiz, damit es sich später nicht ändert.
 
-**Gehe zu → Agenda** (⌥⌘A) listet die Daten in deinen Notizen, überfällige zuerst (siehe [Aufgaben und Agenda](views-and-tags.md#tasks-and-agenda)). Klicke in einer Notiz auf ein Datum, um alles an diesem Tag zu sehen.
+**Gehe zu → Agenda** (⌥⌘A) listet die Daten in deinen Notizen, überfällige zuerst (siehe [Aufgaben und Agenda](views-and-tags#tasks-and-agenda)). Klicke in einer Notiz auf ein Datum, um alles an diesem Tag zu sehen.
 
 - **An einer Aufgabe** ist das Datum eine Frist: `- [ ] Send the invoice @2026-10-10` ist überfällig, sobald der Tag vorbei ist.
 - **An jeder anderen Stelle** ist das Datum ein Termin, etwa eine Besprechung oder eine Reise.
 
 ## Aufgaben {#tasks}
 
-**Gehe zu → Aufgaben** (⌥⌘L) listet die offenen Aufgaben in allen deinen Notizen, überfällige zuerst und Aufgaben ohne Datum zuletzt (siehe [Aufgaben und Agenda](views-and-tags.md#tasks-and-agenda)).
+**Gehe zu → Aufgaben** (⌥⌘L) listet die offenen Aufgaben in allen deinen Notizen, überfällige zuerst und Aufgaben ohne Datum zuletzt (siehe [Aufgaben und Agenda](views-and-tags#tasks-and-agenda)).
 
 ## Zurück und vorwärts {#back-and-forward}
 
@@ -86,7 +86,7 @@ Jetfold schreibt das tatsächliche Datum in die Notiz, damit es sich später nic
 
 ## Notizinfo {#note-info}
 
-Klicke oben im Editor auf **ⓘ** oder drücke **⌥⌘O**, um Wortanzahl, Lesezeit, ein Inhaltsverzeichnis und [Rückverweise](links.md#backlinks) für die aktuelle Notiz zu sehen.
+Klicke oben im Editor auf **ⓘ** oder drücke **⌥⌘O**, um Wortanzahl, Lesezeit, ein Inhaltsverzeichnis und [Rückverweise](links#backlinks) für die aktuelle Notiz zu sehen.
 
 ![Die Notizinfo mit dem Tab „Statistik“: Anzahl von Wörtern, Zeichen und Absätzen, Lesezeit sowie Erstellungs- und Änderungsdatum](/assets/screenshots/30-note-info-stats.webp)
 

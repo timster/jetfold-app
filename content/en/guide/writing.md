@@ -10,7 +10,7 @@ Jetfold has a **live preview** Markdown editor. You write ordinary Markdown, and
 
 Jetfold saves exactly the characters you typed, so your files are safe to use with other editors, git, or any sync service.
 
-For the Markdown syntax of each format, see [Formatting](formatting.md).
+For the Markdown syntax of each format, see [Formatting](formatting).
 
 ## The Format menu
 
@@ -20,7 +20,7 @@ Format commands are **toggles**: run one again to remove the formatting.
 
 ## The slash menu
 
-Type `/` at the start of a line to insert a heading, list, callout, table, diagram, date, or one of your [templates](daily-notes-and-inbox.md#templates) without remembering the Markdown.
+Type `/` at the start of a line to insert a heading, list, callout, table, diagram, date, or one of your [templates](daily-notes-and-inbox#templates) without remembering the Markdown.
 
 ![The slash menu open under "/", grouped into Text, Lists, Callouts, Blocks, Insert, and Templates](/assets/screenshots/48-slash-menu.webp)
 
@@ -56,7 +56,7 @@ Use **Expand Selection** (⌃⇧⌘→) to select a larger piece of text around 
 
 ### Multiple cursors
 
-Typing, deleting, and formatting apply at every cursor. See [Selection and editing](shortcuts.md#selection-and-editing) for the shortcuts.
+Typing, deleting, and formatting apply at every cursor. See [Selection and editing](shortcuts#selection-and-editing) for the shortcuts.
 
 ## Find and replace
 
@@ -64,7 +64,7 @@ In the find bar, press **⌥Return** to put a cursor on every match.
 
 ![The find and replace bar over a Python code block, showing "2 of 5" for "row" and the Aa, W, and .* options](/assets/screenshots/19-find-replace.webp)
 
-To search across *all* notes, use **Search in Notes** (⇧⌘F); see [Finding Things](finding.md).
+To search across *all* notes, use **Search in Notes** (⇧⌘F); see [Finding Things](finding).
 
 ## Focus mode
 

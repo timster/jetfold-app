@@ -10,7 +10,7 @@ Führe jeden Befehl aus der Befehlspalette (⌘P) aus, auch Befehle ohne Kurzbef
 
 Du kannst Tastaturkurzbefehle unter **Einstellungen → Kurzbefehle** anpassen. Verwendet bereits ein anderer Befehl diese Tasten, fragt Jetfold nach, bevor der Kurzbefehl übertragen wird. Kurzbefehle, die macOS reserviert, wie ⌘Q, kannst du nicht verwenden.
 
-Deine Kurzbefehle gelten in allen Arbeitsbereichen und werden in einer Datei `shortcuts.json` gesichert. Siehe die [Referenz zu shortcuts.json](shortcuts-file.md), die alle Befehle auflistet.
+Deine Kurzbefehle gelten in allen Arbeitsbereichen und werden in einer Datei `shortcuts.json` gesichert. Siehe die [Referenz zu shortcuts.json](shortcuts-file), die alle Befehle auflistet.
 
 ## Notizen und Fenster {#notes-and-windows}
 

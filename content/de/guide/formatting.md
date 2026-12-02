@@ -4,7 +4,7 @@ weight: 5
 description: Überschriften, Listen, Tabellen, Formeln und mehr
 ---
 
-Diese Seite zeigt, welches Markdown du in einer Notiz schreiben kannst und wie Jetfold es darstellt. Tippe alles von Hand oder verwende das [Menü „Format“](writing.md#the-format-menu) und das [Slash-Menü](writing.md#the-slash-menu).
+Diese Seite zeigt, welches Markdown du in einer Notiz schreiben kannst und wie Jetfold es darstellt. Tippe alles von Hand oder verwende das [Menü „Format“](writing#the-format-menu) und das [Slash-Menü](writing#the-slash-menu).
 
 ## Überschriften {#headings}
 
@@ -37,7 +37,7 @@ Drücke **⌥↑** oder **⌥↓**, um einen Listeneintrag samt Untereinträgen 
 
 Beginne eine Zeile mit `- [ ] ` für eine Aufgabe oder mit `- [x] ` für eine erledigte. Drücke **⌘.**, um sie abzuhaken.
 
-Aufgaben aus allen deinen Notizen erscheinen in der [Ansicht „Aufgaben“](views-and-tags.md#tasks-and-agenda). Um einer Aufgabe eine Frist zu geben, füge ein [@Datum](finding.md#dates-and-the-agenda) hinzu.
+Aufgaben aus allen deinen Notizen erscheinen in der [Ansicht „Aufgaben“](views-and-tags#tasks-and-agenda). Um einer Aufgabe eine Frist zu geben, füge ein [@Datum](finding#dates-and-the-agenda) hinzu.
 
 ## Zitate {#quotes}
 
@@ -72,7 +72,7 @@ Eine Zeile, die nur `---` enthält, wird als waagerechte Trennlinie angezeigt.
 - **Setze eine Webadresse ein**, um einen Link mit dem Seitentitel einzufügen.
 - **Setze eine URL über ausgewähltem Text ein**, um diesen Text mit der URL zu verlinken.
 
-Für Links zwischen Notizen sind [Wikilinks](links.md) meist bequemer.
+Für Links zwischen Notizen sind [Wikilinks](links) meist bequemer.
 
 ## Code {#code}
 
@@ -150,7 +150,7 @@ Lass `fa-` im Namen weg, wenn das Symbol der Knoten ist. Beginne mit `far:` stat
 
 ## Bilder {#images}
 
-Jetfold zeigt `![description](path/to/image.png)` als Bild in der Notiz an. Um ein Bild hinzuzufügen, ziehe es hinein oder setze es ein; siehe [Bilder](images.md).
+Jetfold zeigt `![description](path/to/image.png)` als Bild in der Notiz an. Um ein Bild hinzuzufügen, ziehe es hinein oder setze es ein; siehe [Bilder](images).
 
 ## Fußnoten {#footnotes}
 

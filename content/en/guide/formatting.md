@@ -4,7 +4,7 @@ weight: 5
 description: Headings, lists, tables, math, and more
 ---
 
-This page lists the Markdown you can write in a note and how Jetfold displays it. Type any of it by hand, or use the [Format menu](writing.md#the-format-menu) and the [slash menu](writing.md#the-slash-menu).
+This page lists the Markdown you can write in a note and how Jetfold displays it. Type any of it by hand, or use the [Format menu](writing#the-format-menu) and the [slash menu](writing#the-slash-menu).
 
 ## Headings
 
@@ -37,7 +37,7 @@ Press **⌥↑** or **⌥↓** to move a list item, along with any sub-items, up
 
 Start a line with `- [ ] ` for a task, or `- [x] ` for a completed one. Press **⌘.** to tick it off.
 
-Tasks from all your notes appear in the [Tasks view](views-and-tags.md#tasks-and-agenda). To give a task a deadline, add an [@date](finding.md#dates-and-the-agenda).
+Tasks from all your notes appear in the [Tasks view](views-and-tags#tasks-and-agenda). To give a task a deadline, add an [@date](finding#dates-and-the-agenda).
 
 ## Quotes
 
@@ -72,7 +72,7 @@ A line containing only `---` is displayed as a horizontal divider.
 - **Paste a web address** to insert a link that shows the page title.
 - **Paste a URL over selected text** to link that text to the URL.
 
-For links between notes, [wikilinks](links.md) are usually more convenient.
+For links between notes, [wikilinks](links) are usually more convenient.
 
 ## Code
 
@@ -150,7 +150,7 @@ Leave `fa-` off the name when the icon is the node. Start with `far:` instead of
 
 ## Images
 
-Jetfold displays `![description](path/to/image.png)` as an image in the note. To add one, drop or paste it; see [Images](images.md).
+Jetfold displays `![description](path/to/image.png)` as an image in the note. To add one, drop or paste it; see [Images](images).
 
 ## Footnotes
 

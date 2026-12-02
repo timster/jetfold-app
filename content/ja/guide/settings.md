@@ -4,7 +4,7 @@ weight: 15
 description: テーマ、フォント、保存場所
 ---
 
-設定は、開いている[ワークスペース](getting-started.md#choosing-your-notes-folder)のノートフォルダに保存されるので、そのフォルダをどこで開いても同じ設定が適用されます。
+設定は、開いている[ワークスペース](getting-started#choosing-your-notes-folder)のノートフォルダに保存されるので、そのフォルダをどこで開いても同じ設定が適用されます。
 
 ## 外観 {#appearance}
 
@@ -66,11 +66,11 @@ Jetfoldには11種類のテーマが内蔵されていて、どれにもライ�
 
 ## ノート {#notes}
 
-**ノート** の設定では、[デイリーノートのパス](daily-notes-and-inbox.md#where-daily-notes-are-saved)、[デイリーノートのテンプレート](daily-notes-and-inbox.md#a-template-for-daily-notes)、[テンプレートフォルダ](daily-notes-and-inbox.md#templates)、[受信フォルダ](daily-notes-and-inbox.md#the-inbox)、[画像のパス](images.md#where-images-are-saved)を設定できます。
+**ノート** の設定では、[デイリーノートのパス](daily-notes-and-inbox#where-daily-notes-are-saved)、[デイリーノートのテンプレート](daily-notes-and-inbox#a-template-for-daily-notes)、[テンプレートフォルダ](daily-notes-and-inbox#templates)、[受信フォルダ](daily-notes-and-inbox#the-inbox)、[画像のパス](images#where-images-are-saved)を設定できます。
 
 ### 画像やPDF内のテキストを検索 {#find-text-in-images-and-pdfs}
 
-デフォルトでオンになっています。文字の認識はMac上で行われます。[画像やPDF内のテキスト](images.md#text-in-images-and-pdfs)を参照してください。
+デフォルトでオンになっています。文字の認識はMac上で行われます。[画像やPDF内のテキスト](images#text-in-images-and-pdfs)を参照してください。
 
 ### 削除したノート {#deleted-notes}
 

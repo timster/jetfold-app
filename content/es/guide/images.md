@@ -55,7 +55,7 @@ En el archivo Markdown, una tarjeta es un enlace normal en una línea aparte, as
 
 ## Texto en imágenes y PDF {#text-in-images-and-pdfs}
 
-Jetfold reconoce el texto de tus imágenes y PDF, como la foto de una pizarra, un recibo o una página escaneada con tu iPhone, así que puedes encontrar esas notas con [Buscar en las notas](finding.md#search-in-notes-f). El reconocimiento de texto se hace por completo en tu Mac.
+Jetfold reconoce el texto de tus imágenes y PDF, como la foto de una pizarra, un recibo o una página escaneada con tu iPhone, así que puedes encontrar esas notas con [Buscar en las notas](finding#search-in-notes-f). El reconocimiento de texto se hace por completo en tu Mac.
 
 ![Buscar en las notas con un resultado encontrado en una imagen](/assets/screenshots/63-search-image-text.webp)
 

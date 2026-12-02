@@ -52,7 +52,7 @@ If a note changes on disk **while you have unsaved edits**, Jetfold asks which v
 
 ## Appearance
 
-Jetfold matches the Light or Dark appearance set on your Mac. Pick another theme in **Settings → Appearance**. See [Settings and Themes](settings.md#appearance-and-theme).
+Jetfold matches the Light or Dark appearance set on your Mac. Pick another theme in **Settings → Appearance**. See [Settings and Themes](settings#appearance-and-theme).
 
 ## Language
 

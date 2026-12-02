@@ -10,7 +10,7 @@ Ejecuta cualquier comando desde la paleta de comandos (⌘P), incluidos los que 
 
 Puedes personalizar los atajos de teclado en **Ajustes → Atajos**. Si otro comando ya usa esas teclas, Jetfold te pregunta antes de mover el atajo. No puedes usar atajos reservados por macOS, como ⌘Q.
 
-Tus atajos se aplican en todos los espacios de trabajo y se guardan en un archivo `shortcuts.json`. Consulta la [referencia de shortcuts.json](shortcuts-file.md), que enumera todos los comandos.
+Tus atajos se aplican en todos los espacios de trabajo y se guardan en un archivo `shortcuts.json`. Consulta la [referencia de shortcuts.json](shortcuts-file), que enumera todos los comandos.
 
 ## Notas y ventanas {#notes-and-windows}
 

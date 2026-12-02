@@ -55,7 +55,7 @@ Markdownファイルの中では、カードは単独の行に置かれた普通
 
 ## 画像やPDF内のテキスト {#text-in-images-and-pdfs}
 
-Jetfoldは、ホワイトボードの写真、レシート、iPhoneでスキャンしたページなど、画像やPDFの中の文字を認識します。そのため、[ノート内を検索](finding.md#search-in-notes-f)でそれらのノートを見つけられます。文字認識はすべてMac上で行われます。
+Jetfoldは、ホワイトボードの写真、レシート、iPhoneでスキャンしたページなど、画像やPDFの中の文字を認識します。そのため、[ノート内を検索](finding#search-in-notes-f)でそれらのノートを見つけられます。文字認識はすべてMac上で行われます。
 
 ![画像の中から見つかった結果を表示した「ノート内を検索」](/assets/screenshots/63-search-image-text.webp)
 

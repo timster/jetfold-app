@@ -4,7 +4,7 @@ weight: 5
 description: 見出し、リスト、表、数式など
 ---
 
-このページでは、ノートに書けるMarkdownと、Jetfoldでの表示を紹介します。どれも手で入力できるほか、[フォーマットメニュー](writing.md#the-format-menu)や[スラッシュメニュー](writing.md#the-slash-menu)からも使えます。
+このページでは、ノートに書けるMarkdownと、Jetfoldでの表示を紹介します。どれも手で入力できるほか、[フォーマットメニュー](writing#the-format-menu)や[スラッシュメニュー](writing#the-slash-menu)からも使えます。
 
 ## 見出し {#headings}
 
@@ -37,7 +37,7 @@ description: 見出し、リスト、表、数式など
 
 タスクは行頭に`- [ ] `、完了したタスクは`- [x] `を入力します。**⌘.** を押すと完了にできます。
 
-すべてのノートのタスクは[タスクビュー](views-and-tags.md#tasks-and-agenda)に表示されます。タスクに期限を付けるには、[@日付](finding.md#dates-and-the-agenda)を追加します。
+すべてのノートのタスクは[タスクビュー](views-and-tags#tasks-and-agenda)に表示されます。タスクに期限を付けるには、[@日付](finding#dates-and-the-agenda)を追加します。
 
 ## 引用 {#quotes}
 
@@ -72,7 +72,7 @@ description: 見出し、リスト、表、数式など
 - **Webアドレスをペースト**すると、ページのタイトルを表示するリンクが挿入されます。
 - **選択したテキストの上にURLをペースト**すると、そのテキストがURLへのリンクになります。
 
-ノート間のリンクには、たいてい[Wikiリンク](links.md)のほうが便利です。
+ノート間のリンクには、たいてい[Wikiリンク](links)のほうが便利です。
 
 ## コード {#code}
 
@@ -150,7 +150,7 @@ flowchart LR
 
 ## 画像 {#images}
 
-Jetfoldは`![description](path/to/image.png)`をノート内の画像として表示します。画像を追加するには、ドロップするかペーストします。[画像](images.md)を参照してください。
+Jetfoldは`![description](path/to/image.png)`をノート内の画像として表示します。画像を追加するには、ドロップするかペーストします。[画像](images)を参照してください。
 
 ## 脚注 {#footnotes}
 

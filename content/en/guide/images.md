@@ -55,7 +55,7 @@ In the Markdown file, a card is an ordinary link on a line by itself, so other M
 
 ## Text in images and PDFs
 
-Jetfold recognizes text in your pictures and PDFs, such as a whiteboard photo, a receipt, or a page scanned with your iPhone, so you can find those notes with [Search in Notes](finding.md#search-in-notes-f). Text recognition runs entirely on your Mac.
+Jetfold recognizes text in your pictures and PDFs, such as a whiteboard photo, a receipt, or a page scanned with your iPhone, so you can find those notes with [Search in Notes](finding#search-in-notes-f). Text recognition runs entirely on your Mac.
 
 ![Search in Notes with a result found in a picture](/assets/screenshots/63-search-image-text.webp)
 

@@ -43,10 +43,10 @@ Arrastra desde el punto del borde de una tarjeta hasta otra tarjeta para conecta
 
 ## Teclas en un lienzo {#keys-on-a-canvas}
 
-Consulta [En un lienzo](shortcuts.md#on-a-canvas) para ver las teclas.
+Consulta [En un lienzo](shortcuts#on-a-canvas) para ver las teclas.
 
 Haz clic derecho en una tarjeta para ver más opciones, como **Convertir en nota**, que convierte una tarjeta de texto en una nota independiente.
 
 ## Los lienzos y el resto de Jetfold {#canvases-and-the-rest-of-jetfold}
 
-Puedes buscar un lienzo por el texto de sus tarjetas. Si una nota está en un lienzo, el lienzo aparece en los enlaces entrantes de la nota, y al renombrar la nota se actualiza el lienzo. Usa **Archivo → Exportar** para guardar un lienzo como PDF, imagen PNG, página web o Markdown (consulta [Exportar](exporting.md#canvases)).
+Puedes buscar un lienzo por el texto de sus tarjetas. Si una nota está en un lienzo, el lienzo aparece en los enlaces entrantes de la nota, y al renombrar la nota se actualiza el lienzo. Usa **Archivo → Exportar** para guardar un lienzo como PDF, imagen PNG, página web o Markdown (consulta [Exportar](exporting#canvases)).

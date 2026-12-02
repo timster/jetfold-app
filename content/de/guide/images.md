@@ -55,7 +55,7 @@ In der Markdown-Datei ist eine Karte ein normaler Link, der allein in einer Zeil
 
 ## Text in Bildern und PDFs {#text-in-images-and-pdfs}
 
-Jetfold erkennt Text in deinen Bildern und PDFs, etwa auf einem Whiteboard-Foto, einem Kassenbon oder einer mit dem iPhone gescannten Seite. So findest du diese Notizen mit [In Notizen suchen](finding.md#search-in-notes-f). Die Texterkennung läuft vollständig auf deinem Mac.
+Jetfold erkennt Text in deinen Bildern und PDFs, etwa auf einem Whiteboard-Foto, einem Kassenbon oder einer mit dem iPhone gescannten Seite. So findest du diese Notizen mit [In Notizen suchen](finding#search-in-notes-f). Die Texterkennung läuft vollständig auf deinem Mac.
 
 ![„In Notizen suchen“ mit einem Treffer in einem Bild](/assets/screenshots/63-search-image-text.webp)
 
