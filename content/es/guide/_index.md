@@ -19,3 +19,5 @@ Tus notas no quedan encerradas en una base de datos ni en un servicio en la nube
 - **Lo que ves es lo que escribiste.** El editor oculta los símbolos de Markdown mientras lees y los vuelve a mostrar en cuanto colocas el cursor dentro de ellos, así que una nota parece terminada y sigue siendo fácil de editar.
 - **Desactiva lo que no uses.** Oculta las tareas, la agenda, las etiquetas, el calendario y tus vistas. Con todo desactivado, solo ves tus carpetas, tus notas y el editor.
 - **Todo está a una pulsación de distancia.** Casi todas las acciones están en los menús con un atajo, y puedes ejecutar cualquiera de ellas desde la paleta de comandos (⌘P).
+
+[¿Listo para empezar? ¡Vamos allá!](getting-started.md)

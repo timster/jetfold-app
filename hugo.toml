@@ -1,6 +1,7 @@
 baseURL = 'https://jetfold.app/'
 locale = 'en-us'
 title = 'Jetfold'
+disableKinds = ['taxonomy', 'term']
 
 [params]
   supportEmail = "support@example.com"
@@ -23,3 +24,7 @@ defaultContentLanguageInSubdir = false
 [languages.ja]
   contentDir = "content/ja"
   weight = 4
+
+[page]
+  nextPrevInSectionSortOrder = 'asc'
+  nextPrevSortOrder = 'asc'
