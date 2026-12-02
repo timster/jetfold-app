@@ -1,0 +1,28 @@
+{{- /* A grid of links from the page's `cards` front matter; each card's url is an English path (/guide/writing/#tags) that links to the same page in this page's language. */ -}}
+{{- $cols := .Get "cols" | default 3 | int -}}
+<ul class="not-prose grid grid-cols-1 gap-4 list-none m-0 p-0
+  {{ if eq $cols 4 }}smlg:grid-cols-4{{ else }}smlg:grid-cols-3{{ end }}">
+  {{- range .Page.Params.cards }}
+    {{- $u := urls.Parse .url }}
+    {{- $url := "" }}
+    {{- with $.Page.GetPage (strings.TrimSuffix "/" $u.Path) }}
+      {{- $url = .RelPermalink }}
+    {{- else }}
+      {{- warnf "cards: no page %q in %s (%s)" $u.Path $.Page.Language.Lang $.Page.File.Path }}
+      {{- $url = relLangURL (strings.TrimPrefix "/" $u.Path) }}
+    {{- end }}
+    {{- with $u.Fragment }}{{ $url = printf "%s#%s" $url . }}{{ end }}
+    <li>
+      <a class="block h-full rounded-2xl bg-white border border-rule p-5 transition
+                 hover:border-link hover:shadow-sm"
+         href="{{ $url }}">
+        <span class="block font-serif text-lg font-semibold leading-snug text-ink">
+          {{ .title }}
+        </span>
+        <span class="mt-1.5 block text-sm leading-snug text-muted">
+          {{ .text }}
+        </span>
+      </a>
+    </li>
+  {{- end }}
+</ul>

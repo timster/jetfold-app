@@ -1,0 +1,25 @@
+baseURL = 'https://jetfold.app/'
+locale = 'en-us'
+title = 'Jetfold'
+
+[params]
+  supportEmail = "support@example.com"
+
+[markup.goldmark.parser.attribute]
+  block = true
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+
+[languages.en]
+  contentDir = "content/en"
+  weight = 1
+[languages.es]
+  contentDir = "content/es"
+  weight = 2
+[languages.de]
+  contentDir = "content/de"
+  weight = 3
+[languages.ja]
+  contentDir = "content/ja"
+  weight = 4
