@@ -9,11 +9,11 @@ Jetfoldは、プレーンなMarkdownファイルのフォルダをそのまま�
 
 ![3カラムレイアウトのメインウインドウ。ビュー、フォルダ、カレンダーのあるサイドバー、Projectsフォルダのノート、画像とタスクリストとタグを含む「Garden Redesign」ノート](/assets/screenshots/01-main-window.webp)
 
-## 目次 {{ "{#contents}" }}
+## 目次 {#contents}
 
 {{< cards section="/guide" cols=2 >}}
 
-## Jetfoldの考え方 {{ "{#the-ideas-behind-jetfold}" }}
+## Jetfoldの考え方 {#the-ideas-behind-jetfold}
 
 - **ファイルはあなたのものです。** Jetfoldはフォルダ内のMarkdownファイルを、入力したとおりに読み書きします。書式を書き換えたり、隠しメタデータを加えたり、ファイル形式を変えたりすることはありません。
 - **見たままが書いたままです。** エディタは読んでいるあいだMarkdownの記号を隠し、カーソルが入るとすぐにまた表示します。ノートは仕上がった見た目のまま、簡単に編集できます。

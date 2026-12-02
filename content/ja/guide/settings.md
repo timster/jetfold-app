@@ -6,11 +6,11 @@ description: テーマ、フォント、保存場所
 
 設定は、開いている[ワークスペース](getting-started.md#choosing-your-notes-folder)のノートフォルダに保存されるので、そのフォルダをどこで開いても同じ設定が適用されます。
 
-## 外観 {{ "{#appearance}" }}
+## 外観 {#appearance}
 
 ![「設定 → 外観」。外観の切り替えとテーマのプレビューがあり、Jetfoldが選択されています](/assets/screenshots/40-settings-general.webp)
 
-### 外観とテーマ {{ "{#appearance-and-theme}" }}
+### 外観とテーマ {#appearance-and-theme}
 
 Jetfoldには11種類のテーマが内蔵されていて、どれにもライトとダークのバージョンがあります（[すべて見る](/themes/)）。Jetfoldテーマでは、**システム設定 → 外観** で設定したアクセントカラーも使われます。
 
@@ -18,7 +18,7 @@ Jetfoldには11種類のテーマが内蔵されていて、どれにもライ�
 
 ![Nordテーマ（ダーク）の同じウインドウ](/assets/screenshots/42-theme-nord.webp)
 
-### 自分のテーマ {{ "{#your-own-theme}" }}
+### 自分のテーマ {#your-own-theme}
 
 ワークスペースにカスタムテーマを設定するには、ノートフォルダ内の`.jetfold`フォルダに`theme.json`というファイルを追加します。このファイルでは元にする内蔵テーマを指定し、変更する色だけを書くので、色1つだけの短いファイルでもかまいません。
 
@@ -64,14 +64,14 @@ Jetfoldには11種類のテーマが内蔵されていて、どれにもライ�
 | `git-added`, `git-modified`, `git-removed` | gitの文字、フォルダのドット、変更行の印 |
 | `syn-keyword`, `syn-string`, `syn-comment`, `syn-number`, `syn-function`, `syn-type`, `syn-property` | コードの色分け |
 
-## ノート {{ "{#notes}" }}
+## ノート {#notes}
 
 **ノート** の設定では、[デイリーノートのパス](daily-notes-and-inbox.md#where-daily-notes-are-saved)、[デイリーノートのテンプレート](daily-notes-and-inbox.md#a-template-for-daily-notes)、[テンプレートフォルダ](daily-notes-and-inbox.md#templates)、[受信フォルダ](daily-notes-and-inbox.md#the-inbox)、[画像のパス](images.md#where-images-are-saved)を設定できます。
 
-### 画像やPDF内のテキストを検索 {{ "{#find-text-in-images-and-pdfs}" }}
+### 画像やPDF内のテキストを検索 {#find-text-in-images-and-pdfs}
 
 デフォルトでオンになっています。文字の認識はMac上で行われます。[画像やPDF内のテキスト](images.md#text-in-images-and-pdfs)を参照してください。
 
-### 削除したノート {{ "{#deleted-notes}" }}
+### 削除したノート {#deleted-notes}
 
 **ゴミ箱フォルダ** を選ぶと、削除したノートはノートフォルダ内の`.trash`フォルダに保存され、同期サービスで同期されます。

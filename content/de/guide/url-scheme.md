@@ -4,7 +4,7 @@ weight: 14
 description: Kurzbefehle, das Teilen-Menü, das Widget „Heute“, Fokusfilter, der Dienst und `jetfold://`-Links
 ---
 
-## Kurzbefehle, Siri und Spotlight {{ "{#shortcuts-siri-and-spotlight}" }}
+## Kurzbefehle, Siri und Spotlight {#shortcuts-siri-and-spotlight}
 
 Mit den Jetfold-Aktionen in der App „Kurzbefehle“ unter „Apps → Jetfold“ baust du Kurzbefehle für deine Notizen.
 
@@ -25,27 +25,27 @@ Einige Aktionen kannst du verwenden, ohne einen Kurzbefehl zu bauen. Frag Siri, 
 - “Open today's note in Jetfold”
 - “Get my tasks from Jetfold”
 
-## Widget „Heute“ {{ "{#today-widget}" }}
+## Widget „Heute“ {#today-widget}
 
 Füge das Jetfold-Widget **Heute** deinem Schreibtisch oder der Mitteilungszentrale hinzu, um zu sehen, was in deinen Notizen fällig ist.
 
 ![Das mittelgroße Widget „Heute“ auf dem Schreibtisch: das Datum neben einer offenen Aufgabe und einem heute fälligen Termin](/assets/screenshots/66-today-widget.webp)
 
-## Fokusfilter {{ "{#focus-filters}" }}
+## Fokusfilter {#focus-filters}
 
 Lass Jetfold zu einem anderen Arbeitsbereich wechseln, solange ein Fokus aktiv ist, zum Beispiel um deine Arbeitsnotizen nur während des Fokus „Arbeit“ zu sehen. Füge einem Fokus unter **Systemeinstellungen → Fokus** einen Jetfold-Filter hinzu und wähle optional eine Ansicht, einen Tag oder einen Ordner, der angezeigt werden soll.
 
 ![Der Jetfold-Fokusfilter in den Systemeinstellungen mit festgelegtem „Arbeitsbereich“ und „Anzeigen“](/assets/screenshots/65-focus-filter.webp)
 
-## Teilen-Menü {{ "{#share-menu}" }}
+## Teilen-Menü {#share-menu}
 
 Teile eine Seite oder Text aus dem Teilen-Menü in Safari und anderen Apps mit Jetfold und sichere ihn als neue Notiz im Eingang oder füge ihn zur heutigen Notiz hinzu.
 
-## Der Dienst {{ "{#the-service}" }}
+## Der Dienst {#the-service}
 
 Wähle in einer beliebigen App Text aus und wähle **Dienste → Neue Jetfold-Notiz mit Auswahl**, um ihn als Notiz in deinem Eingang zu sichern.
 
-## jetfold://-Links {{ "{#jetfold-links}" }}
+## jetfold://-Links {#jetfold-links}
 
 Verwende `jetfold://`-Links in Skripten, Lesezeichen, Kalenderterminen und anderen Apps, um Notizen, Ansichten und Suchen zu öffnen. Um einen Link auf die aktuelle Notiz zu kopieren, wähle **Notiz → Link kopieren**. Um einen Link auf eine Ansicht zu kopieren, klicke in der Seitenleiste mit der rechten Maustaste darauf und wähle **Link kopieren**.
 

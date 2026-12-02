@@ -4,7 +4,7 @@ weight: 14
 description: Atajos, el menú Compartir, el widget Hoy, los filtros de concentración, el servicio y los enlaces `jetfold://`
 ---
 
-## Atajos, Siri y Spotlight {{ "{#shortcuts-siri-and-spotlight}" }}
+## Atajos, Siri y Spotlight {#shortcuts-siri-and-spotlight}
 
 Usa las acciones de Jetfold en la app Atajos, en Apps → Jetfold, para crear atajos para tus notas.
 
@@ -25,27 +25,27 @@ Puedes usar algunas acciones sin crear un atajo. Pídeselo a Siri o escribe una 
 - “Open today's note in Jetfold”
 - “Get my tasks from Jetfold”
 
-## Widget Hoy {{ "{#today-widget}" }}
+## Widget Hoy {#today-widget}
 
 Añade el widget **Hoy** de Jetfold a tu escritorio o al centro de notificaciones para ver lo que vence en tus notas.
 
 ![El widget Hoy mediano en el escritorio: la fecha junto a una tarea abierta y un evento para hoy](/assets/screenshots/66-today-widget.webp)
 
-## Filtros de concentración {{ "{#focus-filters}" }}
+## Filtros de concentración {#focus-filters}
 
 Configura un modo de concentración para que Jetfold cambie a otro espacio de trabajo mientras está activo; por ejemplo, para ver tus notas del trabajo solo durante el modo de concentración Trabajo. Añade un filtro de Jetfold a un modo de concentración en **Ajustes del Sistema → Concentración** y, si quieres, elige una vista, una etiqueta o una carpeta para mostrar.
 
 ![El filtro de concentración de Jetfold en Ajustes del Sistema, con Espacio de trabajo y Mostrar configurados](/assets/screenshots/65-focus-filter.webp)
 
-## Menú Compartir {{ "{#share-menu}" }}
+## Menú Compartir {#share-menu}
 
 Comparte una página o un texto con Jetfold desde el menú Compartir de Safari y de otras apps, y guárdalo como una nota nueva en la carpeta de entrada o añádelo a la nota de hoy.
 
-## El servicio {{ "{#the-service}" }}
+## El servicio {#the-service}
 
 Selecciona texto en cualquier app y elige **Servicios → Nueva nota de Jetfold con la selección** para guardarlo como nota en tu carpeta de entrada.
 
-## Enlaces jetfold:// {{ "{#jetfold-links}" }}
+## Enlaces jetfold:// {#jetfold-links}
 
 Usa enlaces `jetfold://` en scripts, marcadores, eventos de calendario y otras apps para abrir notas, vistas y búsquedas. Para copiar un enlace a la nota en la que estás, elige **Nota → Copiar enlace**. Para copiar un enlace a una vista, haz clic derecho en ella en la barra lateral y elige **Copiar enlace**.
 

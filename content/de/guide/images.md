@@ -8,11 +8,11 @@ Jetfold zeigt Bilder direkt in deinen Notizen an. Andere Dateien wie PDFs und Ta
 
 ![Die Notiz „Garden Redesign“ mit einem Gartenplan als Bild unter einer Überschrift](/assets/screenshots/34-garden-image.webp)
 
-## Bilder hinzufügen {{ "{#adding-images}" }}
+## Bilder hinzufügen {#adding-images}
 
 Wenn du ein Bild in eine Notiz ziehst oder einsetzt, kopiert Jetfold es in deinen Bilderordner (siehe unten) und verlinkt auf die Kopie. Das Original bleibt unverändert. Liegt ein Bild bereits in deinem Notizordner, verlinkt Jetfold es an seinem Ort.
 
-### Von deinem iPhone oder iPad {{ "{#from-your-iphone-or-ipad}" }}
+### Von deinem iPhone oder iPad {#from-your-iphone-or-ipad}
 
 Klicke mit der rechten Maustaste in eine Notiz oder auf eine freie Stelle einer Leinwand und wähle unter dem Namen deines iPhone oder iPad **Foto aufnehmen**, **Dokumente scannen** oder **Skizze hinzufügen**. Das Foto, der Scan oder die Skizze wird dort eingefügt, wo du geklickt hast.
 
@@ -20,7 +20,7 @@ Klicke mit der rechten Maustaste in eine Notiz oder auf eine freie Stelle einer 
 
 Dein iPhone oder iPad muss in der Nähe und mit demselben Apple Account angemeldet sein wie dein Mac.
 
-### Von Hand {{ "{#by-hand}" }}
+### Von Hand {#by-hand}
 
 Du kannst einen normalen Markdown-Bildlink auch von Hand schreiben. Ein Pfad, der mit `/` beginnt, bezieht sich auf die oberste Ebene deines Notizordners. Setze Pfade mit Leerzeichen in `< >`:
 
@@ -28,7 +28,7 @@ Du kannst einen normalen Markdown-Bildlink auch von Hand schreiben. Ein Pfad, de
 ![A description](</.assets/My Screenshot.png>)
 ```
 
-## Wo Bilder gesichert werden {{ "{#where-images-are-saved}" }}
+## Wo Bilder gesichert werden {#where-images-are-saved}
 
 Standardmäßig sichert Jetfold Bilder mit ihrem ursprünglichen Dateinamen in einem versteckten Ordner `.assets` auf der obersten Ebene deines Notizordners. Um den Ort zu ändern, lege **Einstellungen → Notizen → Bildpfad** fest. Das ist eine Vorlage, in der Jetfold Platzhalter in geschweiften Klammern (`{curly braces}`) ausfüllt:
 
@@ -41,7 +41,7 @@ Standardmäßig sichert Jetfold Bilder mit ihrem ursprünglichen Dateinamen in e
 
 `.assets/{note}/{original}` sichert Bilder zum Beispiel in einem eigenen Ordner pro Notiz, und `media/{YYYY}/{uuid}` sichert sie in einem Ordner pro Jahr.
 
-## Andere Dateien {{ "{#other-files}" }}
+## Andere Dateien {#other-files}
 
 Wenn du eine andere Datei auf eine Notiz ziehst, fügt Jetfold sie als Karte mit Vorschau hinzu. **⌘-Klicke** auf eine Karte, um die Datei im Finder zu zeigen.
 
@@ -53,7 +53,7 @@ In der Markdown-Datei ist eine Karte ein normaler Link, der allein in einer Zeil
 [Report.pdf](</.assets/Report.pdf>)
 ```
 
-## Text in Bildern und PDFs {{ "{#text-in-images-and-pdfs}" }}
+## Text in Bildern und PDFs {#text-in-images-and-pdfs}
 
 Jetfold erkennt Text in deinen Bildern und PDFs, etwa auf einem Whiteboard-Foto, einem Kassenbon oder einer mit dem iPhone gescannten Seite. So findest du diese Notizen mit [In Notizen suchen](finding.md#search-in-notes-f). Die Texterkennung läuft vollständig auf deinem Mac.
 
@@ -63,7 +63,7 @@ Klicke mit der rechten Maustaste auf ein Bild oder PDF und wähle **Text aus Bil
 
 ![Das Kontextmenü auf einem Bild in einer Notiz mit „Text aus Bild kopieren“ ganz oben](/assets/screenshots/64-copy-text-from-image.webp)
 
-## Unbenutzte Anhänge {{ "{#unused-attachments}" }}
+## Unbenutzte Anhänge {#unused-attachments}
 
 Wenn du eine Notiz löschst, löscht Jetfold die darin verwendeten Bilder und Dateien nicht. Wähle **Ablage → Unbenutzte Anhänge suchen …**, um Anhänge zu listen, die keine deiner Notizen verwendet, und sie aufzuräumen.
 

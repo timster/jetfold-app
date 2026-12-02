@@ -9,11 +9,11 @@ Tus notas no quedan encerradas en una base de datos ni en un servicio en la nube
 
 ![La ventana principal con tres columnas: la barra lateral con las vistas, las carpetas y el calendario, las notas de la carpeta Projects y la nota Garden Redesign con una imagen, una lista de tareas y una etiqueta](/assets/screenshots/01-main-window.webp)
 
-## Contenido {{ "{#contents}" }}
+## Contenido {#contents}
 
 {{< cards section="/guide" cols=2 >}}
 
-## Las ideas detrás de Jetfold {{ "{#the-ideas-behind-jetfold}" }}
+## Las ideas detrás de Jetfold {#the-ideas-behind-jetfold}
 
 - **Tus archivos te pertenecen.** Jetfold lee y escribe los archivos Markdown de tu carpeta tal como los escribiste. Nunca reescribe tu formato, añade metadatos ocultos ni cambia el formato de archivo.
 - **Lo que ves es lo que escribiste.** El editor oculta los símbolos de Markdown mientras lees y los vuelve a mostrar en cuanto colocas el cursor dentro de ellos, así que una nota parece terminada y sigue siendo fácil de editar.

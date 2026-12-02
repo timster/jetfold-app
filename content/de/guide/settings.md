@@ -6,11 +6,11 @@ description: Themen, Schriften und wo was gespeichert wird
 
 Einstellungen werden im Notizordner des geöffneten [Arbeitsbereichs](getting-started.md#choosing-your-notes-folder) gesichert. Sie gelten also überall, wo du diesen Ordner öffnest.
 
-## Erscheinungsbild {{ "{#appearance}" }}
+## Erscheinungsbild {#appearance}
 
 ![„Einstellungen → Erscheinungsbild“: der Schalter „Erscheinungsbild“ und Vorschauen der Themen, Jetfold ist ausgewählt](/assets/screenshots/40-settings-general.webp)
 
-### Erscheinungsbild und Thema {{ "{#appearance-and-theme}" }}
+### Erscheinungsbild und Thema {#appearance-and-theme}
 
 Jetfold hat elf integrierte Themen, jeweils in einer hellen und einer dunklen Version ([alle ansehen](/themes/)). Das Thema Jetfold verwendet außerdem die Akzentfarbe, die du unter **Systemeinstellungen → Erscheinungsbild** festlegst.
 
@@ -18,7 +18,7 @@ Jetfold hat elf integrierte Themen, jeweils in einer hellen und einer dunklen Ve
 
 ![Dasselbe Fenster im Thema Nord, dunkel](/assets/screenshots/42-theme-nord.webp)
 
-### Ein eigenes Thema {{ "{#your-own-theme}" }}
+### Ein eigenes Thema {#your-own-theme}
 
 Um einem Arbeitsbereich ein eigenes Thema zu geben, lege eine Datei namens `theme.json` im Ordner `.jetfold` in deinem Notizordner an. Die Datei nennt ein integriertes Thema als Ausgangspunkt und listet nur die Farben, die sich ändern sollen. Sie kann also aus einer einzigen Farbe bestehen:
 
@@ -64,14 +64,14 @@ Um einem Arbeitsbereich ein eigenes Thema zu geben, lege eine Datei namens `them
 | `git-added`, `git-modified`, `git-removed` | Git-Buchstaben, Ordnerpunkte und Markierungen geänderter Zeilen |
 | `syn-keyword`, `syn-string`, `syn-comment`, `syn-number`, `syn-function`, `syn-type`, `syn-property` | Syntaxhervorhebung |
 
-## Notizen {{ "{#notes}" }}
+## Notizen {#notes}
 
 In den Einstellungen unter **Notizen** legst du den [Pfad der Tagesnotiz](daily-notes-and-inbox.md#where-daily-notes-are-saved) und die [Vorlage für Tagesnotizen](daily-notes-and-inbox.md#a-template-for-daily-notes), den [Vorlagenordner](daily-notes-and-inbox.md#templates), den [Eingangsordner](daily-notes-and-inbox.md#the-inbox) und den [Bildpfad](images.md#where-images-are-saved) fest.
 
-### Text in Bildern und PDFs finden {{ "{#find-text-in-images-and-pdfs}" }}
+### Text in Bildern und PDFs finden {#find-text-in-images-and-pdfs}
 
 Standardmäßig eingeschaltet. Der Text wird auf deinem Mac erkannt. Siehe [Text in Bildern und PDFs](images.md#text-in-images-and-pdfs).
 
-### Gelöschte Notizen {{ "{#deleted-notes}" }}
+### Gelöschte Notizen {#deleted-notes}
 
 **Papierkorbordner** bewahrt gelöschte Notizen in einem Ordner `.trash` in deinem Notizordner auf, wo dein Sync-Dienst sie synchronisiert.

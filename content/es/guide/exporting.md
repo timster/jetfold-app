@@ -14,17 +14,17 @@ Exporta una nota para compartirla con personas que no usan Jetfold o para abrirl
 | **TextBundle** | El Markdown y las imágenes en un solo paquete que otras apps de Markdown pueden abrir |
 | **Texto sin formato** | El texto sin los símbolos de Markdown |
 
-## HTML, PDF y EPUB {{ "{#html-pdf-and-epub}" }}
+## HTML, PDF y EPUB {#html-pdf-and-epub}
 
 Estas exportaciones conservan el formato, los colores del código, las fórmulas y las imágenes, con un estilo claro y limpio.
 
 ![Atlas Launch Plan exportada como PDF: encabezados, una cita, una tabla y una lista de tareas](/assets/screenshots/39-pdf-export.webp)
 
-## TextBundle {{ "{#textbundle}" }}
+## TextBundle {#textbundle}
 
 Un TextBundle es un único archivo con el Markdown de una nota y copias de sus imágenes. Muchas apps de Markdown abren archivos TextBundle directamente, así que es la forma más sencilla de pasar una nota con imágenes a otra app.
 
-## Lienzos {{ "{#canvases}" }}
+## Lienzos {#canvases}
 
 **Archivo → Exportar** ofrece estos formatos para los lienzos:
 

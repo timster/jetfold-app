@@ -14,17 +14,17 @@ Jetfoldを使っていない人とノートを共有したり、ほかのアプ�
 | **TextBundle** | Markdownと画像を1つにまとめたパッケージ。ほかのMarkdownアプリで開けます |
 | **プレーンテキスト** | Markdownの記号を除いたテキスト |
 
-## HTML、PDF、EPUB {{ "{#html-pdf-and-epub}" }}
+## HTML、PDF、EPUB {#html-pdf-and-epub}
 
 これらの書き出しでは、書式、コードの色、数式、画像が、すっきりしたライトなスタイルで保たれます。
 
 ![PDFとして書き出した「Atlas Launch Plan」。見出し、引用、表、タスクリスト](/assets/screenshots/39-pdf-export.webp)
 
-## TextBundle {{ "{#textbundle}" }}
+## TextBundle {#textbundle}
 
 TextBundleは、ノートのMarkdownと、ノート内の画像のコピーを1つにまとめたファイルです。多くのMarkdownアプリはTextBundleを直接開けるので、画像付きのノートをほかのアプリに移すにはこれが一番簡単な方法です。
 
-## キャンバス {{ "{#canvases}" }}
+## キャンバス {#canvases}
 
 **ファイル → 書き出す** では、キャンバスを次のフォーマットで書き出せます。
 

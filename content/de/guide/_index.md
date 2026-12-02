@@ -9,11 +9,11 @@ Deine Notizen stecken nicht in einer Datenbank oder einem Cloud-Dienst fest. Es 
 
 ![Das Hauptfenster mit drei Spalten: die Seitenleiste mit Ansichten, Ordnern und dem Kalender, die Notizen im Ordner „Projects“ und die Notiz „Garden Redesign“ mit einem Bild, einer Aufgabenliste und einem Tag](/assets/screenshots/01-main-window.webp)
 
-## Inhalt {{ "{#contents}" }}
+## Inhalt {#contents}
 
 {{< cards section="/guide" cols=2 >}}
 
-## Die Ideen hinter Jetfold {{ "{#the-ideas-behind-jetfold}" }}
+## Die Ideen hinter Jetfold {#the-ideas-behind-jetfold}
 
 - **Deine Dateien gehören dir.** Jetfold liest und schreibt die Markdown-Dateien in deinem Ordner genau so, wie du sie getippt hast. Jetfold formatiert nichts um, fügt keine versteckten Metadaten hinzu und ändert das Dateiformat nicht.
 - **Du siehst, was du geschrieben hast.** Der Editor blendet Markdown-Zeichen beim Lesen aus und zeigt sie wieder, sobald der Cursor darin steht. So sieht eine Notiz fertig aus und lässt sich trotzdem leicht bearbeiten.

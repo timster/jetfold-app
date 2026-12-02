@@ -4,7 +4,7 @@ weight: 1
 description: Elige una carpeta y escribe tu primera nota
 ---
 
-## Elegir tu carpeta de notas {{ "{#choosing-your-notes-folder}" }}
+## Elegir tu carpeta de notas {#choosing-your-notes-folder}
 
 La primera vez que abres Jetfold, te pide una carpeta. Elige cualquier carpeta con archivos Markdown, o una vacía. Jetfold no modifica tus archivos.
 
@@ -14,7 +14,7 @@ La primera vez que abres Jetfold, te pide una carpeta. Elige cualquier carpeta c
 
 Jetfold trata una carpeta de notas como un **espacio de trabajo** y guarda los ajustes del espacio de trabajo en esa carpeta. Para abrir otro espacio de trabajo, elige **Archivo → Abrir carpeta…**. Para cambiar de un espacio de trabajo a otro, usa **Archivo → Abrir espacio de trabajo**.
 
-## La prueba gratuita {{ "{#the-free-trial}" }}
+## La prueba gratuita {#the-free-trial}
 
 Puedes usar Jetfold gratis durante 14 días. Para seguir escribiendo después, desbloquéalo con una compra única. No hay suscripción.
 
@@ -22,7 +22,7 @@ Cuando termina la prueba, puedes seguir abriendo, leyendo, buscando y exportando
 
 Si compraste Jetfold en otro Mac, usa **Restaurar compras** en **Ajustes → General** para desbloquearlo en este.
 
-## La ventana principal {{ "{#the-main-window}" }}
+## La ventana principal {#the-main-window}
 
 La ventana principal tiene tres columnas: tus carpetas, las notas de la carpeta seleccionada y el editor.
 
@@ -32,17 +32,17 @@ Para añadir o quitar botones de la barra de herramientas, elige **Visualizació
 
 Pulsa **⌘1**, **⌘2** o **⌘3** para mostrar una, dos o las tres columnas.
 
-### Desactivar lo que no usas {{ "{#turning-off-what-you-dont-use}" }}
+### Desactivar lo que no usas {#turning-off-what-you-dont-use}
 
 Desactiva secciones de la barra lateral en **Visualización → Barra lateral** y detalles de la lista de notas en **Visualización → Lista de notas**.
 
 ![Jetfold con todo desactivado salvo las carpetas: la carpeta de notas y sus subcarpetas, una lista con solo los títulos de las notas y la nota Garden Redesign](/assets/screenshots/61-minimal.webp)
 
-## Crear tu primera nota {{ "{#creating-your-first-note}" }}
+## Crear tu primera nota {#creating-your-first-note}
 
 Pulsa **⌘N** para crear una nota. Jetfold guarda mientras escribes.
 
-## Guardado y cambios externos {{ "{#saving-and-outside-changes}" }}
+## Guardado y cambios externos {#saving-and-outside-changes}
 
 Si editas una nota en otra app, o un servicio de sincronización descarga una versión nueva, Jetfold actualiza automáticamente la nota abierta.
 
@@ -50,10 +50,10 @@ Si una nota cambia en el disco **mientras tienes cambios sin guardar**, Jetfold 
 
 ![La barra «Esta nota ha cambiado en el disco.» sobre una nota, con los botones Conservar la mía y Usar la versión del disco](/assets/screenshots/04-conflict.webp)
 
-## Apariencia {{ "{#appearance}" }}
+## Apariencia {#appearance}
 
 Jetfold usa la apariencia clara u oscura que tengas configurada en tu Mac. Elige otro tema en **Ajustes → Apariencia**. Consulta [Ajustes y temas](settings.md#appearance-and-theme).
 
-## Idioma {{ "{#language}" }}
+## Idioma {#language}
 
 Jetfold está disponible en inglés, español, alemán y japonés, y usa el idioma configurado en tu Mac.

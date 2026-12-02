@@ -6,11 +6,11 @@ description: Temas, tipos de letra y dónde se guarda cada cosa
 
 Los ajustes se guardan en la carpeta de notas del [espacio de trabajo](getting-started.md#choosing-your-notes-folder) abierto, así que se aplican dondequiera que abras esa carpeta.
 
-## Apariencia {{ "{#appearance}" }}
+## Apariencia {#appearance}
 
 ![Ajustes → Apariencia: el selector de apariencia y las previsualizaciones de los temas, con Jetfold seleccionado](/assets/screenshots/40-settings-general.webp)
 
-### Apariencia y tema {{ "{#appearance-and-theme}" }}
+### Apariencia y tema {#appearance-and-theme}
 
 Jetfold incluye once temas, todos con versión clara y oscura ([verlos todos](/themes/)). El tema Jetfold también usa el color de acento que configures en **Ajustes del Sistema → Apariencia**.
 
@@ -18,7 +18,7 @@ Jetfold incluye once temas, todos con versión clara y oscura ([verlos todos](/t
 
 ![La misma ventana con el tema Nord oscuro](/assets/screenshots/42-theme-nord.webp)
 
-### Tu propio tema {{ "{#your-own-theme}" }}
+### Tu propio tema {#your-own-theme}
 
 Para darle a un espacio de trabajo un tema personalizado, añade un archivo llamado `theme.json` a la carpeta `.jetfold` dentro de la carpeta de notas. El archivo indica un tema integrado como punto de partida y solo los colores que quieres cambiar, así que puede ser tan breve como un solo color:
 
@@ -64,14 +64,14 @@ Para darle a un espacio de trabajo un tema personalizado, añade un archivo llam
 | `git-added`, `git-modified`, `git-removed` | Las letras de git, los puntos de las carpetas y las marcas de líneas modificadas |
 | `syn-keyword`, `syn-string`, `syn-comment`, `syn-number`, `syn-function`, `syn-type`, `syn-property` | El resaltado de código |
 
-## Notas {{ "{#notes}" }}
+## Notas {#notes}
 
 En los ajustes de **Notas**, puedes configurar la [ruta de la nota diaria](daily-notes-and-inbox.md#where-daily-notes-are-saved) y la [plantilla diaria](daily-notes-and-inbox.md#a-template-for-daily-notes), la [carpeta de plantillas](daily-notes-and-inbox.md#templates), la [carpeta de entrada](daily-notes-and-inbox.md#the-inbox) y la [ruta de las imágenes](images.md#where-images-are-saved).
 
-### Buscar texto en imágenes y PDF {{ "{#find-text-in-images-and-pdfs}" }}
+### Buscar texto en imágenes y PDF {#find-text-in-images-and-pdfs}
 
 Activado de forma predeterminada. El texto se reconoce en tu Mac. Consulta [Texto en imágenes y PDF](images.md#text-in-images-and-pdfs).
 
-### Notas eliminadas {{ "{#deleted-notes}" }}
+### Notas eliminadas {#deleted-notes}
 
 **Carpeta de papelera** guarda las notas eliminadas en una carpeta `.trash` dentro de tu carpeta de notas, donde tu servicio de sincronización las sincroniza.

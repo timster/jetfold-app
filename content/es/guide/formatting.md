@@ -6,7 +6,7 @@ description: Encabezados, listas, tablas, fórmulas matemáticas y más
 
 Esta página recoge el Markdown que puedes escribir en una nota y cómo lo muestra Jetfold. Escríbelo a mano o usa el [menú Formato](writing.md#the-format-menu) y el [menú de barra](writing.md#the-slash-menu).
 
-## Encabezados {{ "{#headings}" }}
+## Encabezados {#headings}
 
 Empieza una línea con entre uno y seis caracteres `#` y un espacio:
 
@@ -16,7 +16,7 @@ Empieza una línea con entre uno y seis caracteres `#` y un espacio:
 ### Heading 3
 ```
 
-## Énfasis {{ "{#emphasis}" }}
+## Énfasis {#emphasis}
 
 | Escribes | Ves |
 |---|---|
@@ -27,19 +27,19 @@ Empieza una línea con entre uno y seis caracteres `#` y un espacio:
 | `==highlight==` | texto resaltado con el color de tu tema |
 | `` `inline code` `` | `inline code` en tipo de letra monoespaciado |
 
-## Listas {{ "{#lists}" }}
+## Listas {#lists}
 
 Empieza una línea con `- ` para una viñeta, o con `1. ` para una lista numerada. Pulsa **Tab** o **⇧Tab** para cambiar la sangría.
 
 Pulsa **⌥↑** o **⌥↓** para subir o bajar un elemento de lista junto con sus subelementos.
 
-## Tareas {{ "{#tasks}" }}
+## Tareas {#tasks}
 
 Empieza una línea con `- [ ] ` para una tarea, o con `- [x] ` para una tarea completada. Pulsa **⌘.** para marcarla como hecha.
 
 Las tareas de todas tus notas aparecen en la [vista Tareas](views-and-tags.md#tasks-and-agenda). Para ponerle una fecha límite a una tarea, añade una [@fecha](finding.md#dates-and-the-agenda).
 
-## Citas {{ "{#quotes}" }}
+## Citas {#quotes}
 
 Empieza una línea con `> `.
 
@@ -48,7 +48,7 @@ Empieza una línea con `> `.
 > is to have lots of ideas.
 ```
 
-## Avisos {{ "{#callouts}" }}
+## Avisos {#callouts}
 
 Un aviso es una cita que empieza con un tipo entre corchetes. Jetfold lo muestra como un recuadro de color con un icono:
 
@@ -61,11 +61,11 @@ Un aviso es una cita que empieza con un tipo entre corchetes. Jetfold lo muestra
 
 Los tipos principales son `note`, `tip`, `important`, `warning` y `caution`. Los avisos son Markdown normal, así que otras apps los muestran como citas corrientes.
 
-## Líneas horizontales {{ "{#horizontal-rules}" }}
+## Líneas horizontales {#horizontal-rules}
 
 Una línea que solo contiene `---` se muestra como un separador horizontal.
 
-## Enlaces {{ "{#links}" }}
+## Enlaces {#links}
 
 `[text](https://example.com)` se muestra como un enlace con el texto «text». Haz **⌘-clic** en un enlace para abrirlo.
 
@@ -74,7 +74,7 @@ Una línea que solo contiene `---` se muestra como un separador horizontal.
 
 Para enlazar notas entre sí, los [wikilinks](links.md) suelen ser más cómodos.
 
-## Código {{ "{#code}" }}
+## Código {#code}
 
 Rodea el texto con comillas invertidas para el código en línea: `` `npm install` ``. Para un bloque de código, pon el código entre dos líneas de tres comillas invertidas, con el nombre de un lenguaje para resaltar la sintaxis:
 
@@ -87,7 +87,7 @@ def greet(name):
 
 ![Git Cheatsheet: bloques de código con colores de sintaxis y pequeñas etiquetas de lenguaje](/assets/screenshots/14-code-blocks.webp)
 
-## Tablas {{ "{#tables}" }}
+## Tablas {#tables}
 
 Jetfold muestra las tablas de Markdown como una cuadrícula que puedes editar directamente:
 
@@ -102,7 +102,7 @@ Coloca el puntero sobre el borde de una fila o columna para ver un tirador con e
 
 ![La receta Sourdough con una tabla de ingredientes, números alineados a la derecha y un método numerado debajo](/assets/screenshots/15-table.webp)
 
-## Matemáticas {{ "{#math}" }}
+## Matemáticas {#math}
 
 Escribe fórmulas en LaTeX entre signos de dólar: `$E = mc^2$` para una fórmula dentro de la línea, o líneas con `$$` para un bloque:
 
@@ -116,7 +116,7 @@ Las cantidades de dinero normales, como «$5 and $10», se quedan como texto sin
 
 ![Statistics Basics con una fórmula dentro de una frase y una fórmula destacada debajo](/assets/screenshots/16-math.webp)
 
-## Diagramas {{ "{#diagrams}" }}
+## Diagramas {#diagrams}
 
 Jetfold dibuja como diagrama un bloque de código en el lenguaje `mermaid`. Escribe como texto diagramas de flujo, diagramas de secuencia, cronologías, gráficos circulares y otros diagramas.
 
@@ -133,7 +133,7 @@ flowchart LR
 
 Para ver todos los tipos de diagrama, consulta la [documentación de Mermaid](https://mermaid.js.org/intro/).
 
-### Iconos en los diagramas {{ "{#icons-in-diagrams}" }}
+### Iconos en los diagramas {#icons-in-diagrams}
 
 Los diagramas de flujo y de estados pueden mostrar iconos de [Font Awesome Free](https://fontawesome.com/search?ic=free-collection). Escribe `fa:fa-` y el nombre del icono en una etiqueta para poner el icono junto al texto. En un diagrama de flujo, también puedes usar un icono como nodo completo: ponle una etiqueta al nodo y define un `icon` en la línea siguiente.
 
@@ -148,11 +148,11 @@ flowchart LR
 
 Quita `fa-` del nombre cuando el icono sea el nodo. Empieza por `far:` en lugar de `fa:` para un icono con contorno, o por `fab:` para el logotipo de una marca, como `fab:fa-github`. Los iconos no aparecen en los diagramas de secuencia.
 
-## Imágenes {{ "{#images}" }}
+## Imágenes {#images}
 
 Jetfold muestra `![description](path/to/image.png)` como una imagen dentro de la nota. Para añadir una, suéltala o pégala; consulta [Imágenes](images.md).
 
-## Notas al pie {{ "{#footnotes}" }}
+## Notas al pie {#footnotes}
 
 Pon `[^1]` donde vaya la nota al pie y escríbela en una línea que empiece por `[^1]:`, normalmente al final de la nota. Coloca el puntero sobre el número de una nota al pie para leerla.
 
@@ -162,11 +162,11 @@ Plain text lasts[^1] and reads well everywhere.
 [^1]: Text files from the 1970s still open today.
 ```
 
-## Comentarios {{ "{#comments}" }}
+## Comentarios {#comments}
 
 El texto entre `<!-- like this -->` permanece en el archivo, pero no aparece en las exportaciones. Pulsa **⌘/** para comentar la selección o la línea actual.
 
-## Propiedades {{ "{#properties}" }}
+## Propiedades {#properties}
 
 Una nota puede empezar con propiedades en YAML entre dos líneas `---`, el formato que usan muchas herramientas de Markdown. Jetfold muestra las propiedades en un panel en la parte superior de la nota.
 
@@ -180,7 +180,7 @@ due: 2026-10-20
 
 ![Las propiedades mostradas en un panel: status, las etiquetas como fichas, aliases y una fecha de vencimiento](/assets/screenshots/50-front-matter.webp)
 
-## Chuleta de formato {{ "{#a-formatting-cheat-sheet}" }}
+## Chuleta de formato {#a-formatting-cheat-sheet}
 
 ```markdown
 # Heading 1

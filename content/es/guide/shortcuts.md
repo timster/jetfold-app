@@ -6,13 +6,13 @@ description: Todos los atajos de teclado de Jetfold
 
 Ejecuta cualquier comando desde la paleta de comandos (⌘P), incluidos los que no tienen atajo.
 
-## Cambiar los atajos {{ "{#changing-shortcuts}" }}
+## Cambiar los atajos {#changing-shortcuts}
 
 Puedes personalizar los atajos de teclado en **Ajustes → Atajos**. Si otro comando ya usa esas teclas, Jetfold te pregunta antes de mover el atajo. No puedes usar atajos reservados por macOS, como ⌘Q.
 
 Tus atajos se aplican en todos los espacios de trabajo y se guardan en un archivo `shortcuts.json`. Consulta la [referencia de shortcuts.json](shortcuts-file.md), que enumera todos los comandos.
 
-## Notas y ventanas {{ "{#notes-and-windows}" }}
+## Notas y ventanas {#notes-and-windows}
 
 | Acción | Atajo |
 |---|---|
@@ -29,7 +29,7 @@ Tus atajos se aplican en todos los espacios de trabajo y se guardan en un archiv
 | Quitar la etiqueta seleccionada de todas las notas | ⌘⌫ |
 | Mostrar la ventana principal | ⌘0 |
 
-## Buscar {{ "{#finding}" }}
+## Buscar {#finding}
 
 | Acción | Atajo |
 |---|---|
@@ -42,7 +42,7 @@ Tus atajos se aplican en todos los espacios de trabajo y se guardan en un archiv
 | Atrás / Adelante | ⌘[ / ⌘] |
 | Buscar y reemplazar | ⌥⌘F |
 
-## Visualización {{ "{#view}" }}
+## Visualización {#view}
 
 | Acción | Atajo |
 |---|---|
@@ -53,7 +53,7 @@ Tus atajos se aplican en todos los espacios de trabajo y se guardan en un archiv
 | Plegar o desplegar la sección o el elemento de lista | ⌘' |
 | Mostrar código Markdown | ⌃⌘U |
 
-## Formato {{ "{#formatting}" }}
+## Formato {#formatting}
 
 | Acción | Atajo |
 |---|---|
@@ -68,7 +68,7 @@ Tus atajos se aplican en todos los espacios de trabajo y se guardan en un archiv
 | Borrar formato | ⌥⌘⌫ |
 | Aumentar / reducir la sangría de un elemento de lista | Tab / ⇧Tab |
 
-## Selección y edición {{ "{#selection-and-editing}" }}
+## Selección y edición {#selection-and-editing}
 
 | Acción | Atajo |
 |---|---|
@@ -85,20 +85,20 @@ Tus atajos se aplican en todos los espacios de trabajo y se guardan en un archiv
 | Volver a un solo cursor | Esc |
 | Pegar y adaptar estilo | ⇧⌥⌘V |
 
-## En la lista de notas {{ "{#in-the-note-list}" }}
+## En la lista de notas {#in-the-note-list}
 
 | Acción | Atajo |
 |---|---|
 | Abrir en una ventana nueva | Doble clic |
 
-## En la paleta {{ "{#in-the-palette}" }}
+## En la paleta {#in-the-palette}
 
 | Acción | Atajo |
 |---|---|
 | Elegir | ⌃P / ⌃N, además de ↑ / ↓ |
 | Cambiar de Ir a la nota a la búsqueda de texto | escribe `/` |
 
-## En un lienzo {{ "{#on-a-canvas}" }}
+## En un lienzo {#on-a-canvas}
 
 | Acción | Atajo |
 |---|---|

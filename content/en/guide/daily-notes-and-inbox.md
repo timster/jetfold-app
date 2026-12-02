@@ -54,16 +54,16 @@ Templates can include placeholders, which Jetfold fills in when you use the temp
 
 | Placeholder | Becomes |
 |---|---|
-| `{{ "{{date}}" }}` | Today's date: `2026-10-13` |
-| `{{ "{{time}}" }}` | The time: `14:05` |
-| `{{ "{{date:dddd, MMMM D}}" }}` | The date in any [format](#date-format-codes): `Tuesday, October 13` |
-| `{{ "{{time:HH.mm}}" }}` | The time in any format: `14.05` |
-| `{{ "{{cursor}}" }}` | Where the cursor is placed after you name the note |
+| `{{date}}` | Today's date: `2026-10-13` |
+| `{{time}}` | The time: `14:05` |
+| `{{date:dddd, MMMM D}}` | The date in any [format](#date-format-codes): `Tuesday, October 13` |
+| `{{time:HH.mm}}` | The time in any format: `14.05` |
+| `{{cursor}}` | Where the cursor is placed after you name the note |
 
 For example:
 
 ```markdown
-## {{ "{{date:dddd, MMMM D}}" }}
+## {{date:dddd, MMMM D}}
 
 **Attendees:** {{cursor}}
 

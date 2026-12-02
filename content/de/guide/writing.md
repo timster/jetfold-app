@@ -12,29 +12,29 @@ Jetfold sichert genau die Zeichen, die du getippt hast. Deine Dateien kannst du 
 
 Die Markdown-Syntax für jedes Format findest du unter [Formatierung](formatting.md).
 
-## Das Menü „Format“ {{ "{#the-format-menu}" }}
+## Das Menü „Format“ {#the-format-menu}
 
 Formatbefehle sind **Schalter**: Führe einen Befehl noch einmal aus, um die Formatierung zu entfernen.
 
 ![Das geöffnete Menü „Format“ mit Symbolen neben den Befehlen und den Untermenüs „Überschriften“ und „Tabelle“](/assets/screenshots/12-format-menu.webp)
 
-## Das Slash-Menü {{ "{#the-slash-menu}" }}
+## Das Slash-Menü {#the-slash-menu}
 
 Tippe `/` am Anfang einer Zeile, um eine Überschrift, Liste, einen Hinweis, eine Tabelle, ein Diagramm, ein Datum oder eine deiner [Vorlagen](daily-notes-and-inbox.md#templates) einzufügen, ohne dir das Markdown merken zu müssen.
 
 ![Das Slash-Menü unter „/“, gruppiert in Text, Listen, Hinweise, Blöcke, Einfügen und Vorlagen](/assets/screenshots/48-slash-menu.webp)
 
-## Emoji {{ "{#emoji}" }}
+## Emoji {#emoji}
 
 Tippe den Namen eines Emoji zwischen Doppelpunkten, etwa `:tada:`, um 🎉 anzuzeigen. In der Notiz bleibt der Text `:tada:` stehen, den auch GitHub als Emoji anzeigt. Tippe `:ta`, um aus passenden Emoji zu wählen.
 
-## Abschnitte und Listen einklappen {{ "{#folding-sections-and-lists}" }}
+## Abschnitte und Listen einklappen {#folding-sections-and-lists}
 
 Drücke **⌘'**, um den Abschnitt oder Listeneintrag am Cursor einzuklappen. **Darstellung → Alle einklappen** klappt alle Abschnitte ein.
 
 ![„Atlas Launch Plan“ mit dem Abschnitt „Milestones“, eingeklappt zu einer •••-Pille, und dem Einklapppfeil neben der Überschrift](/assets/screenshots/13-fold.webp)
 
-## Rechner {{ "{#calculator}" }}
+## Rechner {#calculator}
 
 Tippe eine Rechnung gefolgt von `=`, und Jetfold schlägt das Ergebnis vor.
 
@@ -44,21 +44,21 @@ Tippe eine Rechnung gefolgt von `=`, und Jetfold schlägt das Ergebnis vor.
 
 Variablen funktionieren auch. Nach einer Zeile wie `x=265,000` tippst du `x+43534=`, und Jetfold schlägt `308,534` vor.
 
-## Aus anderen Apps einsetzen {{ "{#pasting-from-other-apps}" }}
+## Aus anderen Apps einsetzen {#pasting-from-other-apps}
 
 Wenn du Text aus einer Webseite, einer E-Mail oder einer Textverarbeitung einsetzt, wandelt Jetfold ihn mitsamt Formatierung in Markdown um. Um nur den Text einzusetzen, wähle **Bearbeiten → Einsetzen und Stil anpassen** (⇧⌥⌘V).
 
-## Auswählen {{ "{#selecting}" }}
+## Auswählen {#selecting}
 
 Mit **Auswahl erweitern** (⌃⇧⌘→) wählst du ein größeres Stück Text um den Cursor aus: erst das Wort, dann den Satz, den Absatz, den Abschnitt und schließlich die ganze Notiz. Mit **Auswahl verkleinern** (⌃⇧⌘←) gehst du schrittweise zurück.
 
 ![Das Menü „Auswahl“: Auswahl erweitern und verkleinern, Auswahl auf Zeile erweitern, die Befehle für Vorkommen und die Befehle für mehrere Cursor](/assets/screenshots/18-selection-menu.webp)
 
-### Mehrere Cursor {{ "{#multiple-cursors}" }}
+### Mehrere Cursor {#multiple-cursors}
 
 Tippen, Löschen und Formatieren wirken an allen Cursorn. Die Kurzbefehle findest du unter [Auswahl und Bearbeiten](shortcuts.md#selection-and-editing).
 
-## Suchen und ersetzen {{ "{#find-and-replace}" }}
+## Suchen und ersetzen {#find-and-replace}
 
 Drücke in der Suchleiste **⌥Return**, um an jeden Treffer einen Cursor zu setzen.
 
@@ -66,19 +66,19 @@ Drücke in der Suchleiste **⌥Return**, um an jeden Treffer einen Cursor zu set
 
 Um in *allen* Notizen zu suchen, verwende **In Notizen suchen** (⇧⌘F); siehe [Dinge finden](finding.md).
 
-## Fokusmodus {{ "{#focus-mode}" }}
+## Fokusmodus {#focus-mode}
 
 Schalte **Darstellung → Fokusmodus** (⇧⌘J) ein, um alles außer dem Absatz abzublenden, an dem du schreibst. Die aktuelle Zeile bleibt dabei in der Fenstermitte, wie Papier in einer Schreibmaschine.
 
-## Markdown-Quelltext {{ "{#markdown-source}" }}
+## Markdown-Quelltext {#markdown-source}
 
 Schalte **Darstellung → Markdown-Quelltext anzeigen** (⌃⌘U) ein, um das reine Markdown aller Notizen in der Monospace-Schrift zu sehen. Links, Bilder und Formatierung erscheinen so, wie du sie getippt hast. Die Einstellung gilt für alle Arbeitsbereiche.
 
-## Zeilennummern {{ "{#line-numbers}" }}
+## Zeilennummern {#line-numbers}
 
 Schalte **Darstellung → Zeilennummern** ein, um die Zeilen in allen Arbeitsbereichen zu nummerieren. Ein umbrochener Absatz zählt als eine Zeile.
 
-## Vim-Modus {{ "{#vim-mode}" }}
+## Vim-Modus {#vim-mode}
 
 Schalte **Darstellung → Vim-Modus** ein, um Notizen in allen Arbeitsbereichen mit Vim-Tastenbelegung zu bearbeiten. Notizen öffnen sich im Normal-Modus. Bewegungen, Textobjekte, Makros und `:s` funktionieren wie in Vim.
 

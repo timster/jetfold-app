@@ -8,11 +8,11 @@ Un lienzo es un tablero infinito para pensar de forma visual. Distribuye textos,
 
 Los lienzos se guardan como archivos `.canvas` en tu carpeta de notas, en el formato abierto [JSON Canvas](https://jsoncanvas.org), así que otras apps compatibles con ese formato pueden abrirlos.
 
-## Crear un lienzo {{ "{#making-a-canvas}" }}
+## Crear un lienzo {#making-a-canvas}
 
 Elige **Archivo → Nuevo lienzo**, o haz clic derecho en una carpeta y elige **Nuevo lienzo**.
 
-## Añadir tarjetas {{ "{#adding-cards}" }}
+## Añadir tarjetas {#adding-cards}
 
 | Para añadir | Haz esto |
 |---|---|
@@ -25,15 +25,15 @@ Las tarjetas de texto se escriben en Markdown, como una nota, con encabezados, l
 
 Haz doble clic en una tarjeta de nota para editar la nota en el lienzo.
 
-## Organizar {{ "{#arranging}" }}
+## Organizar {#arranging}
 
 Para mantener varias tarjetas juntas, selecciónalas y elige **Grupo**.
 
-## Flechas {{ "{#arrows}" }}
+## Flechas {#arrows}
 
 Arrastra desde el punto del borde de una tarjeta hasta otra tarjeta para conectarlas, o hasta un espacio vacío para crear una tarjeta nueva conectada. Haz doble clic en una flecha para ponerle una etiqueta.
 
-## Desplazarse {{ "{#moving-around}" }}
+## Desplazarse {#moving-around}
 
 | Para | Haz esto |
 |---|---|
@@ -41,12 +41,12 @@ Arrastra desde el punto del borde de una tarjeta hasta otra tarjeta para conecta
 | Ajustar a la selección | **⇧2** |
 | Tamaño real | **⇧0** |
 
-## Teclas en un lienzo {{ "{#keys-on-a-canvas}" }}
+## Teclas en un lienzo {#keys-on-a-canvas}
 
 Consulta [En un lienzo](shortcuts.md#on-a-canvas) para ver las teclas.
 
 Haz clic derecho en una tarjeta para ver más opciones, como **Convertir en nota**, que convierte una tarjeta de texto en una nota independiente.
 
-## Los lienzos y el resto de Jetfold {{ "{#canvases-and-the-rest-of-jetfold}" }}
+## Los lienzos y el resto de Jetfold {#canvases-and-the-rest-of-jetfold}
 
 Puedes buscar un lienzo por el texto de sus tarjetas. Si una nota está en un lienzo, el lienzo aparece en los enlaces entrantes de la nota, y al renombrar la nota se actualiza el lienzo. Usa **Archivo → Exportar** para guardar un lienzo como PDF, imagen PNG, página web o Markdown (consulta [Exportar](exporting.md#canvases)).

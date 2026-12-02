@@ -6,13 +6,13 @@ description: Alle Tastaturkurzbefehle in Jetfold
 
 Führe jeden Befehl aus der Befehlspalette (⌘P) aus, auch Befehle ohne Kurzbefehl.
 
-## Kurzbefehle ändern {{ "{#changing-shortcuts}" }}
+## Kurzbefehle ändern {#changing-shortcuts}
 
 Du kannst Tastaturkurzbefehle unter **Einstellungen → Kurzbefehle** anpassen. Verwendet bereits ein anderer Befehl diese Tasten, fragt Jetfold nach, bevor der Kurzbefehl übertragen wird. Kurzbefehle, die macOS reserviert, wie ⌘Q, kannst du nicht verwenden.
 
 Deine Kurzbefehle gelten in allen Arbeitsbereichen und werden in einer Datei `shortcuts.json` gesichert. Siehe die [Referenz zu shortcuts.json](shortcuts-file.md), die alle Befehle auflistet.
 
-## Notizen und Fenster {{ "{#notes-and-windows}" }}
+## Notizen und Fenster {#notes-and-windows}
 
 | Aktion | Kurzbefehl |
 |---|---|
@@ -29,7 +29,7 @@ Deine Kurzbefehle gelten in allen Arbeitsbereichen und werden in einer Datei `sh
 | Ausgewählten Tag aus allen Notizen entfernen | ⌘⌫ |
 | Hauptfenster anzeigen | ⌘0 |
 
-## Finden {{ "{#finding}" }}
+## Finden {#finding}
 
 | Aktion | Kurzbefehl |
 |---|---|
@@ -42,7 +42,7 @@ Deine Kurzbefehle gelten in allen Arbeitsbereichen und werden in einer Datei `sh
 | Zurück / Vorwärts | ⌘[ / ⌘] |
 | Suchen und ersetzen | ⌥⌘F |
 
-## Darstellung {{ "{#view}" }}
+## Darstellung {#view}
 
 | Aktion | Kurzbefehl |
 |---|---|
@@ -53,7 +53,7 @@ Deine Kurzbefehle gelten in allen Arbeitsbereichen und werden in einer Datei `sh
 | Abschnitt oder Listeneintrag ein-/ausklappen | ⌘' |
 | Markdown-Quelltext anzeigen | ⌃⌘U |
 
-## Formatierung {{ "{#formatting}" }}
+## Formatierung {#formatting}
 
 | Aktion | Kurzbefehl |
 |---|---|
@@ -68,7 +68,7 @@ Deine Kurzbefehle gelten in allen Arbeitsbereichen und werden in einer Datei `sh
 | Formatierung entfernen | ⌥⌘⌫ |
 | Listeneintrag einrücken / ausrücken | Tab / ⇧Tab |
 
-## Auswahl und Bearbeiten {{ "{#selection-and-editing}" }}
+## Auswahl und Bearbeiten {#selection-and-editing}
 
 | Aktion | Kurzbefehl |
 |---|---|
@@ -85,20 +85,20 @@ Deine Kurzbefehle gelten in allen Arbeitsbereichen und werden in einer Datei `sh
 | Zurück zu einem Cursor | Esc |
 | Einsetzen und Stil anpassen | ⇧⌥⌘V |
 
-## In der Notizliste {{ "{#in-the-note-list}" }}
+## In der Notizliste {#in-the-note-list}
 
 | Aktion | Kurzbefehl |
 |---|---|
 | In neuem Fenster öffnen | Doppelklick |
 
-## In der Palette {{ "{#in-the-palette}" }}
+## In der Palette {#in-the-palette}
 
 | Aktion | Kurzbefehl |
 |---|---|
 | Auswählen | ⌃P / ⌃N sowie ↑ / ↓ |
 | „Zur Notiz“ auf Textsuche umschalten | `/` eingeben |
 
-## Auf einer Leinwand {{ "{#on-a-canvas}" }}
+## Auf einer Leinwand {#on-a-canvas}
 
 | Aktion | Kurzbefehl |
 |---|---|

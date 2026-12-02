@@ -12,29 +12,29 @@ Jetfold guarda exactamente los caracteres que escribiste, así que puedes usar t
 
 Para ver la sintaxis Markdown de cada formato, consulta [Formato](formatting.md).
 
-## El menú Formato {{ "{#the-format-menu}" }}
+## El menú Formato {#the-format-menu}
 
 Los comandos de formato **se activan y desactivan**: ejecuta uno otra vez para quitar el formato.
 
 ![El menú Formato abierto, con iconos junto a los comandos y los submenús Encabezados y Tabla](/assets/screenshots/12-format-menu.webp)
 
-## El menú de barra {{ "{#the-slash-menu}" }}
+## El menú de barra {#the-slash-menu}
 
 Escribe `/` al principio de una línea para insertar un encabezado, una lista, un aviso, una tabla, un diagrama, una fecha o una de tus [plantillas](daily-notes-and-inbox.md#templates) sin tener que recordar el Markdown.
 
 ![El menú de barra abierto bajo «/», agrupado en Texto, Listas, Avisos, Bloques, Insertar y Plantillas](/assets/screenshots/48-slash-menu.webp)
 
-## Emoji {{ "{#emoji}" }}
+## Emoji {#emoji}
 
 Escribe el nombre de un emoji entre dos puntos, como `:tada:`, para mostrar 🎉. La nota conserva el texto `:tada:`, que GitHub también muestra como emoji. Escribe `:ta` para elegir entre los emoji que coinciden.
 
-## Plegar secciones y listas {{ "{#folding-sections-and-lists}" }}
+## Plegar secciones y listas {#folding-sections-and-lists}
 
 Pulsa **⌘'** para plegar la sección o el elemento de lista donde está el cursor. **Visualización → Plegar todo** pliega todas las secciones.
 
 ![Atlas Launch Plan con la sección Milestones plegada en una píldora ••• y la flecha de plegado junto al encabezado](/assets/screenshots/13-fold.webp)
 
-## Calculadora {{ "{#calculator}" }}
+## Calculadora {#calculator}
 
 Escribe una suma seguida de `=` y Jetfold te sugiere el resultado.
 
@@ -44,21 +44,21 @@ Escribe una suma seguida de `=` y Jetfold te sugiere el resultado.
 
 También funcionan las variables. Después de una línea como `x=265,000`, escribe `x+43534=` y Jetfold te sugiere `308,534`.
 
-## Pegar desde otras apps {{ "{#pasting-from-other-apps}" }}
+## Pegar desde otras apps {#pasting-from-other-apps}
 
 Cuando pegas texto copiado de una página web, un correo o un procesador de textos, Jetfold lo convierte a Markdown y conserva el formato. Para pegar solo el texto, elige **Edición → Pegar y adaptar estilo** (⇧⌥⌘V).
 
-## Seleccionar {{ "{#selecting}" }}
+## Seleccionar {#selecting}
 
 Usa **Ampliar selección** (⌃⇧⌘→) para seleccionar un fragmento de texto cada vez mayor alrededor del cursor: primero la palabra, luego la frase, el párrafo, la sección y, por último, la nota entera. Usa **Reducir selección** (⌃⇧⌘←) para volver atrás paso a paso.
 
 ![El menú Selección: Ampliar selección y Reducir selección, Ampliar selección a la línea, los comandos de coincidencias y los comandos de cursores múltiples](/assets/screenshots/18-selection-menu.webp)
 
-### Cursores múltiples {{ "{#multiple-cursors}" }}
+### Cursores múltiples {#multiple-cursors}
 
 Lo que escribes, borras o formateas se aplica en todos los cursores. Consulta [Selección y edición](shortcuts.md#selection-and-editing) para ver los atajos.
 
-## Buscar y reemplazar {{ "{#find-and-replace}" }}
+## Buscar y reemplazar {#find-and-replace}
 
 En la barra de búsqueda, pulsa **⌥Retorno** para poner un cursor en cada coincidencia.
 
@@ -66,19 +66,19 @@ En la barra de búsqueda, pulsa **⌥Retorno** para poner un cursor en cada coin
 
 Para buscar en *todas* las notas, usa **Buscar en las notas** (⇧⌘F); consulta [Encontrar cosas](finding.md).
 
-## Modo concentración {{ "{#focus-mode}" }}
+## Modo concentración {#focus-mode}
 
 Activa **Visualización → Modo concentración** (⇧⌘J) para atenuar todo menos el párrafo que estás escribiendo y mantener la línea actual en el centro de la ventana, como el papel en una máquina de escribir.
 
-## Código Markdown {{ "{#markdown-source}" }}
+## Código Markdown {#markdown-source}
 
 Activa **Visualización → Mostrar código Markdown** (⌃⌘U) para ver el Markdown sin formato de todas las notas con el tipo de letra monoespaciado, con los enlaces, las imágenes y el formato tal como los escribiste. El ajuste se aplica a todos los espacios de trabajo.
 
-## Números de línea {{ "{#line-numbers}" }}
+## Números de línea {#line-numbers}
 
 Activa **Visualización → Números de línea** para numerar las líneas en todos los espacios de trabajo. Un párrafo que ocupa varias líneas en pantalla cuenta como una sola línea.
 
-## Modo Vim {{ "{#vim-mode}" }}
+## Modo Vim {#vim-mode}
 
 Activa **Visualización → Modo Vim** para editar las notas con las combinaciones de teclas de Vim en todos los espacios de trabajo. Las notas se abren en modo Normal. Los movimientos, los objetos de texto, las macros y `:s` funcionan como en Vim.
 
