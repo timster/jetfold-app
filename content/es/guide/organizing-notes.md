@@ -1,5 +1,6 @@
 ---
 title: Carpetas y notas
+weight: 2
 description: Las carpetas, la lista de notas y las ventanas de notas
 ---
 

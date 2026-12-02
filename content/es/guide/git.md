@@ -1,5 +1,6 @@
 ---
 title: Integración con git
+weight: 11
 description: Estado, líneas modificadas, historial y commits
 ---
 

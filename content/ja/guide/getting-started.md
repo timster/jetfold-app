@@ -1,5 +1,6 @@
 ---
 title: はじめに
+weight: 1
 description: フォルダを選んで最初のノートを書く
 ---
 

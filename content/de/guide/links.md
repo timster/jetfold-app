@@ -1,5 +1,6 @@
 ---
 title: Links und Wikilinks
+weight: 6
 description: Links zwischen Notizen, eingebettete Notizen und Rückverweise
 ---
 

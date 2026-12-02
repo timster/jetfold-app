@@ -1,5 +1,6 @@
 ---
 title: Escribir
+weight: 4
 description: El editor con previsualización en directo, la selección y la búsqueda
 ---
 

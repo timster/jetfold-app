@@ -1,5 +1,6 @@
 ---
 title: 設定とテーマ
+weight: 15
 description: テーマ、フォント、保存場所
 ---
 

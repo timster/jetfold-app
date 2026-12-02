@@ -1,5 +1,6 @@
 ---
 title: Bilder und Anhänge
+weight: 9
 description: Bilder und Dateien hinzufügen und aufräumen
 ---
 

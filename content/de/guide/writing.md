@@ -1,5 +1,6 @@
 ---
 title: Schreiben
+weight: 4
 description: Der Editor mit Live-Vorschau, Auswahl und Suchen
 ---
 

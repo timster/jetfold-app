@@ -1,5 +1,6 @@
 ---
 title: Notas diarias, plantillas y bandeja de entrada
+weight: 8
 description: El calendario, las plantillas y la captura rápida
 ---
 

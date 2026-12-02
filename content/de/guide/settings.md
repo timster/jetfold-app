@@ -1,5 +1,6 @@
 ---
 title: Einstellungen und Themen
+weight: 15
 description: Themen, Schriften und wo was gespeichert wird
 ---
 

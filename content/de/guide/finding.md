@@ -1,5 +1,6 @@
 ---
 title: Dinge finden
+weight: 7
 description: Palette, Suche, Tags, Daten und Notizinfo
 ---
 

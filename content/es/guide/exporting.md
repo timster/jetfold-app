@@ -1,5 +1,6 @@
 ---
 title: Exportar
+weight: 12
 description: HTML, PDF, EPUB, TextBundle y texto sin formato
 ---
 

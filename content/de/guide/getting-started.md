@@ -1,5 +1,6 @@
 ---
 title: Erste Schritte
+weight: 1
 description: Wähle einen Ordner und schreibe deine erste Notiz
 ---
 

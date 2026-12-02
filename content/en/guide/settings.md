@@ -1,5 +1,6 @@
 ---
 title: Settings and Themes
+weight: 15
 description: Themes, fonts, and where things go
 ---
 

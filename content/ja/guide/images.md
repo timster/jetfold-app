@@ -1,5 +1,6 @@
 ---
 title: 画像と添付ファイル
+weight: 9
 description: 画像やファイルの追加と整理
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Daily Notes, Templates, and the Inbox
+weight: 8
 description: The calendar, templates, and capture
 ---
 

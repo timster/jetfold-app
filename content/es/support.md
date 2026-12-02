@@ -16,7 +16,7 @@ cards:
 
 Casi todas las respuestas están en la guía. Si no encuentras la tuya, escríbenos a {email}, también en español, y te responderemos lo antes posible.
 
-{{< cards cols=2 >}}
+{{< cards cols=3 >}}
 
 ## ¿Dónde se guardan mis notas?
 

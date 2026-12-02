@@ -1,5 +1,6 @@
 ---
 title: Git-Integration
+weight: 11
 description: Status, geänderte Zeilen, Verlauf und Commits
 ---
 

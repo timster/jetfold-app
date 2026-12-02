@@ -1,5 +1,6 @@
 ---
 title: Ajustes y temas
+weight: 15
 description: Temas, tipos de letra y dónde se guarda cada cosa
 ---
 

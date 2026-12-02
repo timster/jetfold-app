@@ -1,5 +1,7 @@
 ---
 title: shortcuts.jsonリファレンス
+build:
+  list: never
 ---
 
 Jetfoldは、変更したショートカットを`shortcuts.json`に保存します。ファイルを開くには、「設定 → ショートカット」またはコマンドパレットで **shortcuts.jsonを編集** を選択します。

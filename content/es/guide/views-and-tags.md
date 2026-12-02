@@ -1,5 +1,6 @@
 ---
 title: Vistas y etiquetas
+weight: 3
 description: Tareas, Agenda, tus propias vistas y las etiquetas
 ---
 

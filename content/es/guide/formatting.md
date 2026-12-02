@@ -1,5 +1,6 @@
 ---
 title: Formato
+weight: 5
 description: Encabezados, listas, tablas, fórmulas matemáticas y más
 ---
 

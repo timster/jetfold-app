@@ -1,5 +1,6 @@
 ---
 title: Getting Started
+weight: 1
 description: Choose a folder and write your first note
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Ansichten und Tags
+weight: 3
 description: Aufgaben, Agenda, eigene Ansichten und Tags
 ---
 

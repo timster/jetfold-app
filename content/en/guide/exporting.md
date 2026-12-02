@@ -1,5 +1,6 @@
 ---
 title: Exporting
+weight: 12
 description: HTML, PDF, EPUB, TextBundle, and plain text
 ---
 

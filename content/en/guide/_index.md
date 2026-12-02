@@ -1,56 +1,6 @@
 ---
 title: Jetfold Guide
 description: Instructions for using Jetfold.
-
-cards:
-  - title: Getting Started
-    text: Choose a folder and write your first note
-    url: /guide/getting-started/
-  - title: Folders and Notes
-    text: Folders, the note list, and note windows
-    url: /guide/organizing-notes/
-  - title: Views and Tags
-    text: Tasks, Agenda, your own views, and tags
-    url: /guide/views-and-tags/
-  - title: Writing
-    text: The live-preview editor, selection, and find
-    url: /guide/writing/
-  - title: Formatting
-    text: Headings, lists, tables, math, and more
-    url: /guide/formatting/
-  - title: Links and Wikilinks
-    text: Links between notes, embeds, and backlinks
-    url: /guide/links/
-  - title: Finding Things
-    text: Palette, search, tags, dates, and Note Info
-    url: /guide/finding/
-  - title: Daily Notes, Templates, and the Inbox
-    text: The calendar, templates, and capture
-    url: /guide/daily-notes-and-inbox/
-  - title: Images and Attachments
-    text: Adding images and files, and tidying up
-    url: /guide/images/
-  - title: Canvases
-    text: Spread your ideas out on a board
-    url: /guide/canvas/
-  - title: Git Integration
-    text: Status, changed lines, history, and commits
-    url: /guide/git/
-  - title: Exporting
-    text: HTML, PDF, EPUB, TextBundle, and plain text
-    url: /guide/exporting/
-  - title: Presenting
-    text: A note as full-screen slides
-    url: /guide/presenting/
-  - title: Opening Jetfold from Other Apps
-    text: Shortcuts, the Share menu, the Today widget, Focus filters, the Service, and jetfold:// links
-    url: /guide/url-scheme/
-  - title: Settings and Themes
-    text: Themes, fonts, and where things go
-    url: /guide/settings/
-  - title: Keyboard Shortcuts
-    text: All of the keyboard shortcuts in Jetfold
-    url: /guide/shortcuts/
 ---
 
 Jetfold is a fast, native notes app for macOS that works with a folder of plain Markdown files.
@@ -61,7 +11,7 @@ Your notes aren't locked in a database or a cloud service. They're ordinary `.md
 
 ## Contentsas
 
-{{< cards cols=2 >}}
+{{< cards section="/guide" cols=2 >}}
 
 ## The ideas behind Jetfold
 

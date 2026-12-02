@@ -16,7 +16,7 @@ cards:
 
 Die meisten Antworten findest du in der Anleitung. Wenn deine nicht dabei ist, schreib uns an {email}, gern auch auf Deutsch. Wir melden uns so bald wie möglich.
 
-{{< cards cols=2 >}}
+{{< cards cols=3 >}}
 
 ## Wo werden meine Notizen gespeichert?
 

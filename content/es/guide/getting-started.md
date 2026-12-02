@@ -1,5 +1,6 @@
 ---
 title: Primeros pasos
+weight: 1
 description: Elige una carpeta y escribe tu primera nota
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Jetfold aus anderen Apps öffnen
+weight: 14
 description: Kurzbefehle, das Teilen-Menü, das Widget „Heute“, Fokusfilter, der Dienst und `jetfold://`-Links
 ---
 

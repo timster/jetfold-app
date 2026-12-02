@@ -1,5 +1,6 @@
 ---
 title: Leinwände
+weight: 10
 description: Breite deine Ideen auf einer Fläche aus
 ---
 

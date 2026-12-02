@@ -1,5 +1,6 @@
 ---
 title: 書き出し
+weight: 12
 description: HTML、PDF、EPUB、TextBundle、プレーンテキスト
 ---
 

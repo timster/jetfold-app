@@ -1,5 +1,7 @@
 ---
 title: Referencia de shortcuts.json
+build:
+  list: never
 ---
 
 Jetfold guarda los atajos que cambias en `shortcuts.json`. Para abrirlo, elige **Editar shortcuts.json** en Ajustes → Atajos o en la paleta de comandos.

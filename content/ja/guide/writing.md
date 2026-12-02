@@ -1,5 +1,6 @@
 ---
 title: 書く
+weight: 4
 description: ライブプレビューのエディタ、選択、検索
 ---
 

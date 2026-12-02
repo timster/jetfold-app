@@ -1,5 +1,6 @@
 ---
 title: Opening Jetfold from Other Apps
+weight: 14
 description: Shortcuts, the Share menu, the Today widget, Focus filters, the Service, and `jetfold://` links
 ---
 

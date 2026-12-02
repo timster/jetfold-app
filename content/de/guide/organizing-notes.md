@@ -1,5 +1,6 @@
 ---
 title: Ordner und Notizen
+weight: 2
 description: Ordner, die Notizliste und Notizfenster
 ---
 

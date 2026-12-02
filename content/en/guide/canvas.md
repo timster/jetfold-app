@@ -1,5 +1,6 @@
 ---
 title: Canvases
+weight: 10
 description: Spread your ideas out on a board
 ---
 

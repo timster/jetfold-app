@@ -16,7 +16,7 @@ cards:
 
 ほとんどの答えはガイドにあります。見つからない場合は [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) までお気軽にご連絡ください。日本語でも大丈夫です。できるだけ早くお返事します。
 
-{{< cards cols=2 >}}
+{{< cards cols=3 >}}
 
 ## ノートはどこに保存されますか?
 

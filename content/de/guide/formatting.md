@@ -1,5 +1,6 @@
 ---
 title: Formatierung
+weight: 5
 description: Überschriften, Listen, Tabellen, Formeln und mehr
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Imágenes y archivos adjuntos
+weight: 9
 description: Añadir imágenes y archivos, y poner orden
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Atajos de teclado
+weight: 16
 description: Todos los atajos de teclado de Jetfold
 ---
 

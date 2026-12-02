@@ -1,5 +1,6 @@
 ---
 title: Encontrar cosas
+weight: 7
 description: La paleta, la búsqueda, las etiquetas, las fechas y la información de la nota
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: キーボードショートカット
+weight: 16
 description: Jetfoldのすべてのキーボードショートカット
 ---
 

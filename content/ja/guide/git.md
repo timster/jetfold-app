@@ -1,5 +1,6 @@
 ---
 title: Gitとの連携
+weight: 11
 description: ステータス、変更行、履歴、コミット
 ---
 

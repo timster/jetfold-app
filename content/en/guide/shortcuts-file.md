@@ -1,5 +1,7 @@
 ---
 title: shortcuts.json Reference
+build:
+  list: never
 ---
 
 Jetfold keeps the shortcuts you change in `shortcuts.json`. To open it, choose **Edit shortcuts.json** in Settings → Shortcuts or in the command palette.

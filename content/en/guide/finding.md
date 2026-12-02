@@ -1,5 +1,6 @@
 ---
 title: Finding Things
+weight: 7
 description: Palette, search, tags, dates, and Note Info
 ---
 

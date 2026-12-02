@@ -1,5 +1,6 @@
 ---
 title: Abrir Jetfold desde otras apps
+weight: 14
 description: Atajos, el menú Compartir, el widget Hoy, los filtros de concentración, el servicio y los enlaces `jetfold://`
 ---
 

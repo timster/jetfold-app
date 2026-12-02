@@ -1,5 +1,7 @@
 ---
 title: Referenz zu shortcuts.json
+build:
+  list: never
 ---
 
 Jetfold speichert die Kurzbefehle, die du änderst, in `shortcuts.json`. Um die Datei zu öffnen, wähle **shortcuts.json bearbeiten** unter „Einstellungen → Kurzbefehle“ oder in der Befehlspalette.

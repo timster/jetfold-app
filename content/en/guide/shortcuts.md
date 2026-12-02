@@ -1,5 +1,6 @@
 ---
 title: Keyboard Shortcuts
+weight: 16
 description: All of the keyboard shortcuts in Jetfold
 ---
 

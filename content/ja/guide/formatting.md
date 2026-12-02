@@ -1,5 +1,6 @@
 ---
 title: 書式
+weight: 5
 description: 見出し、リスト、表、数式など
 ---
 

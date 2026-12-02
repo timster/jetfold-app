@@ -1,5 +1,6 @@
 ---
 title: キャンバス
+weight: 10
 description: ボードの上にアイデアを広げる
 ---
 

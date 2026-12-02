@@ -1,5 +1,6 @@
 ---
 title: Writing
+weight: 4
 description: The live-preview editor, selection, and find
 ---
 

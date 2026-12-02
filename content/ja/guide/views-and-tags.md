@@ -1,5 +1,6 @@
 ---
 title: ビューとタグ
+weight: 3
 description: タスク、予定、自分で作るビュー、タグ
 ---
 

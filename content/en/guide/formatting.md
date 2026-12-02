@@ -1,5 +1,6 @@
 ---
 title: Formatting
+weight: 5
 description: Headings, lists, tables, math, and more
 ---
 

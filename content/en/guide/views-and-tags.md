@@ -1,5 +1,6 @@
 ---
 title: Views and Tags
+weight: 3
 description: Tasks, Agenda, your own views, and tags
 ---
 

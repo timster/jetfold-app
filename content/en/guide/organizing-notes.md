@@ -1,5 +1,6 @@
 ---
 title: Folders and Notes
+weight: 2
 description: Folders, the note list, and note windows
 ---
 

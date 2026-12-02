@@ -1,5 +1,6 @@
 ---
 title: 探す
+weight: 7
 description: パレット、検索、タグ、日付、ノート情報
 ---
 

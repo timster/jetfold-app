@@ -1,5 +1,6 @@
 ---
 title: Tagesnotizen, Vorlagen und der Eingang
+weight: 8
 description: Der Kalender, Vorlagen und schnelles Erfassen
 ---
 

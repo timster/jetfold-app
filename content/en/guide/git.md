@@ -1,5 +1,6 @@
 ---
 title: Git Integration
+weight: 11
 description: Status, changed lines, history, and commits
 ---
 

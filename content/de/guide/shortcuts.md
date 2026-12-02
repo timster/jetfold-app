@@ -1,5 +1,6 @@
 ---
 title: Tastaturkurzbefehle
+weight: 16
 description: Alle Tastaturkurzbefehle in Jetfold
 ---
 

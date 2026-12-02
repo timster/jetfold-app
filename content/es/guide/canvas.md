@@ -1,5 +1,6 @@
 ---
 title: Lienzos
+weight: 10
 description: Distribuye tus ideas en un tablero
 ---
 

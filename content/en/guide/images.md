@@ -1,5 +1,6 @@
 ---
 title: Images and Attachments
+weight: 9
 description: Adding images and files, and tidying up
 ---
 

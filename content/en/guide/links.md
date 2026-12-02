@@ -1,5 +1,6 @@
 ---
 title: Links and Wikilinks
+weight: 6
 description: Links between notes, embeds, and backlinks
 ---
 

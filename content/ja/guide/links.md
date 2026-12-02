@@ -1,5 +1,6 @@
 ---
 title: リンクとWikiリンク
+weight: 6
 description: ノート間のリンク、埋め込み、バックリンク
 ---
 
