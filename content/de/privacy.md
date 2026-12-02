@@ -4,7 +4,7 @@ title: Datenschutz
 
 Jetfold erhebt keine Daten über dich oder deine Notizen.
 
-## Die App
+## Die App {#the-app}
 
 - **Deine Notizen bleiben, wo du sie ablegst.** Jetfold liest und schreibt die Dateien in dem Ordner, den du auswählst. Es gibt kein Konto und keinen Server, und nirgendwo anders wird eine Kopie aufbewahrt.
 - **Keine Analyse oder Tracking.** Jetfold zeichnet nicht auf, wie du die App nutzt, und enthält keinen Code von Drittanbietern, der das tut.
@@ -13,7 +13,7 @@ Jetfold erhebt keine Daten über dich oder deine Notizen.
 - **Text in Bildern wird auf deinem Mac erkannt.** Damit Bilder und PDFs durchsuchbar werden, nutzt Jetfold die in macOS integrierte Texterkennung. Der erkannte Text wird auf deinem Mac zwischengespeichert – außerhalb deines Notizordners – und nie irgendwohin gesendet.
 - **Das Heute-Widget erhält nur, was fällig ist.** Jetfold übergibt deine datierten Aufgaben und Termine an das Widget über einen Ordner auf deinem Mac, den nur Jetfold und das Widget lesen können.
 
-## Wann Jetfold das Internet nutzt
+## Wann Jetfold das Internet nutzt {#when-jetfold-uses-the-internet}
 
 Jetfold verbindet sich nur dann mit dem Internet, wenn du etwas dafür angefordert hast:
 
@@ -22,15 +22,15 @@ Jetfold verbindet sich nur dann mit dem Internet, wenn du etwas dafür angeforde
 
 Diese Anfragen gehen direkt an die betroffenen Websites; an den Entwickler wird nichts gesendet.
 
-## Käufe
+## Käufe {#purchases}
 
 Die kostenlose Testversion und die Freischaltung sind App-Store-Käufe und werden von Apple abgewickelt. Jetfold prüft nur, ob du sie gekauft hast, und sieht deine Zahlungsdaten nie.
 
-## Diese Website
+## Diese Website {#this-website}
 
 jetfold.app verwendet keine Cookies. Die Seitenaufrufe werden mit [GoatCounter](https://www.goatcounter.com) gezählt, das keine personenbezogenen Daten erhebt und dich nicht über Websites hinweg trackt. Die Seite wird auf GitHub Pages gehostet; GitHub kann Besuche gemäß der [GitHub-Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) protokollieren. Das Theme, das du auf der Theme-Seite auswählst, wird in deinem Browser gespeichert.
 
-## Fragen
+## Fragen {#questions}
 
 Schreibe an [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}).
 

@@ -1,0 +1,13 @@
+{
+  "name": "jetfold-site",
+  "private": true,
+  "scripts": {
+    "dev": "hugo server",
+    "build": "hugo build --gc --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.4",
+    "tailwindcss": "^4.3.5"
+  }
+}

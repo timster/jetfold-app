@@ -24,6 +24,11 @@
   <link rel="apple-touch-icon" href="{{ .RelPermalink }}">
   {{- end }}
 
+  {{- /* Deferred until every page is rendered, so hugo_stats.json lists every class in use. */}}
+  {{- with templates.Defer }}
+  {{ partial "css.html" . }}
+  {{- end }}
+
   {{- if hugo.IsProduction }}
   <script data-goatcounter="https://jetfold.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   {{- end }}

@@ -1,0 +1,10 @@
+{{- with resources.Get "css/main.css" }}
+  {{- $css := . | css.TailwindCSS (dict "minify" (not hugo.IsDevelopment)) }}
+  {{- if hugo.IsDevelopment }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  {{- else }}
+    {{- with $css | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+    {{- end }}
+  {{- end }}
+{{- end }}

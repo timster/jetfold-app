@@ -11,6 +11,29 @@ defaultContentLanguageInSubdir = false
   supportEmail = 'support@jetfold.app'
   appStoreURL = 'https://apps.apple.com/app/jetfold/id6822765270?pt=129616495&ct=app-website&mt=8'
 
+[security.exec]
+  allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
+
+[build]
+
+  [build.buildStats]
+    enable = true
+
+  [[build.cachebusters]]
+    source = 'assets/notwatching/hugo_stats\.json'
+    target = 'css'
+
+[module]
+
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+    
+  [[module.mounts]]
+    disableWatch = true
+    source = 'hugo_stats.json'
+    target = 'assets/notwatching/hugo_stats.json'
+
 [markup.goldmark.parser.attribute]
   block = true
 
@@ -18,7 +41,6 @@ defaultContentLanguageInSubdir = false
   nextPrevInSectionSortOrder = 'asc'
   nextPrevSortOrder = 'asc'
 
-# Menu labels are translated in i18n/ by identifier; pageRef links to the page in the current language.
 [menus]
   [[menus.main]]
     identifier = 'features'

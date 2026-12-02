@@ -12,8 +12,7 @@
 {{- end -}}
 
 {{- $cols := .Get "cols" | default 3 | int -}}
-<ul class="not-prose grid grid-cols-1 gap-4 list-none m-0 p-0
-  {{ if eq $cols 2 }}md:grid-cols-2{{ else }}md:grid-cols-3{{ end }}">
+<ul class="not-prose grid grid-cols-1 gap-4 list-none m-0 p-0 md:grid-cols-{{ $cols }}">
   {{- range $cards }}
     <li>
       <a class="block h-full rounded-2xl bg-white border border-rule p-5 transition hover:border-link hover:shadow-sm" href="{{ .url }}">

@@ -42,7 +42,7 @@ Um einem Arbeitsbereich ein eigenes Thema zu geben, lege eine Datei namens `them
 
 **`base`** ist das integrierte Thema, von dem du ausgehst: `jetfold`, `ayu`, `catppuccin`, `dracula`, `gruvbox`, `high-contrast`, `kanagawa`, `nord`, `rose-pine`, `solarized` oder `tokyo-night`. Farben können beliebige CSS-Farben sein. Dein Thema erscheint als **Arbeitsbereich**, und die Vorschau aktualisiert sich, während du die Datei bearbeitest. Alle, die den Notizordner öffnen, können das Thema verwenden.
 
-#### Die Farben
+#### Die Farben {#the-colors}
 
 | Schlüssel | Verwendet für |
 |---|---|

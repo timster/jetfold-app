@@ -42,7 +42,7 @@ Jetfoldには11種類のテーマが内蔵されていて、どれにもライ�
 
 **`base`** には元にする内蔵テーマを指定します：`jetfold`、`ayu`、`catppuccin`、`dracula`、`gruvbox`、`high-contrast`、`kanagawa`、`nord`、`rose-pine`、`solarized`、`tokyo-night`。色には任意のCSSカラーを使えます。作成したテーマは **ワークスペース** として表示され、ファイルを編集するとプレビューが更新されます。ノートフォルダを開いた人は誰でもこのテーマを使えます。
 
-#### 色
+#### 色 {#the-colors}
 
 | キー | 使われる場所 |
 |---|---|
