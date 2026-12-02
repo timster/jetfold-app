@@ -29,6 +29,10 @@
   {{ partial "css.html" . }}
   {{- end }}
 
+  {{- with resources.Get "js/search.js" | minify | fingerprint }}
+  <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+  {{- end }}
+
   {{- if hugo.IsProduction }}
   <script data-goatcounter="https://jetfold.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   {{- end }}

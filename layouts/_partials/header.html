@@ -42,6 +42,14 @@
     </details>
     {{- end }}{{ end }}
 
+    <button class="search-open ml-2 flex cursor-pointer items-center gap-2 rounded-lg border border-rule bg-paper py-1.5 pr-2 pl-3 text-muted hover:border-muted hover:text-ink max-sm:ml-1 max-sm:p-2" type="button" aria-label="{{ T "searchGuide" }}" aria-keyshortcuts="Meta+K">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+      </svg>
+      <span class="max-sm:hidden">{{ T "search" }}</span>
+      <kbd class="rounded-sm bg-key px-1.5 text-xs max-sm:hidden">⌘K</kbd>
+    </button>
+
     <a class="rounded-lg bg-jet px-3.5 py-1.5 font-semibold whitespace-nowrap text-on-jet hover:brightness-110 max-sm:hidden" href="{{ site.Params.appStoreURL }}">{{ T "download" }}</a>
   </div>
 </header>

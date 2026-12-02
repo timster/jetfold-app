@@ -77,3 +77,54 @@
     filter: drop-shadow(0 8px 22px var(--shadow));
   }
 }
+
+/* Search: Pagefind's search box in a dialog over the page (assets/js/search.js). */
+.search-dialog {
+  width: min(640px, calc(100vw - 32px)); max-height: 75vh; margin: 10vh auto auto; padding: 0;
+  border: 1px solid var(--rule); border-radius: 14px; background: var(--paper); color: var(--ink);
+  box-shadow: 0 24px 60px var(--shadow);
+  --pagefind-ui-scale: 0.8;
+  --pagefind-ui-primary: var(--link);
+  --pagefind-ui-text: var(--ink);
+  --pagefind-ui-background: var(--paper);
+  --pagefind-ui-border: var(--rule);
+  --pagefind-ui-tag: var(--fold);
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: 10px;
+  --pagefind-ui-font: var(--font-sans);
+}
+.search-dialog::backdrop { background: rgba(7, 16, 39, 0.35); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+.search-dialog > div { padding: 16px; }
+.search-dialog .pagefind-ui mark { background: color-mix(in srgb, var(--jet) 14%, transparent); color: var(--ink); font-weight: 600; }
+/* Results: each chapter is a group headed by its title, with its matching sections listed under it on
+   an indented rule; a row is clickable anywhere on it. #search outranks Pagefind's own selectors,
+   which load after this stylesheet. */
+#search .pagefind-ui__search-input:focus-visible { outline: none; border-color: var(--jet); }
+#search .pagefind-ui__message { padding: 4px 12px 0; font: 500 13px/1.4 var(--font-sans); color: var(--muted); }
+#search .pagefind-ui__result { padding: 10px 0; border: 0; }
+#search .pagefind-ui__result + .pagefind-ui__result { border-top: 1px solid var(--rule); }
+#search .pagefind-ui__result-inner { display: block; margin: 0; }
+
+/* Titles and excerpts share one left edge. */
+#search .pagefind-ui__result-title { display: block; margin: 0; padding: 8px 12px; font: 600 15px/1.35 var(--font-sans); color: var(--ink); }
+#search .pagefind-ui__result-excerpt { display: block; margin: -6px 0 0; padding: 0 12px 8px; font: 13.5px/1.5 var(--font-sans); color: var(--muted); }
+
+/* A chapter with matching sections shows them instead of its own excerpt, which mostly repeats its title. */
+#search .pagefind-ui__result-inner:has(.pagefind-ui__result-nested) > .pagefind-ui__result-excerpt { display: none; }
+#search .pagefind-ui__result-nested { margin: 2px 0 0 12px; padding: 0; border-left: 2px solid var(--rule); }
+#search .pagefind-ui__result-nested .pagefind-ui__result-title { padding-top: 6px; font-size: 14px; font-weight: 500; }
+
+/* The clickable rows: a chapter's title, a whole chapter without sections, and each section. */
+#search .pagefind-ui__result-inner:has(.pagefind-ui__result-nested) > .pagefind-ui__result-title,
+#search .pagefind-ui__result-inner:not(:has(.pagefind-ui__result-nested)),
+#search .pagefind-ui__result-nested { position: relative; border-radius: 8px; }
+#search .pagefind-ui__result-nested { border-radius: 0 8px 8px 0; }
+#search .pagefind-ui__result-inner:has(.pagefind-ui__result-nested) > .pagefind-ui__result-title:is(:hover, :has(a:focus-visible)),
+#search .pagefind-ui__result-inner:not(:has(.pagefind-ui__result-nested)):is(:hover, :has(a:focus-visible)),
+#search .pagefind-ui__result-nested:is(:hover, :has(a:focus-visible)) { background: var(--fold); }
+#search .pagefind-ui__result-nested:is(:hover, :has(a:focus-visible)) { border-left-color: var(--jet); }
+#search .pagefind-ui__result-link { position: static; color: inherit; text-decoration: none; }
+#search .pagefind-ui__result-link:focus-visible { outline: none; }
+#search .pagefind-ui__result-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+#search .pagefind-ui__result-nested .pagefind-ui__result-link::before { content: none; }
+html:has(.search-dialog[open]) { overflow: hidden; }

@@ -126,6 +126,9 @@ jobs:
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --cacheDir "${{ runner.temp }}/.cache/hugo"
 
+      - name: Index search
+        run: npx pagefind --site public
+
       - name: Cache save
         uses: actions/cache/save@v6
         with:

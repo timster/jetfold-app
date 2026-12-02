@@ -3,11 +3,13 @@
   "private": true,
   "scripts": {
     "dev": "hugo server",
-    "build": "hugo build --gc --minify"
+    "build": "hugo build --gc --minify && pagefind --site public",
+    "preview": "npm run build && pagefind --site public --serve"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/typography": "^0.5.4",
+    "pagefind": "^1.6.0",
     "tailwindcss": "^4.3.5"
   }
 }
