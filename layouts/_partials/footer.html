@@ -1,0 +1,18 @@
+<footer class="border-t border-rule pt-8 pb-11 font-sans text-sm text-muted">
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-7 gap-y-3.5 px-6 max-sm:px-4">
+    <div>
+      © {{ now.Year }} <a class="hover:text-ink" href="https://timshaffer.com">{{ site.Copyright }}</a>
+    </div>
+    <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="{{ T "more" }}">
+      {{- range where site.Menus.footer "URL" "ne" "" }}
+        <a class="hover:text-ink" href="{{ .URL }}">{{ T .Identifier | default .Name }}</a>
+      {{- end }}
+    </nav>
+    <a class="transition-opacity hover:opacity-85" href="https://macpip.com/apps/jetfold?ref=badge">
+      <picture>
+        <source srcset="https://macpip.com/badge/jetfold.svg?theme=dark" media="(prefers-color-scheme: dark)">
+        <img class="h-14 w-auto" src="https://macpip.com/badge/jetfold.svg" alt="{{ T "listedOnMacPip" }}">
+      </picture>
+    </a>
+  </div>
+</footer>

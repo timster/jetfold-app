@@ -1,6 +1,5 @@
 ---
 title: プライバシー
-section: privacy
 ---
 
 Jetfold は、あなたやあなたのノートに関するデータを一切収集しません。

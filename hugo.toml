@@ -1,30 +1,80 @@
 baseURL = 'https://jetfold.app/'
-locale = 'en-us'
 title = 'Jetfold'
+copyright = 'Tim Shaffer'
 disableKinds = ['taxonomy', 'term']
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
 
 [params]
-  supportEmail = "support@jetfold.app"
+  description = 'Jetfold, a native Mac app for folders of plain Markdown notes.'
+  images = ['assets/screenshots/01-main-window.png']
+  supportEmail = 'support@jetfold.app'
+  appStoreURL = 'https://apps.apple.com/app/jetfold/id6822765270?pt=129616495&ct=app-website&mt=8'
 
 [markup.goldmark.parser.attribute]
   block = true
 
-defaultContentLanguage = "en"
-defaultContentLanguageInSubdir = false
-
-[languages.en]
-  contentDir = "content/en"
-  weight = 1
-[languages.es]
-  contentDir = "content/es"
-  weight = 2
-[languages.de]
-  contentDir = "content/de"
-  weight = 3
-[languages.ja]
-  contentDir = "content/ja"
-  weight = 4
-
 [page]
   nextPrevInSectionSortOrder = 'asc'
   nextPrevSortOrder = 'asc'
+
+# Menu labels are translated in i18n/ by identifier; pageRef links to the page in the current language.
+[menus]
+  [[menus.main]]
+    identifier = 'features'
+    pageRef = '/features'
+    weight = 10
+  [[menus.main]]
+    identifier = 'themes'
+    pageRef = '/themes'
+    weight = 20
+  [[menus.main]]
+    identifier = 'guide'
+    pageRef = '/guide'
+    weight = 30
+
+  [[menus.footer]]
+    identifier = 'features'
+    pageRef = '/features'
+    weight = 10
+  [[menus.footer]]
+    identifier = 'themes'
+    pageRef = '/themes'
+    weight = 20
+  [[menus.footer]]
+    identifier = 'guide'
+    pageRef = '/guide'
+    weight = 30
+  [[menus.footer]]
+    identifier = 'keyboardShortcuts'
+    pageRef = '/guide/shortcuts'
+    weight = 40
+  [[menus.footer]]
+    identifier = 'support'
+    pageRef = '/support'
+    weight = 50
+  [[menus.footer]]
+    identifier = 'privacy'
+    pageRef = '/privacy'
+    weight = 60
+
+[languages.en]
+  contentDir = 'content/en'
+  label = 'English'
+  locale = 'en'
+  weight = 1
+[languages.es]
+  contentDir = 'content/es'
+  label = 'Español'
+  locale = 'es'
+  weight = 2
+[languages.de]
+  contentDir = 'content/de'
+  label = 'Deutsch'
+  locale = 'de'
+  weight = 3
+[languages.ja]
+  contentDir = 'content/ja'
+  label = '日本語'
+  locale = 'ja'
+  weight = 4

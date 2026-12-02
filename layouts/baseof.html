@@ -1,10 +1,14 @@
 <!doctype html>
-<html lang="{{ site.Language.Locale }}">
+<html lang="{{ site.Language.Locale }}" class="scroll-pt-20">
 <head>
-  <meta charset="utf-8">
-  <title>{{ .Title }}</title>
+  {{ partial "head.html" . }}
 </head>
-<body>
-  {{ block "main" . }}{{ end }}
+<body class="overflow-x-clip bg-paper font-serif text-lg text-ink antialiased">
+  <a class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-4 focus:z-20 focus:bg-paper focus:px-3 focus:py-2" href="#main">{{ T "skip" }}</a>
+  {{ partial "header.html" . }}
+  <main id="main" class="px-6 py-12 max-sm:px-4">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
 </body>
 </html>

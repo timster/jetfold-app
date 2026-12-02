@@ -1,6 +1,5 @@
 ---
 title: サポート
-section: support
 
 cards:
   - title: はじめに

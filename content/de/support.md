@@ -1,6 +1,5 @@
 ---
 title: Support
-section: support
 
 cards:
   - title: Erste Schritte

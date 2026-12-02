@@ -1,6 +1,5 @@
 ---
 title: Datenschutz
-section: privacy
 ---
 
 Jetfold erhebt keine Daten über dich oder deine Notizen.

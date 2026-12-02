@@ -1,0 +1,47 @@
+<header class="sticky top-0 z-10 border-b border-rule bg-paper/85 backdrop-blur-md backdrop-saturate-150">
+  <div class="mx-auto flex max-w-6xl items-center gap-4 px-6 py-3.5 font-sans text-sm max-sm:px-4">
+    <a class="flex items-center gap-2.5 text-lg font-semibold" href="{{ site.Home.RelPermalink }}">
+      {{- with resources.Get "icon.png" | fingerprint }}
+      <img class="size-8" src="{{ .RelPermalink }}" width="32" height="32" alt="">
+      {{- end }}
+      {{ site.Title }}
+    </a>
+
+    <nav class="ml-auto flex gap-6 max-sm:gap-4" aria-label="{{ T "site" }}">
+      {{- range where site.Menus.main "URL" "ne" "" }}
+        {{- $current := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
+        <a 
+            class="hover:text-ink {{ if $current }}text-ink underline decoration-jet decoration-2 underline-offset-8{{ else }}text-muted{{ end }}"
+            href="{{ .URL }}"{{ if $current }} 
+            aria-current="{{ if $.IsMenuCurrent "main" . }}page{{ else }}true{{ end }}"{{ end }}
+        >
+           {{ T .Identifier | default .Name }}
+          </a>
+      {{- end }}
+    </nav>
+
+    {{- with .AllTranslations }}{{ if gt (len .) 1 }}
+    <details class="relative">
+      <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg px-2 py-1.5 text-muted hover:text-ink [&::-webkit-details-marker]:hidden" aria-label="{{ T "language" }}">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
+        </svg>
+        <span class="max-sm:hidden">{{ site.Language.Label }}</span>
+      </summary>
+      <ul class="absolute right-0 z-20 mt-2 w-36 rounded-lg border border-rule bg-paper py-1 shadow-lg">
+        {{- range . }}
+          <li>
+            {{- if eq .Language.Lang site.Language.Lang }}
+              <span class="block px-3 py-1.5 font-semibold text-ink" aria-current="true">{{ .Language.Label }}</span>
+            {{- else }}
+              <a class="block px-3 py-1.5 text-muted hover:bg-fold hover:text-ink" href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Locale }}">{{ .Language.Label }}</a>
+            {{- end }}
+          </li>
+        {{- end }}
+      </ul>
+    </details>
+    {{- end }}{{ end }}
+
+    <a class="rounded-lg bg-jet px-3.5 py-1.5 font-semibold whitespace-nowrap text-on-jet hover:brightness-110 max-sm:hidden" href="{{ site.Params.appStoreURL }}">{{ T "download" }}</a>
+  </div>
+</header>

@@ -1,6 +1,5 @@
 ---
 title: Privacy
-section: privacy
 ---
 
 Jetfold doesn't collect any data about you or your notes.
