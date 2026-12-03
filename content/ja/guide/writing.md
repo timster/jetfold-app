@@ -22,11 +22,13 @@ Jetfoldは入力した文字をそのまま保存するので、ほかのエデ�
 
 行頭で`/`を入力すると、Markdownを覚えていなくても、見出し、リスト、コールアウト、表、ダイアグラム、日付、[テンプレート](daily-notes-and-inbox#templates)を挿入できます。
 
-![「/」の下に開いたスラッシュメニュー。テキスト、リスト、コールアウト、ブロック、挿入、テンプレートに分かれています](/assets/screenshots/48-slash-menu.webp)
+![「/」の下に開いたスラッシュメニュー。テキスト、リスト、コールアウトのグループが見えています](/assets/screenshots/48-slash-menu.webp)
 
 ## 絵文字 {#emoji}
 
 `:tada:`のように絵文字の名前をコロンで囲んで入力すると、🎉と表示されます。ノートには`:tada:`というテキストのまま保存され、GitHubでも絵文字として表示されます。`:ta`と入力すると、一致する絵文字から選べます。
+
+![文末に「:ta」と入力すると一致する絵文字が並び、tada 🎉が選ばれています](/assets/screenshots/68-emoji-completion.webp)
 
 ## セクションやリストを折りたたむ {#folding-sections-and-lists}
 

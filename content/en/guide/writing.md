@@ -22,11 +22,13 @@ Format commands are **toggles**: run one again to remove the formatting.
 
 Type `/` at the start of a line to insert a heading, list, callout, table, diagram, date, or one of your [templates](daily-notes-and-inbox#templates) without remembering the Markdown.
 
-![The slash menu open under "/", grouped into Text, Lists, Callouts, Blocks, Insert, and Templates](/assets/screenshots/48-slash-menu.webp)
+![The slash menu open under "/", with the Text, Lists, and Callouts groups showing](/assets/screenshots/48-slash-menu.webp)
 
 ## Emoji
 
 Type an emoji's name between colons, like `:tada:`, to show 🎉. The note keeps the text `:tada:`, which GitHub also shows as an emoji. Type `:ta` to pick from matching emoji.
+
+![Typing ":ta" at the end of a sentence lists matching emoji, with tada 🎉 highlighted](/assets/screenshots/68-emoji-completion.webp)
 
 ## Folding sections and lists
 

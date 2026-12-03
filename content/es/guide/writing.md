@@ -22,11 +22,13 @@ Los comandos de formato **se activan y desactivan**: ejecuta uno otra vez para q
 
 Escribe `/` al principio de una línea para insertar un encabezado, una lista, un aviso, una tabla, un diagrama, una fecha o una de tus [plantillas](daily-notes-and-inbox#templates) sin tener que recordar el Markdown.
 
-![El menú de barra abierto bajo «/», agrupado en Texto, Listas, Avisos, Bloques, Insertar y Plantillas](/assets/screenshots/48-slash-menu.webp)
+![El menú de barra abierto bajo «/», con los grupos Texto, Listas y Avisos a la vista](/assets/screenshots/48-slash-menu.webp)
 
 ## Emoji {#emoji}
 
 Escribe el nombre de un emoji entre dos puntos, como `:tada:`, para mostrar 🎉. La nota conserva el texto `:tada:`, que GitHub también muestra como emoji. Escribe `:ta` para elegir entre los emoji que coinciden.
+
+![Al escribir «:ta» al final de una frase aparecen los emoji que coinciden, con tada 🎉 resaltado](/assets/screenshots/68-emoji-completion.webp)
 
 ## Plegar secciones y listas {#folding-sections-and-lists}
 

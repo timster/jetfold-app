@@ -22,11 +22,13 @@ Formatbefehle sind **Schalter**: Führe einen Befehl noch einmal aus, um die For
 
 Tippe `/` am Anfang einer Zeile, um eine Überschrift, Liste, einen Hinweis, eine Tabelle, ein Diagramm, ein Datum oder eine deiner [Vorlagen](daily-notes-and-inbox#templates) einzufügen, ohne dir das Markdown merken zu müssen.
 
-![Das Slash-Menü unter „/“, gruppiert in Text, Listen, Hinweise, Blöcke, Einfügen und Vorlagen](/assets/screenshots/48-slash-menu.webp)
+![Das Slash-Menü unter „/“, mit den Gruppen Text, Listen und Hinweise](/assets/screenshots/48-slash-menu.webp)
 
 ## Emoji {#emoji}
 
 Tippe den Namen eines Emoji zwischen Doppelpunkten, etwa `:tada:`, um 🎉 anzuzeigen. In der Notiz bleibt der Text `:tada:` stehen, den auch GitHub als Emoji anzeigt. Tippe `:ta`, um aus passenden Emoji zu wählen.
+
+![Nach „:ta“ am Satzende erscheinen passende Emoji, tada 🎉 ist ausgewählt](/assets/screenshots/68-emoji-completion.webp)
 
 ## Abschnitte und Listen einklappen {#folding-sections-and-lists}
 
