@@ -37,6 +37,10 @@ defaultContentLanguageInSubdir = false
 [markup.goldmark.parser.attribute]
   block = true
 
+# Code blocks get class names instead of inline Monokai colors, so they use the site's pre colors in light and dark.
+[markup.highlight]
+  noClasses = false
+
 [page]
   nextPrevInSectionSortOrder = 'asc'
   nextPrevSortOrder = 'asc'

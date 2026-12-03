@@ -12,6 +12,7 @@
   --link: #1556c8;
   --on-jet: #ffffff;
   --key: #f2f4f9;
+  --card: #ffffff;
   --shadow: rgba(20, 40, 90, 0.16);
   color-scheme: light dark;
 }
@@ -26,6 +27,7 @@
     --link: #8db6ff;
     --on-jet: #071027;
     --key: #111f40;
+    --card: #0c1936;
     --shadow: rgba(0, 0, 0, 0.45);
   }
 }
@@ -40,6 +42,7 @@
   --color-link: var(--link);
   --color-on-jet: var(--on-jet);
   --color-key: var(--key);
+  --color-card: var(--card);
 }
 
 @theme {
@@ -49,22 +52,25 @@
 }
 
 @utility prose-jetfold {
-  --tw-prose-body: var(--ink);
-  --tw-prose-headings: var(--ink);
-  --tw-prose-lead: var(--muted);
-  --tw-prose-links: var(--link);
-  --tw-prose-bold: var(--ink);
-  --tw-prose-counters: var(--muted);
-  --tw-prose-bullets: var(--muted);
-  --tw-prose-hr: var(--rule);
-  --tw-prose-quotes: var(--muted);
-  --tw-prose-quote-borders: var(--rule);
-  --tw-prose-captions: var(--muted);
-  --tw-prose-code: var(--ink);
-  --tw-prose-pre-code: var(--ink);
-  --tw-prose-pre-bg: var(--fold);
-  --tw-prose-th-borders: var(--rule);
-  --tw-prose-td-borders: var(--rule);
+  /* Scoped to .prose-jetfold.prose: the typography plugin sets gray defaults on .prose later in the stylesheet, which would otherwise win. */
+  &.prose {
+    --tw-prose-body: var(--ink);
+    --tw-prose-headings: var(--ink);
+    --tw-prose-lead: var(--muted);
+    --tw-prose-links: var(--link);
+    --tw-prose-bold: var(--ink);
+    --tw-prose-counters: var(--muted);
+    --tw-prose-bullets: var(--muted);
+    --tw-prose-hr: var(--rule);
+    --tw-prose-quotes: var(--muted);
+    --tw-prose-quote-borders: var(--rule);
+    --tw-prose-captions: var(--muted);
+    --tw-prose-code: var(--ink);
+    --tw-prose-pre-code: var(--ink);
+    --tw-prose-pre-bg: var(--fold);
+    --tw-prose-th-borders: var(--rule);
+    --tw-prose-td-borders: var(--rule);
+  }
 
   & :not(pre) > code {
     @apply rounded-sm bg-key px-1 font-normal;
