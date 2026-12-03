@@ -1,0 +1,10 @@
+{{- /* The page shown for an address with no page: the jet, and links to the home page and the guide. */ -}}
+{{ define "main" }}
+  <article class="prose prose-lg prose-jetfold mx-auto text-center">
+    {{- with resources.Get "jet.png" | fingerprint }}
+    <img class="w-40 rotate-120" src="{{ .RelPermalink }}" width="{{ div .Width 2 }}" height="{{ div .Height 2 }}" alt="">
+    {{- end }}
+    <h1>{{ T "notFound" }}</h1>
+    <p>{{ T "notFoundText" (dict "Home" site.Home.RelPermalink "Guide" (site.GetPage "/guide").RelPermalink) | markdownify }}</p>
+  </article>
+{{ end }}
