@@ -1,0 +1,6 @@
+{{- $columns := split .Inner "<--->" -}}
+<div class="grid gap-x-12 md:grid-cols-{{ len $columns }}">
+  {{- range $columns }}
+  <div>{{ . | $.Page.RenderString (dict "display" "block") }}</div>
+  {{- end }}
+</div>

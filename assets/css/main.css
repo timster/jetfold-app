@@ -60,7 +60,7 @@
     --tw-prose-links: var(--link);
     --tw-prose-bold: var(--ink);
     --tw-prose-counters: var(--muted);
-    --tw-prose-bullets: var(--muted);
+    --tw-prose-bullets: color-mix(in srgb, var(--jet) 70%, transparent);
     --tw-prose-hr: var(--rule);
     --tw-prose-quotes: var(--muted);
     --tw-prose-quote-borders: var(--rule);
@@ -70,6 +70,11 @@
     --tw-prose-pre-bg: var(--fold);
     --tw-prose-th-borders: var(--rule);
     --tw-prose-td-borders: var(--rule);
+    line-height: 1.6;
+
+    /* Bullets are small diamonds in the site's blue (colored by --tw-prose-bullets above). */
+    & :where(ul) { list-style-type: "◆"; }
+    & :where(ul > li)::marker { font-size: 0.85em; }
   }
 
   & :not(pre) > code {
