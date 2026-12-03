@@ -74,8 +74,8 @@
     --tw-prose-td-borders: var(--rule);
     line-height: 1.6;
 
-    /* Bullets are small diamonds in the site's blue (colored by --tw-prose-bullets above). */
-    & :where(ul) { list-style-type: "◆"; }
+    /* Bullets are small diamonds in the site's blue (colored by --tw-prose-bullets above); lists marked not-prose, like the cards, keep no bullets. */
+    & :where(ul):not(:where(.not-prose, .not-prose *)) { list-style-type: "◆"; }
     & :where(ul > li)::marker { font-size: 0.85em; }
 
     /* Headlines in Charter Bold rather than the plugin's 800 (which shows as Black), so bold words in them stand out in Black and italics are regular weight. */
