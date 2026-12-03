@@ -5,13 +5,13 @@
 
 <div class="theme-picker group not-prose my-10 font-sans text-sm" data-mode="light">
   <div class="flex items-start gap-4">
-    <div class="flex flex-none flex-col rounded-[1.1rem] border border-rule bg-fold p-0.5" role="group" aria-label="{{ T "appearance" }}">
+    <div class="flex flex-none flex-col rounded-2xl border border-rule bg-fold p-0.5" role="group" aria-label="{{ T "appearance" }}">
       {{- range slice "light" "dark" }}
         <button class="cursor-pointer rounded-full px-4 py-1 text-muted transition hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jet aria-pressed:bg-paper aria-pressed:text-ink aria-pressed:shadow-sm" type="button" data-mode="{{ . }}" aria-pressed="{{ eq . "light" }}">{{ T . }}</button>
       {{- end }}
     </div>
 
-    <div class="grid flex-1 grid-cols-[repeat(auto-fill,minmax(8.75rem,1fr))] gap-1.5" role="group" aria-label="{{ T "theme" }}">
+    <div class="grid flex-1 grid-cols-2 sm:grid-cols-3 gap-1.5" role="group" aria-label="{{ T "theme" }}">
       {{- range $i, $t := $themes }}
         {{- $light := resources.Get (printf "screenshots/themes/%s-light.webp" .id) | fingerprint }}
         {{- $dark := resources.Get (printf "screenshots/themes/%s-dark.webp" .id) | fingerprint }}
@@ -22,14 +22,14 @@
                 data-alt-dark="{{ T "themeShotAlt" (dict "Theme" .name "Mode" (T "dark" | lower)) }}"
                 style="--light-bg: {{ .light.bg | safeCSS }}; --light-accent: {{ .light.accent | safeCSS }}; --dark-bg: {{ .dark.bg | safeCSS }}; --dark-accent: {{ .dark.accent | safeCSS }}">
           {{- /* The swatch: the theme's background and accent colors, split diagonally. */}}
-          <i class="size-4 flex-none rounded-full bg-[linear-gradient(135deg,var(--light-bg)_50%,var(--light-accent)_50%)] shadow-[inset_0_0_0_1px_rgb(0_0_0/0.15)] group-data-[mode=dark]:bg-[linear-gradient(135deg,var(--dark-bg)_50%,var(--dark-accent)_50%)] group-aria-pressed/theme:shadow-[0_0_0_1.5px_var(--on-jet)]"></i>
+          <i class="size-4 flex-none rounded-full bg-linear-135 from-(--light-bg) from-50% to-(--light-accent) to-50% ring-1 ring-black/15 group-data-[mode=dark]:from-(--dark-bg) group-data-[mode=dark]:to-(--dark-accent) group-aria-pressed/theme:ring-2 group-aria-pressed/theme:ring-on-jet"></i>
           {{ .name }}
         </button>
       {{- end }}
     </div>
   </div>
 
-  <img class="mt-6 block h-auto w-full drop-shadow-[0_10px_26px_var(--shadow)]" src="{{ ($shot | fingerprint).RelPermalink }}" width="{{ div $shot.Width 2 }}" height="{{ div $shot.Height 2 }}"
+  <img class="mt-6 block h-auto w-full" src="{{ ($shot | fingerprint).RelPermalink }}" width="{{ div $shot.Width 2 }}" height="{{ div $shot.Height 2 }}"
        alt="{{ T "themeShotAlt" (dict "Theme" $first.name "Mode" (T "light" | lower)) }}">
 </div>
 

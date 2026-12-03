@@ -82,6 +82,9 @@
     margin-inline: auto;
     filter: drop-shadow(0 8px 22px var(--shadow));
   }
+  & :where(figcaption) {
+    text-align: center;
+  }
 }
 
 /* Search: Pagefind's search box in a dialog over the page (assets/js/search.js). */

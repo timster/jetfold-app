@@ -1,0 +1,40 @@
+{{- /* The features page: the intro, then one section per entry in the page's `sections` front matter, with its text beside its screenshots (the text remains in view while they scroll), and the download button at the end. */ -}}
+{{ define "main" }}
+<div class="mx-auto max-w-6xl">
+  <div class="prose prose-lg prose-jetfold">
+    <h1>{{ .Params.heading | default .Title }}</h1>
+    {{ with .Params.intro }}<p>{{ . | $.RenderString }}</p>{{ end }}
+  </div>
+
+  {{- range .Params.sections }}
+  <section class="mt-12 grid gap-12 border-t border-rule pt-12 md:grid-cols-3">
+    <div class="prose prose-lg prose-jetfold self-start md:sticky md:top-24">
+      <h2 id="{{ .id }}">{{ .title }}</h2>
+      <p>{{ .text }}</p>
+      <ul>
+        {{- range .items }}
+        <li>{{ . | $.RenderString }}</li>
+        {{- end }}
+      </ul>
+      {{ with .guide }}<p><a href="{{ relref $ .page }}">{{ .text }}</a></p>{{ end }}
+    </div>
+
+    <div class="prose prose-lg prose-jetfold max-w-none md:col-span-2">
+      {{- range $shot := .shots }}
+      {{- with resources.Get $shot.src }}
+      <figure>
+        <img src="{{ (. | fingerprint).RelPermalink }}" width="{{ div .Width 2 }}" height="{{ div .Height 2 }}"
+             {{- with $shot.width }} style="width: {{ . }}px"{{ end }} alt="{{ $shot.alt }}" loading="lazy" decoding="async">
+        {{ with $shot.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+      </figure>
+      {{- else }}
+      {{- errorf "features: no screenshot %q in assets/ (%s)" $shot.src $.File.Path }}
+      {{- end }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  {{ partial "download.html" (dict "heading" .Params.closing) }}
+</div>
+{{ end }}

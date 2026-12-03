@@ -15,8 +15,11 @@
     {{- errorf "image %q not found in assets/ (%s)" $u.Path .Page.File.Path -}}
   {{- end -}}
 {{- end -}}
+{{- /* An image on its own line with a title is a figure, captioned with the title. */ -}}
+{{- if and .IsBlock .Title }}<figure>{{ end -}}
 <img src="{{ $src }}" alt="{{ .Text | plainify }}"
-  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- if and .Title (not .IsBlock) }} title="{{ .Title }}"{{ end }}
   {{- with $width }} width="{{ . }}"{{ end }}
   {{- with $height }} height="{{ . }}"{{ end }}
   {{- range $k, $v := .Attributes }} {{ $k }}="{{ $v }}"{{ end }} loading="lazy" decoding="async">
+{{- if and .IsBlock .Title }}<figcaption>{{ .Title }}</figcaption></figure>{{ end -}}

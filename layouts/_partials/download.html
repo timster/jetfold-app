@@ -1,0 +1,6 @@
+{{- /* The Mac App Store button and the price, centered under an optional heading, for the end of a page. */ -}}
+<div class="prose prose-lg prose-jetfold mx-auto mt-20 border-t border-rule pt-8 text-center">
+  {{ with .heading }}<h2>{{ . }}</h2>{{ end }}
+  <a class="not-prose inline-block rounded-lg bg-jet px-5 py-2.5 font-sans font-semibold text-on-jet hover:brightness-110" href="{{ site.Params.appStoreURL }}">{{ T "downloadMacAppStore" }}</a>
+  <p class="text-muted">{{ T "price" }}</p>
+</div>
