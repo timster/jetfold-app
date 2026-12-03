@@ -1,0 +1,47 @@
+# The app's themes, in the order the themes page lists them: each theme's screenshots are
+# assets/screenshots/themes/<id>-light.webp and <id>-dark.webp, and its swatch is the background and
+# accent colors from the app's themes.json.
+- id: jetfold
+  name: Jetfold
+  light: { bg: "#f6f6f7", accent: "#2f6fde" }
+  dark: { bg: "#1c1c1e", accent: "#3d7bf0" }
+- id: ayu
+  name: Ayu
+  light: { bg: "#eceef0", accent: "#d77a00" }
+  dark: { bg: "#0b0e14", accent: "#e6b450" }
+- id: catppuccin
+  name: Catppuccin
+  light: { bg: "#e6e9ef", accent: "#8839ef" }
+  dark: { bg: "#181825", accent: "#cba6f7" }
+- id: dracula
+  name: Dracula
+  light: { bg: "#ece8d4", accent: "#644ac9" }
+  dark: { bg: "#191a21", accent: "#bd93f9" }
+- id: gruvbox
+  name: Gruvbox
+  light: { bg: "#ebdbb2", accent: "#af3a03" }
+  dark: { bg: "#1d2021", accent: "#fe8019" }
+- id: high-contrast
+  name: High Contrast
+  light: { bg: "#ffffff", accent: "#0040c0" }
+  dark: { bg: "#000000", accent: "#5c9dff" }
+- id: kanagawa
+  name: Kanagawa
+  light: { bg: "#e4d794", accent: "#4d699b" }
+  dark: { bg: "#16161d", accent: "#7e9cd8" }
+- id: nord
+  name: Nord
+  light: { bg: "#e5e9f0", accent: "#5e81ac" }
+  dark: { bg: "#2b303b", accent: "#88c0d0" }
+- id: rose-pine
+  name: Rosé Pine
+  light: { bg: "#f2e9e1", accent: "#b4637a" }
+  dark: { bg: "#1f1d2e", accent: "#ea9a97" }
+- id: solarized
+  name: Solarized
+  light: { bg: "#eee8d5", accent: "#268bd2" }
+  dark: { bg: "#00212b", accent: "#268bd2" }
+- id: tokyo-night
+  name: Tokyo Night
+  light: { bg: "#d0d5e3", accent: "#2e7de9" }
+  dark: { bg: "#16161e", accent: "#7aa2f7" }
