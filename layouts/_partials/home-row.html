@@ -1,0 +1,30 @@
+{{- /* One row of the home page: its text beside its screenshots (on alternating sides), and its tiles below. Takes row (the row's front matter), i (its position, for the side) and page. */ -}}
+{{- $row := .row -}}
+{{- $page := .page -}}
+{{- $dark := eq $row.band "dark" -}}
+{{- $text := cond $dark "prose prose-lg prose-invert" "prose prose-lg prose-jetfold" -}}
+{{- $tileText := cond $dark "prose prose-invert" "prose prose-jetfold" -}}
+<div class="grid items-center gap-12 md:grid-cols-5">
+  <div class="{{ $text }} md:col-span-2 {{ if modBool .i 2 | not }}md:order-last{{ end }}">
+    <h2>{{ $row.title }}</h2>
+    <p>{{ $row.text | $page.RenderString }}</p>
+    {{ with $row.button }}<p>{{ partial "button.html" (dict "href" (relref $page .page) "text" .text "secondary" (not $dark)) }}</p>{{ end }}
+  </div>
+  <div class="prose-jetfold grid items-center gap-6 md:col-span-3 {{ if gt (len $row.shots) 1 }}sm:grid-cols-2{{ end }}">
+    {{- range $row.shots }}
+    {{ partial "shot.html" (dict "shot" . "page" $page) }}
+    {{- end }}
+  </div>
+</div>
+{{- with $row.tiles }}
+<div class="mt-12 md:mt-24 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+  {{- range . }}
+  {{- /* The whole card links to the tile's page in the guide. */}}
+  <a class="{{ $tileText }} block rounded-2xl border p-6 no-underline transition {{ if $dark }}border-white/10 bg-white/5 hover:bg-white/10{{ else }}border-rule bg-card hover:border-muted{{ end }}" href="{{ relref $page .page }}">
+    {{ partial "icon.html" .icon }}
+    <h3 class="mt-3">{{ .title }}</h3>
+    <p>{{ .text }}</p>
+  </a>
+  {{- end }}
+</div>
+{{- end }}

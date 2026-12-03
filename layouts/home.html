@@ -1,4 +1,4 @@
-{{- /* The home page: the hero with the headline (assets/js/home.js), the main screenshot, rows of text beside screenshots from the `rows` front matter, and the download button. */ -}}
+{{- /* The home page: the hero with the headline (assets/js/home.js), the main screenshot, rows of text beside screenshots from the `rows` front matter (a row with band: dark or band: light is on a band of color across the whole window), and the download button. */ -}}
 {{ define "main" }}
 <div class="mx-auto max-w-6xl">
   <div class="prose prose-lg prose-jetfold max-w-none">
@@ -10,7 +10,7 @@
     {{ with .Params.lede }}<p>{{ range . }}<span class="md:block">{{ . | $.RenderString }}</span> {{ end }}</p>{{ end }}
     {{ .Content }}
     <p>
-      {{ partial "button.html" (dict "href" site.Params.appStoreURL "text" (T "downloadMacAppStore")) }}
+      {{ partial "button.html" (dict "href" site.Params.appStoreURL "text" (T "downloadMacAppStore") "jet" true) }}
       {{ partial "button.html" (dict "href" (site.GetPage "/guide").RelPermalink "text" .Params.guideButton "secondary" true) }}
     </p>
     <p class="text-muted">{{ T "price" }}</p>
@@ -21,39 +21,24 @@
     {{ partial "shot.html" (dict "shot" . "page" $) }}
   </div>
   {{- end }}
+</div>
 
-  {{- range $i, $row := .Params.rows }}
-  {{- /* A row with dark: true is set on a dark band across the whole window, to stand out. */}}
-  {{- $text := cond (.dark | default false) "prose prose-lg prose-invert" "prose prose-lg prose-jetfold" }}
-  <section class="mt-16 {{ if .dark }}relative left-1/2 w-screen -translate-x-1/2 bg-band px-6 py-16 max-sm:px-4{{ else }}border-t border-rule pt-16{{ end }}">
-    <div class="{{ if .dark }}mx-auto max-w-6xl{{ end }}">
-      <div class="grid items-center gap-12 md:grid-cols-5">
-        <div class="{{ $text }} md:col-span-2 {{ if modBool $i 2 | not }}md:order-last{{ end }}">
-          <h2>{{ .title }}</h2>
-          <p>{{ .text | $.RenderString }}</p>
-          {{ with .button }}<p>{{ partial "button.html" (dict "href" (relref $ .page) "text" .text "secondary" (not $row.dark)) }}</p>{{ end }}
-        </div>
-        <div class="prose-jetfold grid items-center gap-6 md:col-span-3 {{ if gt (len .shots) 1 }}sm:grid-cols-2{{ end }}">
-          {{- range .shots }}
-          {{ partial "shot.html" (dict "shot" . "page" $) }}
-          {{- end }}
-        </div>
-      </div>
-      {{- with .tiles }}
-      <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {{- range . }}
-        <div class="{{ $text }} rounded-2xl border p-6 {{ if $row.dark }}border-white/10 bg-white/5{{ else }}border-rule bg-card{{ end }}">
-          {{ partial "icon.html" .icon }}
-          <h3 class="mt-3">{{ .title }}</h3>
-          <p>{{ .text }}</p>
-        </div>
-        {{- end }}
-      </div>
-      {{- end }}
-    </div>
-  </section>
-  {{- end }}
+{{- range $i, $row := .Params.rows }}
+{{- with .band }}
+{{- /* The negative margins undo main's padding, so the band reaches both edges of the window. */}}
+<section class="-mx-6 mt-16 px-6 py-16 max-sm:-mx-4 max-sm:px-4 {{ if eq . "dark" }}bg-band{{ else }}bg-fold{{ end }}">
+  <div class="mx-auto max-w-6xl">
+    {{ partial "home-row.html" (dict "row" $row "i" $i "page" $) }}
+  </div>
+</section>
+{{- else }}
+<section class="mx-auto max-w-6xl border-b border-rule py-16">
+  {{ partial "home-row.html" (dict "row" . "i" $i "page" $) }}
+</section>
+{{- end }}
+{{- end }}
 
+<div class="mx-auto max-w-6xl">
   {{ with .Params.closing }}{{ partial "download.html" (dict "icon" true "heading" .heading "text" .text "page" $) }}{{ end }}
 </div>
 

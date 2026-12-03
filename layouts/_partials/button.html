@@ -1,6 +1,5 @@
-{{- /* A link styled as a button: the App Store button's filled blue, or with secondary true, outlined. Takes href, text and secondary. */ -}}
-<a 
-    class="not-prose inline-block rounded-lg px-5 py-2.5 font-sans font-semibold {{ if .secondary }}border border-rule text-ink hover:border-muted{{ else }}bg-jet text-on-jet hover:brightness-110{{ end }}" 
-    href="{{ .href }}">
-  {{ .text }}
+{{- /* A link styled as a button: the App Store button's filled blue, or with secondary true, outlined. With jet true, the jet comes first, on a white square so it remains visible on the blue. Takes href, text, secondary and jet. */ -}}
+<a class="not-prose inline-flex items-center gap-2.5 align-middle rounded-lg px-5 py-2.5 font-sans font-semibold {{ if .secondary }}border border-rule text-ink hover:border-muted{{ else }}bg-jet text-on-jet hover:brightness-110{{ end }}" href="{{ .href }}">
+  {{- if .jet }}{{ with resources.Get "jet.png" | fingerprint }}<span class="rounded-md bg-white p-1"><img class="size-4" src="{{ .RelPermalink }}" width="16" height="14" alt=""></span>{{ end }}{{ end -}}
+  {{ .text -}}
 </a>

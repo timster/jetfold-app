@@ -5,6 +5,6 @@
   {{- end }}{{ end }}
   {{ with .heading }}<h2{{ if $.icon }} class="mt-6"{{ end }}>{{ . }}</h2>{{ end }}
   {{ with .text }}{{ . | $.page.RenderString (dict "display" "block") }}{{ end }}
-  {{ partial "button.html" (dict "href" site.Params.appStoreURL "text" (T "downloadMacAppStore")) }}
+  {{ partial "button.html" (dict "href" site.Params.appStoreURL "text" (T "downloadMacAppStore") "jet" true) }}
   <p class="text-muted">{{ T "price" }}</p>
 </div>
