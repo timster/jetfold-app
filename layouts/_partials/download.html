@@ -1,5 +1,10 @@
+{{- /* The Mac App Store button and the price, centered under an optional app icon, heading and Markdown text, for the end of a page. Takes icon (true to show it), heading, text and page. */ -}}
 <div class="prose prose-lg prose-jetfold mx-auto mt-20 pt-8 text-center">
-  {{ with .heading }}<h2>{{ . }}</h2>{{ end }}
-  <a class="not-prose inline-block rounded-lg bg-jet px-5 py-2.5 font-sans font-semibold text-on-jet hover:brightness-110" href="{{ site.Params.appStoreURL }}">{{ T "downloadMacAppStore" }}</a>
+  {{- if .icon }}{{ with resources.Get "icon.png" | fingerprint }}
+  <img class="mb-0 size-24" src="{{ .RelPermalink }}" width="96" height="96" alt="">
+  {{- end }}{{ end }}
+  {{ with .heading }}<h2{{ if $.icon }} class="mt-6"{{ end }}>{{ . }}</h2>{{ end }}
+  {{ with .text }}{{ . | $.page.RenderString (dict "display" "block") }}{{ end }}
+  {{ partial "button.html" (dict "href" site.Params.appStoreURL "text" (T "downloadMacAppStore")) }}
   <p class="text-muted">{{ T "price" }}</p>
 </div>

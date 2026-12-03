@@ -20,16 +20,8 @@
     </div>
 
     <div class="prose prose-lg prose-jetfold max-w-none md:col-span-2">
-      {{- range $shot := .shots }}
-      {{- with resources.Get $shot.src }}
-      <figure>
-        <img src="{{ (. | fingerprint).RelPermalink }}" width="{{ div .Width 2 }}" height="{{ div .Height 2 }}"
-             {{- with $shot.width }} style="width: {{ . }}px"{{ end }} alt="{{ $shot.alt }}" loading="lazy" decoding="async">
-        {{ with $shot.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
-      </figure>
-      {{- else }}
-      {{- errorf "features: no screenshot %q in assets/ (%s)" $shot.src $.File.Path }}
-      {{- end }}
+      {{- range .shots }}
+      {{ partial "shot.html" (dict "shot" . "page" $) }}
       {{- end }}
     </div>
   </section>

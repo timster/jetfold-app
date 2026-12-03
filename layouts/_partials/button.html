@@ -1,0 +1,6 @@
+{{- /* A link styled as a button: the App Store button's filled blue, or with secondary true, outlined. Takes href, text and secondary. */ -}}
+<a 
+    class="not-prose inline-block rounded-lg px-5 py-2.5 font-sans font-semibold {{ if .secondary }}border border-rule text-ink hover:border-muted{{ else }}bg-jet text-on-jet hover:brightness-110{{ end }}" 
+    href="{{ .href }}">
+  {{ .text }}
+</a>

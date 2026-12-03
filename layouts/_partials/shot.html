@@ -1,0 +1,10 @@
+{{- /* A screenshot from assets/ in a figure, shown at half its pixel size (taken on a Retina screen), or at its `width` in pixels if it has one, with its caption if it has one. A screenshot without a window frame (card: true) gets rounded corners, a border and a slight tilt. Takes the screenshot's front matter (src, alt, caption, width, card) and the page, for errors. */ -}}
+{{- with resources.Get .shot.src }}
+<figure{{ if $.shot.card }} class="md:perspective-distant"{{ end }}>
+  <img{{ if $.shot.card }} class="rounded-2xl border border-rule md:origin-left md:-rotate-y-9 md:rotate-x-3"{{ end }} src="{{ (. | fingerprint).RelPermalink }}" width="{{ div .Width 2 }}" height="{{ div .Height 2 }}"
+       {{- with $.shot.width }} style="width: {{ . }}px"{{ end }} alt="{{ $.shot.alt }}" loading="lazy" decoding="async">
+  {{ with $.shot.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- else }}
+{{- errorf "no screenshot %q in assets/ (%s)" .shot.src .page.File.Path }}
+{{- end }}
