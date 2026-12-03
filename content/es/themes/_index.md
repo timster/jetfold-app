@@ -1,6 +1,5 @@
 ---
 title: Temas
-layout: wide
 description: Previsualiza los temas de Jetfold en claro y oscuro.
 ---
 

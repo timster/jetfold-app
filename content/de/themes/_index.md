@@ -1,6 +1,5 @@
 ---
 title: Themen
-layout: wide
 description: Sieh dir die Themen von Jetfold in hell und dunkel an.
 ---
 

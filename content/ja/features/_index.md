@@ -1,6 +1,5 @@
 ---
 title: 機能
-layout: features
 description: "Jetfoldでできること：ライブプレビュー付きのMarkdownエディタ、ノート間のリンク、タスクとアジェンダ、キャンバス、Gitの履歴、書き出しなど。"
 heading: すべてそろっています
 intro: |

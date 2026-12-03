@@ -1,6 +1,5 @@
 ---
 title: テーマ
-layout: wide
 description: Jetfoldのテーマをライトとダークでプレビューできます。
 ---
 

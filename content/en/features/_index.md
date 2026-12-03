@@ -1,6 +1,5 @@
 ---
 title: Features
-layout: features
 description: "Everything Jetfold does: a live-preview Markdown editor, links between notes, tasks and an agenda, canvases, git history, exports, and more."
 heading: Everything in the box
 intro: |

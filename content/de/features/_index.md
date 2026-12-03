@@ -1,6 +1,5 @@
 ---
 title: Funktionen
-layout: features
 description: "Alles, was Jetfold kann: ein Markdown-Editor mit Live-Vorschau, Links zwischen Notizen, Aufgaben und eine Agenda, Leinwände, Git-Verlauf, Exporte und mehr."
 heading: Alles dabei
 intro: |

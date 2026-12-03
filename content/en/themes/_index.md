@@ -1,6 +1,5 @@
 ---
 title: Themes
-layout: wide
 description: Preview Jetfold's themes in light and dark.
 ---
 
