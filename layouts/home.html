@@ -9,7 +9,7 @@
     <h1 class="md:text-6xl" id="headline">{{ $h | safeHTML }}</h1>
     {{ with .Params.lede }}<p>{{ range . }}<span class="md:block">{{ . | $.RenderString }}</span> {{ end }}</p>{{ end }}
     {{ .Content }}
-    <p>
+    <p class="flex flex-wrap gap-3 max-sm:*:w-full max-sm:*:justify-center">
       {{ partial "button.html" (dict "href" site.Params.appStoreURL "text" (T "downloadMacAppStore") "jet" true) }}
       {{ partial "button.html" (dict "href" (site.GetPage "/guide").RelPermalink "text" .Params.guideButton "secondary" true) }}
     </p>

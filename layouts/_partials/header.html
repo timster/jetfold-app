@@ -1,13 +1,13 @@
 <header class="sticky top-0 z-10 border-b border-rule bg-paper/85 backdrop-blur-md backdrop-saturate-150">
-  <div class="mx-auto flex max-w-6xl items-center gap-4 px-6 py-3.5 font-sans text-sm max-sm:px-4">
-    <a class="flex items-center gap-2.5 text-lg font-semibold" href="{{ site.Home.RelPermalink }}">
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-6 py-3.5 font-sans text-sm max-sm:gap-y-2 max-sm:px-4 max-sm:py-2.5">
+    <a class="flex items-center gap-2.5 text-lg font-semibold max-sm:mr-auto" href="{{ site.Home.RelPermalink }}">
       {{- with resources.Get "icon.png" | fingerprint }}
       <img class="size-8" src="{{ .RelPermalink }}" width="32" height="32" alt="">
       {{- end }}
       {{ site.Title }}
     </a>
 
-    <nav class="ml-auto flex gap-6 max-sm:gap-4" aria-label="{{ T "site" }}">
+    <nav class="ml-auto flex gap-6 max-sm:order-last max-sm:ml-0 max-sm:w-full max-sm:pb-1" aria-label="{{ T "site" }}">
       {{- range where site.Menus.main "URL" "ne" "" }}
         {{- $current := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
         <a 
