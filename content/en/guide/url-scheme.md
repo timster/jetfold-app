@@ -6,17 +6,17 @@ description: Shortcuts, the Share menu, the Today widget, Focus filters, the Ser
 
 ## Shortcuts, Siri, and Spotlight
 
-Use the Jetfold actions in the Shortcuts app, under Apps → Jetfold, to build shortcuts for your notes.
+Find Jetfold actions in the Shortcuts app under **Apps → Jetfold**:
 
 | Action | Does |
 |---|---|
-| **Create Note** | Makes a note with a title and text, in the inbox folder or a folder you pick |
-| **Add to Note** | Adds text at the end of a note |
-| **Add to Daily Note** | Adds text at the end of a daily note |
-| **Open Note** / **Open Today's Note** / **Open Daily Note** | Opens a note, or a daily note |
+| **Create Note** | Creates a note in the inbox or a chosen folder |
+| **Add to Note** | Appends text to a note |
+| **Add to Daily Note** | Appends text to a daily note |
+| **Open Note** / **Open Today's Note** / **Open Daily Note** | Opens the specified note |
 | **Get Note Text** | Returns a note's Markdown |
-| **Find Notes** | Returns notes that contain all the given words, like Search in Notes |
-| **Get Open Tasks** | Returns unticked tasks: all of them, or only overdue, today's, or upcoming tasks |
+| **Find Notes** | Returns notes matching all given words |
+| **Get Open Tasks** | Returns unticked tasks (all, overdue, today's, or upcoming) |
 
 You can use some actions without building a shortcut. Ask Siri, or type one of these phrases into Spotlight:
 
@@ -33,13 +33,13 @@ Add the Jetfold **Today** widget to your desktop or Notification Center to see w
 
 ## Focus filters
 
-Set a Focus to switch Jetfold to another workspace while the Focus is on, for example to see your work notes only during the Work Focus. Add a Jetfold filter to a Focus in **System Settings → Focus**, and optionally pick a view, tag, or folder to show.
+Add a Jetfold filter in **System Settings → Focus** to switch workspaces automatically when a Focus is active, and optionally pick a specific view, tag, or folder to show.
 
 ![The Jetfold Focus filter in System Settings, with Workspace and Show set](/assets/screenshots/65-focus-filter.webp)
 
 ## Share menu
 
-Share a page or text to Jetfold from the Share menu in Safari and other apps, and save it as a new inbox note or add it to today's note.
+Share a page or text to Jetfold from any app's Share menu to save it to your inbox or append it to today's note.
 
 ## The Service
 

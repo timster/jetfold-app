@@ -5,21 +5,21 @@ cards:
   - title: Erste Schritte
     text: Wähle einen Notizordner und schreibe deine erste Notiz.
     url: /guide/getting-started/
-  - title: Ordner und Notizen
-    text: So nutzt du jede Funktion.
-    url: /guide/organizing-notes/
+  - title: Die Anleitung
+    text: So funktioniert jede Funktion.
+    url: /guide/
   - title: Tastenkürzel
     text: Alle Tastenkürzel von Jetfold.
     url: /guide/shortcuts/
 ---
 
-Die meisten Antworten findest du in der Anleitung. Wenn deine nicht dabei ist, schreib uns an {email}, gern auch auf Deutsch. Wir melden uns so bald wie möglich.
+Die meisten Antworten findest du in der Anleitung. Wenn deine nicht dabei ist, schreib an {email} – gern auch auf Deutsch.
 
 {{< cards cols=3 >}}
 
 ## Wo werden meine Notizen gespeichert? {#where-are-my-notes-stored}
 
-In dem Ordner, den du wählst, als gewöhnliche `.md`- und `.txt`-Dateien. Jetfold führt keine Datenbank und legt nirgendwo sonst eine Kopie ab.
+In dem Ordner, den du wählst, als reine `.md`- und `.txt`-Dateien. Jetfold führt keine Datenbank und legt nirgendwo sonst eine Kopie ab.
 
 ## Kann ich meine vorhandenen Notizen verwenden? {#can-i-use-the-notes-i-already-have}
 
@@ -51,4 +51,4 @@ Auf jedem Mac mit macOS 14 Sonoma oder neuer.
 
 ## Wie melde ich einen Fehler? {#how-do-i-report-a-bug}
 
-Wähle in Jetfold **Hilfe → Feedback senden …**, um eine E-Mail an uns zu beginnen, in der deine Jetfold- und macOS-Version schon eingetragen sind. Du kannst auch direkt an [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) schreiben. Beschreib in jedem Fall, was du getan hast, was du erwartet hast und was stattdessen passiert ist.
+Wähle in Jetfold **Hilfe → Feedback senden …**, um eine E-Mail mit bereits eingetragener Jetfold- und macOS-Version zu beginnen, oder schreib direkt an [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}). Beschreib dabei, was du getan hast, was du erwartet hast und was stattdessen passiert ist.

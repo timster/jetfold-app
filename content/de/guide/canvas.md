@@ -4,9 +4,9 @@ weight: 10
 description: Breite deine Ideen auf einer Fläche aus
 ---
 
-Eine Leinwand ist eine endlose Fläche zum visuellen Denken. Ordne Text, Notizen, Bilder und Dateien an und zeichne Pfeile, um zu zeigen, wie sie zusammenhängen. Plane auf einer Leinwand ein Projekt, sammle Ideen oder trage Recherchen zusammen.
+Ordne Textkarten, Notizen, Bilder und Dateien auf einer endlosen Fläche an und verbinde sie mit Pfeilen.
 
-Leinwände werden als `.canvas`-Dateien in deinem Notizordner gesichert, im offenen Format [JSON Canvas](https://jsoncanvas.org). Andere Apps, die das Format unterstützen, können sie also öffnen.
+Leinwände werden als `.canvas`-Dateien im offenen Format [JSON Canvas](https://jsoncanvas.org) gesichert.
 
 ## Eine Leinwand anlegen {#making-a-canvas}
 
@@ -27,7 +27,7 @@ Doppelklicke auf eine Notizkarte, um die Notiz auf der Leinwand zu bearbeiten.
 
 ## Anordnen {#arranging}
 
-Um Karten zusammenzuhalten, wähle sie aus und wähle **Gruppe**.
+Wähle mehrere Karten aus und wähle **Gruppe**, um sie zu gruppieren.
 
 ## Pfeile {#arrows}
 
@@ -45,7 +45,7 @@ Ziehe vom Punkt am Rand einer Karte zu einer anderen Karte, um die beiden zu ver
 
 Die Tasten findest du unter [Auf einer Leinwand](shortcuts#on-a-canvas).
 
-Klicke mit der rechten Maustaste auf eine Karte für weitere Optionen, etwa **In Notiz umwandeln**, das aus einer Textkarte eine eigene Notiz macht.
+Klicke mit der rechten Maustaste auf eine Karte für weitere Aktionen, darunter **In Notiz umwandeln**.
 
 ## Leinwände und der Rest von Jetfold {#canvases-and-the-rest-of-jetfold}
 

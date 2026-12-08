@@ -4,29 +4,25 @@ weight: 4
 description: El editor con previsualización en directo, la selección y la búsqueda
 ---
 
-Jetfold tiene un editor de Markdown con **previsualización en directo**. Escribes Markdown normal y Jetfold le da formato mientras escribes. Los símbolos de Markdown permanecen ocultos hasta que colocas el cursor sobre ellos, así que una nota se lee como texto con formato y sigue siendo fácil de editar.
+Jetfold tiene un editor de Markdown con **previsualización en directo**. La sintaxis de Markdown se oculta mientras escribes y vuelve a aparecer cuando el cursor entra en ella.
 
 ![El cursor dentro de un texto en negrita, con los marcadores ** atenuados mientras el resto de la línea conserva el formato](/assets/screenshots/11-reveal.webp)
 
-Jetfold guarda exactamente los caracteres que escribiste, así que puedes usar tus archivos sin problema con otros editores, con git o con cualquier servicio de sincronización.
-
-Para ver la sintaxis Markdown de cada formato, consulta [Formato](formatting).
+Para consultar toda la sintaxis, ve a [Formato](formatting).
 
 ## El menú Formato {#the-format-menu}
-
-Los comandos de formato **se activan y desactivan**: ejecuta uno otra vez para quitar el formato.
 
 ![El menú Formato abierto, con iconos junto a los comandos y los submenús Encabezados y Tabla](/assets/screenshots/12-format-menu.webp)
 
 ## El menú de barra {#the-slash-menu}
 
-Escribe `/` al principio de una línea para insertar un encabezado, una lista, un aviso, una tabla, un diagrama, una fecha o una de tus [plantillas](daily-notes-and-inbox#templates) sin tener que recordar el Markdown.
+Escribe `/` al principio de una línea para insertar bloques, fechas o [plantillas](daily-notes-and-inbox#templates).
 
 ![El menú de barra abierto bajo «/», con los grupos Texto, Listas y Avisos a la vista](/assets/screenshots/48-slash-menu.webp)
 
 ## Emoji {#emoji}
 
-Escribe el nombre de un emoji entre dos puntos, como `:tada:`, para mostrar 🎉. La nota conserva el texto `:tada:`, que GitHub también muestra como emoji. Escribe `:ta` para elegir entre los emoji que coinciden.
+Escribe `:tada:` para mostrar 🎉 (se guarda como `:tada:` en el archivo). Escribe `:` y unas letras para autocompletar.
 
 ![Al escribir «:ta» al final de una frase aparecen los emoji que coinciden, con tada 🎉 resaltado](/assets/screenshots/68-emoji-completion.webp)
 
@@ -48,7 +44,7 @@ También funcionan las variables. Después de una línea como `x=265,000`, escri
 
 ## Pegar desde otras apps {#pasting-from-other-apps}
 
-Cuando pegas texto copiado de una página web, un correo o un procesador de textos, Jetfold lo convierte a Markdown y conserva el formato. Para pegar solo el texto, elige **Edición → Pegar y adaptar estilo** (⇧⌥⌘V).
+Al pegar texto con formato se convierte a Markdown. Usa **Edición → Pegar y adaptar estilo** (⇧⌥⌘V) para pegar texto sin formato.
 
 ## Seleccionar {#selecting}
 
@@ -70,15 +66,15 @@ Para buscar en *todas* las notas, usa **Buscar en las notas** (⇧⌘F); consult
 
 ## Modo concentración {#focus-mode}
 
-Activa **Visualización → Modo concentración** (⇧⌘J) para atenuar todo menos el párrafo que estás escribiendo y mantener la línea actual en el centro de la ventana, como el papel en una máquina de escribir.
+**Visualización → Modo concentración** (⇧⌘J) atenúa todo salvo el párrafo actual y mantiene centrada la línea activa.
 
 ## Código Markdown {#markdown-source}
 
-Activa **Visualización → Mostrar código Markdown** (⌃⌘U) para ver el Markdown sin formato de todas las notas con el tipo de letra monoespaciado, con los enlaces, las imágenes y el formato tal como los escribiste. El ajuste se aplica a todos los espacios de trabajo.
+**Visualización → Mostrar código Markdown** (⌃⌘U) cambia el editor a Markdown plano en tipografía monoespaciada en todos los espacios de trabajo.
 
 ## Números de línea {#line-numbers}
 
-Activa **Visualización → Números de línea** para numerar las líneas en todos los espacios de trabajo. Un párrafo que ocupa varias líneas en pantalla cuenta como una sola línea.
+**Visualización → Números de línea** muestra los números de línea en el margen en todos los espacios de trabajo. Los párrafos ajustados en varias líneas cuentan como una sola.
 
 ## Modo Vim {#vim-mode}
 

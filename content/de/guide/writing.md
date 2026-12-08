@@ -4,29 +4,25 @@ weight: 4
 description: Der Editor mit Live-Vorschau, Auswahl und Suchen
 ---
 
-Jetfold hat einen Markdown-Editor mit **Live-Vorschau**. Du schreibst ganz normales Markdown, und Jetfold formatiert es, während du tippst. Markdown-Zeichen bleiben verborgen, bis du den Cursor hineinbewegst. So liest sich eine Notiz wie formatierter Text und lässt sich trotzdem leicht bearbeiten.
+Jetfold hat einen Markdown-Editor mit **Live-Vorschau**. Markdown-Syntax wird beim Tippen ausgeblendet und erscheint wieder, sobald dein Cursor darin steht.
 
 ![Der Cursor in fettem Text: die **-Zeichen sind abgeblendet zu sehen, der Rest der Zeile bleibt formatiert](/assets/screenshots/11-reveal.webp)
 
-Jetfold sichert genau die Zeichen, die du getippt hast. Deine Dateien kannst du also bedenkenlos mit anderen Editoren, Git oder jedem Sync-Dienst verwenden.
-
-Die Markdown-Syntax für jedes Format findest du unter [Formatierung](formatting).
+Die vollständige Syntaxreferenz findest du unter [Formatierung](formatting).
 
 ## Das Menü „Format“ {#the-format-menu}
-
-Formatbefehle sind **Schalter**: Führe einen Befehl noch einmal aus, um die Formatierung zu entfernen.
 
 ![Das geöffnete Menü „Format“ mit Symbolen neben den Befehlen und den Untermenüs „Überschriften“ und „Tabelle“](/assets/screenshots/12-format-menu.webp)
 
 ## Das Slash-Menü {#the-slash-menu}
 
-Tippe `/` am Anfang einer Zeile, um eine Überschrift, Liste, einen Hinweis, eine Tabelle, ein Diagramm, ein Datum oder eine deiner [Vorlagen](daily-notes-and-inbox#templates) einzufügen, ohne dir das Markdown merken zu müssen.
+Tippe `/` am Anfang einer Zeile, um Blöcke, Daten oder [Vorlagen](daily-notes-and-inbox#templates) einzufügen.
 
 ![Das Slash-Menü unter „/“, mit den Gruppen Text, Listen und Hinweise](/assets/screenshots/48-slash-menu.webp)
 
 ## Emoji {#emoji}
 
-Tippe den Namen eines Emoji zwischen Doppelpunkten, etwa `:tada:`, um 🎉 anzuzeigen. In der Notiz bleibt der Text `:tada:` stehen, den auch GitHub als Emoji anzeigt. Tippe `:ta`, um aus passenden Emoji zu wählen.
+Tippe `:tada:`, um 🎉 anzuzeigen (in der Datei bleibt `:tada:` stehen). Tippe `:` und ein paar Buchstaben für die Autovervollständigung.
 
 ![Nach „:ta“ am Satzende erscheinen passende Emoji, tada 🎉 ist ausgewählt](/assets/screenshots/68-emoji-completion.webp)
 
@@ -48,7 +44,7 @@ Variablen funktionieren auch. Nach einer Zeile wie `x=265,000` tippst du `x+4353
 
 ## Aus anderen Apps einsetzen {#pasting-from-other-apps}
 
-Wenn du Text aus einer Webseite, einer E-Mail oder einer Textverarbeitung einsetzt, wandelt Jetfold ihn mitsamt Formatierung in Markdown um. Um nur den Text einzusetzen, wähle **Bearbeiten → Einsetzen und Stil anpassen** (⇧⌥⌘V).
+Eingesetzter formatierter Text wird in Markdown umgewandelt. Für reinen Text wähle **Bearbeiten → Einsetzen und Stil anpassen** (⇧⌥⌘V).
 
 ## Auswählen {#selecting}
 
@@ -70,15 +66,15 @@ Um in *allen* Notizen zu suchen, verwende **In Notizen suchen** (⇧⌘F); siehe
 
 ## Fokusmodus {#focus-mode}
 
-Schalte **Darstellung → Fokusmodus** (⇧⌘J) ein, um alles außer dem Absatz abzublenden, an dem du schreibst. Die aktuelle Zeile bleibt dabei in der Fenstermitte, wie Papier in einer Schreibmaschine.
+**Darstellung → Fokusmodus** (⇧⌘J) blendet alles außer dem aktuellen Absatz ab und hält die aktive Zeile zentriert.
 
 ## Markdown-Quelltext {#markdown-source}
 
-Schalte **Darstellung → Markdown-Quelltext anzeigen** (⌃⌘U) ein, um das reine Markdown aller Notizen in der Monospace-Schrift zu sehen. Links, Bilder und Formatierung erscheinen so, wie du sie getippt hast. Die Einstellung gilt für alle Arbeitsbereiche.
+**Darstellung → Markdown-Quelltext anzeigen** (⌃⌘U) schaltet den Editor in allen Arbeitsbereichen auf reines Markdown in Monospace-Schrift um.
 
 ## Zeilennummern {#line-numbers}
 
-Schalte **Darstellung → Zeilennummern** ein, um die Zeilen in allen Arbeitsbereichen zu nummerieren. Ein umbrochener Absatz zählt als eine Zeile.
+**Darstellung → Zeilennummern** zeigt in allen Arbeitsbereichen Zeilennummern am Rand an. Umbrochene Absätze zählen als eine Zeile.
 
 ## Vim-Modus {#vim-mode}
 

@@ -4,17 +4,13 @@ weight: 13
 description: Una nota como diapositivas a pantalla completa
 ---
 
-El modo de presentación muestra una nota a pantalla completa como diapositivas, para presentarla en una reunión o en una pantalla compartida.
+Pulsa **⌥⌘P** (**Nota → Presentar**) para mostrar cualquier nota como diapositivas a pantalla completa.
 
 ## Crear diapositivas {#making-slides}
 
-Puedes dividir una nota en diapositivas con una línea separadora (`---`). Si una nota no tiene líneas separadoras, cada encabezado `#` y `##` empieza una diapositiva.
+Divide las diapositivas con una línea horizontal (`---`). Sin líneas separadoras, cada encabezado `#` y `##` empieza una diapositiva nueva.
 
-Las diapositivas muestran las imágenes, los diagramas, las fórmulas y el código igual que una exportación, con los colores de tu tema. Las propiedades del principio de la nota no se muestran.
-
-## Presentar una nota {#presenting-a-note}
-
-Elige **Nota → Presentar** o pulsa **⌥⌘P** para mostrar la nota a pantalla completa.
+Las diapositivas muestran imágenes, diagramas, fórmulas y código con los colores de tu tema. Se omiten las propiedades iniciales.
 
 ## Pasar de una diapositiva a otra {#moving-between-slides}
 

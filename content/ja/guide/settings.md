@@ -4,7 +4,7 @@ weight: 15
 description: テーマ、フォント、保存場所
 ---
 
-設定は、開いている[ワークスペース](getting-started#choosing-your-notes-folder)のノートフォルダに保存されるので、そのフォルダをどこで開いても同じ設定が適用されます。
+設定は[ワークスペース](getting-started#choosing-your-notes-folder)のフォルダに保存されるため、ノートと一緒に持ち運べます。
 
 ## 外観 {#appearance}
 
@@ -40,7 +40,7 @@ Jetfoldには11種類のテーマが内蔵されていて、どれにもライ�
 }
 ```
 
-**`base`** には元にする内蔵テーマを指定します：`jetfold`、`ayu`、`catppuccin`、`dracula`、`gruvbox`、`high-contrast`、`kanagawa`、`nord`、`rose-pine`、`solarized`、`tokyo-night`。色には任意のCSSカラーを使えます。作成したテーマは **ワークスペース** として表示され、ファイルを編集するとプレビューが更新されます。ノートフォルダを開いた人は誰でもこのテーマを使えます。
+**`base`** には元にする内蔵テーマを指定します：`jetfold`、`ayu`、`catppuccin`、`dracula`、`gruvbox`、`high-contrast`、`kanagawa`、`nord`、`rose-pine`、`solarized`、`tokyo-night`。色には任意のCSSカラーを使えます。作成したテーマは **ワークスペース** として表示され、ファイルを編集するとプレビューがリアルタイムで更新されます。
 
 #### 色 {#the-colors}
 

@@ -4,7 +4,7 @@ weight: 5
 description: Überschriften, Listen, Tabellen, Formeln und mehr
 ---
 
-Diese Seite zeigt, welches Markdown du in einer Notiz schreiben kannst und wie Jetfold es darstellt. Tippe alles von Hand oder verwende das [Menü „Format“](writing#the-format-menu) und das [Slash-Menü](writing#the-slash-menu).
+Tippe Markdown von Hand oder verwende das [Menü „Format“](writing#the-format-menu) und das [Slash-Menü](writing#the-slash-menu).
 
 ## Überschriften {#headings}
 
@@ -59,7 +59,7 @@ Ein Hinweis ist ein Zitat, das mit einem Typ in eckigen Klammern beginnt. Jetfol
 
 ![Hinweise vom Typ note, tip, warning und caution untereinander](/assets/screenshots/45-callouts.webp)
 
-Die wichtigsten Typen sind `note`, `tip`, `important`, `warning` und `caution`. Hinweise sind reines Markdown, andere Apps zeigen sie also als normale Zitate an.
+Die wichtigsten Typen sind `note`, `tip`, `important`, `warning` und `caution`.
 
 ## Trennlinien {#horizontal-rules}
 
@@ -67,7 +67,7 @@ Eine Zeile, die nur `---` enthält, wird als waagerechte Trennlinie angezeigt.
 
 ## Links {#links}
 
-`[text](https://example.com)` wird als Link mit der Beschriftung „text“ angezeigt. **⌘-Klicke** auf einen Link, um ihn zu öffnen.
+**⌘-Klicke** auf einen Link (`[text](https://example.com)`), um ihn zu öffnen.
 
 - **Setze eine Webadresse ein**, um einen Link mit dem Seitentitel einzufügen.
 - **Setze eine URL über ausgewähltem Text ein**, um diesen Text mit der URL zu verlinken.
@@ -98,7 +98,7 @@ Jetfold stellt Markdown-Tabellen als Raster dar, das du direkt bearbeitest:
 | Banana | Yellow | 0.50  |
 ```
 
-Bewege den Zeiger über den Rand einer Zeile oder Spalte, um einen Griff zu sehen, mit dem du sie sortierst, ausrichtest, löschst oder verschiebst. Die Datei enthält weiterhin eine normale Markdown-Tabelle.
+Bewege den Zeiger über den Rand einer Zeile oder Spalte, um einen Griff zu sehen, mit dem du sie sortierst, ausrichtest, löschst oder verschiebst.
 
 ![Das Rezept „Sourdough“ mit einer dargestellten Zutatentabelle, rechtsbündigen Zahlen und einer nummerierten Anleitung darunter](/assets/screenshots/15-table.webp)
 
@@ -112,13 +112,13 @@ $$
 $$
 ```
 
-Normale Geldbeträge wie „$5 and $10“ bleiben reiner Text.
+Geldbeträge wie „$5 and $10“ bleiben reiner Text.
 
 ![„Statistics Basics“ mit einer Formel im Satz und einer abgesetzten Formel darunter](/assets/screenshots/16-math.webp)
 
 ## Diagramme {#diagrams}
 
-Jetfold zeichnet einen Codeblock in der Sprache `mermaid` als Diagramm. Schreibe Flussdiagramme, Sequenzdiagramme, Zeitleisten, Kreisdiagramme und andere Diagramme als Text.
+Jetfold stellt `mermaid`-Codeblöcke als Diagramme dar.
 
 ````markdown
 ```mermaid
@@ -150,25 +150,25 @@ Lass `fa-` im Namen weg, wenn das Symbol der Knoten ist. Beginne mit `far:` stat
 
 ## Bilder {#images}
 
-Jetfold zeigt `![description](path/to/image.png)` als Bild in der Notiz an. Um ein Bild hinzuzufügen, ziehe es hinein oder setze es ein; siehe [Bilder](images).
+Verwende `![description](path/to/image.png)` für Bilder im Text oder ziehe und setze sie direkt ein; siehe [Bilder](images).
 
 ## Fußnoten {#footnotes}
 
-Setze `[^1]` dorthin, wo eine Fußnote hingehört, und schreibe die Fußnote in eine Zeile, die mit `[^1]:` beginnt, meist am Ende der Notiz. Bewege den Zeiger über eine Fußnotennummer, um sie zu lesen.
+Setze `[^1]` in den Text und definiere die Fußnote in einer Zeile, die mit `[^1]:` beginnt. Bewege den Zeiger über eine Fußnotennummer, um sie zu lesen.
 
 ```markdown
-Plain text lasts[^1] and reads well everywhere.
+Mars has two moons[^1].
 
-[^1]: Text files from the 1970s still open today.
+[^1]: Phobos and Deimos.
 ```
 
 ## Kommentare {#comments}
 
-Text in `<!-- like this -->` bleibt in der Datei, wird in Exporten aber ausgeblendet. Drücke **⌘/**, um die Auswahl oder die aktuelle Zeile auszukommentieren.
+Text in `<!-- like this -->` bleibt in der Datei, wird in Exporten aber ausgeblendet. Drücke **⌘/**, um die Auswahl oder aktuelle Zeile auszukommentieren.
 
 ## Eigenschaften {#properties}
 
-Eine Notiz kann mit Eigenschaften in YAML zwischen zwei `---`-Zeilen beginnen, dem Format, das viele Markdown-Werkzeuge verwenden. Jetfold zeigt die Eigenschaften als Bereich oben in der Notiz an.
+YAML-Front-Matter zwischen zwei `---`-Zeilen am Anfang einer Notiz wird als Eigenschaftenbereich angezeigt.
 
 ```markdown
 ---

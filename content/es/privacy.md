@@ -6,21 +6,21 @@ Jetfold no recopila ningún dato sobre ti ni sobre tus notas.
 
 ## La aplicación {#the-app}
 
-- **Tus notas permanecen donde las dejas.** Jetfold lee y escribe los archivos de la carpeta que eliges. No hay cuenta ni servidor, y no se guarda ninguna copia en ningún otro lugar.
+- **Tus notas se quedan donde las dejas.** Jetfold lee y escribe los archivos de la carpeta que eliges. No hay cuenta ni servidor, y no se guarda ninguna copia en ningún otro lugar.
 - **Sin analítica ni seguimiento.** Jetfold no registra cómo la usas y no incluye ningún código de terceros que lo haga.
-- **La configuración se almacena localmente.** Los ajustes de una carpeta de notas se guardan en una carpeta `.jetfold` dentro de ella. La lista de carpetas que has abierto se guarda en tu Mac.
-- **Git funciona solo en tu Mac.** Jetfold hace commits en el repositorio de tu carpeta de notas, pero nunca hace push ni pull.
-- **El texto de las imágenes se reconoce en tu Mac.** Para que las imágenes y los PDF sean buscables, Jetfold usa el reconocimiento de texto integrado en macOS. El texto reconocido se almacena en caché en tu Mac, fuera de tu carpeta de notas, y nunca se envía a ningún sitio.
-- **El widget de Hoy solo recibe lo pendiente.** Jetfold pasa tus tareas y eventos con fecha al widget a través de una carpeta en tu Mac a la que solo Jetfold y el widget pueden acceder.
+- **La configuración se almacena localmente.** Los ajustes del espacio de trabajo se guardan en una carpeta `.jetfold` dentro de tu carpeta de notas. La lista de carpetas que has abierto se queda en tu Mac.
+- **Git funciona solo en tu Mac.** Jetfold hace commits en tu repositorio local y nunca hace push ni pull.
+- **El reconocimiento de texto en imágenes funciona en tu Mac.** Jetfold usa el reconocimiento de texto integrado en macOS para imágenes y PDF. El texto reconocido se guarda en caché localmente fuera de tu carpeta de notas y nunca se envía a ningún sitio.
+- **El widget de Hoy solo recibe lo pendiente.** Jetfold comparte únicamente tus tareas y eventos con fecha de forma local con el widget en tu Mac.
 
 ## Cuando Jetfold usa internet {#when-jetfold-uses-the-internet}
 
-Jetfold solo se conecta a internet para algo que tú hayas pedido:
+Jetfold solo se conecta a internet cuando se lo pides:
 
 - **Títulos de enlaces.** Cuando pegas una dirección web, Jetfold obtiene esa página para completar el título. Puedes desactivar esta opción en Ajustes → Editor → *Completar títulos de enlaces al pegar una URL*.
-- **Imágenes web.** Si una nota muestra una imagen desde una dirección web, Jetfold la carga desde ahí, como lo haría un navegador.
+- **Imágenes web.** Las imágenes enlazadas mediante URL se cargan directamente desde su servidor, como lo haría un navegador.
 
-Estas solicitudes van directamente a los sitios implicados y no se envía nada al desarrollador.
+Estas solicitudes van directamente a esos sitios y no se envía nada al desarrollador.
 
 ## Compras {#purchases}
 
@@ -34,5 +34,5 @@ jetfold.app no usa cookies. Cuenta las visitas a las páginas con [GoatCounter](
 
 Escribe a [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}).
 
-*Última actualización: 30 de octubre de 2026.*
+*Última actualización: 8 de diciembre de 2026.*
 {.text-muted}

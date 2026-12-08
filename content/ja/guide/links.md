@@ -12,7 +12,7 @@ description: ノート間のリンク、埋め込み、バックリンク
 See [[Project Plan]] for the details.
 ```
 
-角かっこは非表示になるので、「See Project Plan for the details.」と表示されます。リンクを **⌘クリック** するとノートが開きます。
+Wikiリンクを **⌘クリック** するとノートが開きます。
 
 | 入力 | リンク先 | 表示 |
 |---|---|---|
@@ -30,7 +30,7 @@ See [[Project Plan]] for the details.
 
 ### リンク先のノートをプレビューする {#previewing-a-linked-note}
 
-リンクにポインタを置くと、編集中のノートから離れずにリンク先のノートをプレビューできます。
+リンクにポインタを置くとプレビューできます。
 
 ![ポインタを置いたWikiリンクの横に表示された、リンク先のノートのプレビュー](/assets/screenshots/20-link-preview.webp)
 
@@ -47,15 +47,15 @@ See [[Project Plan]] for the details.
 
 ### まだ存在しないノートへのリンク {#links-to-notes-that-dont-exist-yet}
 
-存在しないノートへのリンクを開くと、Jetfoldがそのノートを作成します。
+存在しないノートへのリンクを開くと、そのノートが作成されます。
 
-### ノートの名前変更や移動に合わせてリンクを更新する {#updating-links-when-you-rename-or-move-notes}
+### 名前変更と移動 {#renaming-and-moving}
 
-Jetfoldでノートやフォルダの名前を変更したり移動したりすると、それを指すリンクがすべて更新されます。
+Jetfoldでノートやフォルダの名前を変更・移動すると、それを指すリンクがすべて更新されます。
 
 ### ノートの一部を切り出す {#extracting-part-of-a-note}
 
-セクションが大きくなりすぎたら、選択して **ノート → 選択範囲を新規ノートに切り出す** を選びます。Jetfoldはテキストを新しいノートに移動し、元の場所に新しいノートへのリンクを置きます。
+テキストを選択して **ノート → 選択範囲を新規ノートに切り出す** を選ぶと、新しいノートに移動し、元の場所にリンクを残します。
 
 ## バックリンク {#backlinks}
 

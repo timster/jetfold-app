@@ -4,7 +4,7 @@ weight: 11
 description: Status, changed lines, history, and commits
 ---
 
-If your notes folder is a **git repository**, you can see what has changed since your last commit, browse and restore older versions of any note, and commit from Jetfold. Otherwise, the git features are hidden.
+If your notes folder is a **git repository**, Jetfold tracks changes since your last commit, shows note history, and lets you commit without leaving the app. Otherwise, git features stay hidden.
 
 > Git is built into Jetfold, so you don't need git installed. To share your notes with another Mac, push and pull them with git in Terminal or a git app. Changes you pull appear in Jetfold automatically.
 

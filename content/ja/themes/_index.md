@@ -3,8 +3,7 @@ title: テーマ
 description: Jetfoldのテーマをライトとダークでプレビューできます。
 ---
 
-テーマはウインドウ全体の色を決めます。
-ここですべてのテーマをプレビューできます。
+ウインドウ全体を彩る11種類のライト＆ダークテーマを内蔵しています。
 
 {{< theme-picker >}}
 
@@ -12,19 +11,18 @@ description: Jetfoldのテーマをライトとダークでプレビューでき
 
 ### ライト、ダーク、または自動 {#light-dark-or-automatic}
 
-Macの外観に合わせることも、Jetfoldを常にライトまたはダークにしておくこともできます。
-どちらも[設定 → 外観](guide/settings#appearance-and-theme)で選べます。
+[設定 → 外観](guide/settings#appearance-and-theme)で、Macの外観に合わせるか、Jetfoldをライトまたはダークに固定できます。
 
 <--->
 
-### すみずみまでそろった色 {#matching-colors-throughout}
+### ウインドウ全体の統一感 {#whole-window-styling}
 
-選択部分、コマンドパレット、ポップアップ、Gitのマーカーにも、テーマのほかの部分と同じ色が使われます。
+選択部分、コマンドパレット、ポップアップ、Gitマーカーまで、すべてテーマに合わせて統一されます。
 
 <--->
 
 ### カスタムテーマ {#custom-themes}
 
-ノートフォルダに`.jetfold/theme.json`ファイルを追加すると、内蔵テーマの色を変更できます。そのフォルダを開いた人は誰でも使えます。
+ノートフォルダに`.jetfold/theme.json`を追加すると、内蔵テーマの色を上書きできます。
 
 {{< /columns >}}

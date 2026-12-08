@@ -3,8 +3,7 @@ title: Themen
 description: Sieh dir die Themen von Jetfold in hell und dunkel an.
 ---
 
-Ein Thema legt die Farben des ganzen Fensters fest. 
-Hier kannst du dir alle ansehen.
+Elf integrierte Themen in Hell und Dunkel, die das gesamte Fenster gestalten.
 
 {{< theme-picker >}}
 
@@ -12,19 +11,18 @@ Hier kannst du dir alle ansehen.
 
 ### Hell, dunkel oder automatisch {#light-dark-or-automatic}
 
-Folge dem Erscheinungsbild deines Mac, oder lass Jetfold immer hell oder dunkel. 
-Beides wählst du unter [Einstellungen → Erscheinungsbild](guide/settings#appearance-and-theme).
+Folge dem Erscheinungsbild deines Mac oder stelle Jetfold unter [Einstellungen → Erscheinungsbild](guide/settings#appearance-and-theme) fest auf Hell oder Dunkel.
 
 <--->
 
-### Passende Farben überall {#matching-colors-throughout}
+### Einheitliche Gestaltung {#matching-colors-throughout}
 
-Auswahlen, die Befehlspalette, Pop-ups und Git-Markierungen verwenden dieselben Farben wie der Rest des Themas.
+Auswahlen, die Befehlspalette, Pop-ups und Git-Markierungen passen alle zu deinem Thema.
 
 <--->
 
 ### Eigene Themen {#custom-themes}
 
-Lege eine Datei `.jetfold/theme.json` in einem Notizordner an, um die Farben eines beliebigen integrierten Themas zu ändern. Alle, die den Ordner öffnen, können es verwenden.
+Lege `.jetfold/theme.json` in einem Notizordner ab, um die Farben eines beliebigen integrierten Themas anzupassen.
 
 {{< /columns >}}

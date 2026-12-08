@@ -4,7 +4,7 @@ weight: 5
 description: Encabezados, listas, tablas, fórmulas matemáticas y más
 ---
 
-Esta página recoge el Markdown que puedes escribir en una nota y cómo lo muestra Jetfold. Escríbelo a mano o usa el [menú Formato](writing#the-format-menu) y el [menú de barra](writing#the-slash-menu).
+Escribe Markdown a mano o usa el [menú Formato](writing#the-format-menu) y el [menú de barra](writing#the-slash-menu).
 
 ## Encabezados {#headings}
 
@@ -59,7 +59,7 @@ Un aviso es una cita que empieza con un tipo entre corchetes. Jetfold lo muestra
 
 ![Avisos de nota, consejo, advertencia y precaución, uno tras otro](/assets/screenshots/45-callouts.webp)
 
-Los tipos principales son `note`, `tip`, `important`, `warning` y `caution`. Los avisos son Markdown normal, así que otras apps los muestran como citas corrientes.
+Los tipos principales son `note`, `tip`, `important`, `warning` y `caution`.
 
 ## Líneas horizontales {#horizontal-rules}
 
@@ -67,7 +67,7 @@ Una línea que solo contiene `---` se muestra como un separador horizontal.
 
 ## Enlaces {#links}
 
-`[text](https://example.com)` se muestra como un enlace con el texto «text». Haz **⌘-clic** en un enlace para abrirlo.
+Haz **⌘-clic** en un enlace (`[text](https://example.com)`) para abrirlo.
 
 - **Pega una dirección web** para insertar un enlace que muestra el título de la página.
 - **Pega una URL sobre un texto seleccionado** para enlazar ese texto a la URL.
@@ -98,7 +98,7 @@ Jetfold muestra las tablas de Markdown como una cuadrícula que puedes editar di
 | Banana | Yellow | 0.50  |
 ```
 
-Coloca el puntero sobre el borde de una fila o columna para ver un tirador con el que ordenarla, alinearla, eliminarla o moverla. El archivo conserva una tabla de Markdown normal.
+Coloca el puntero sobre el borde de una fila o columna para ver un tirador con el que ordenarla, alinearla, eliminarla o moverla.
 
 ![La receta Sourdough con una tabla de ingredientes, números alineados a la derecha y un método numerado debajo](/assets/screenshots/15-table.webp)
 
@@ -112,13 +112,13 @@ $$
 $$
 ```
 
-Las cantidades de dinero normales, como «$5 and $10», se quedan como texto sin formato.
+Las cantidades como «$5 and $10» se quedan como texto plano.
 
 ![Statistics Basics con una fórmula dentro de una frase y una fórmula destacada debajo](/assets/screenshots/16-math.webp)
 
 ## Diagramas {#diagrams}
 
-Jetfold dibuja como diagrama un bloque de código en el lenguaje `mermaid`. Escribe como texto diagramas de flujo, diagramas de secuencia, cronologías, gráficos circulares y otros diagramas.
+Jetfold muestra los bloques de código `mermaid` como diagramas.
 
 ````markdown
 ```mermaid
@@ -150,25 +150,25 @@ Quita `fa-` del nombre cuando el icono sea el nodo. Empieza por `far:` en lugar 
 
 ## Imágenes {#images}
 
-Jetfold muestra `![description](path/to/image.png)` como una imagen dentro de la nota. Para añadir una, suéltala o pégala; consulta [Imágenes](images).
+Usa `![description](path/to/image.png)` para imágenes en línea, o arrastra y pega directamente; consulta [Imágenes](images).
 
 ## Notas al pie {#footnotes}
 
-Pon `[^1]` donde vaya la nota al pie y escríbela en una línea que empiece por `[^1]:`, normalmente al final de la nota. Coloca el puntero sobre el número de una nota al pie para leerla.
+Pon `[^1]` en el texto y defínelo en una línea que empiece por `[^1]:`. Coloca el puntero sobre el número de una nota al pie para leerla.
 
 ```markdown
-Plain text lasts[^1] and reads well everywhere.
+Mars has two moons[^1].
 
-[^1]: Text files from the 1970s still open today.
+[^1]: Phobos and Deimos.
 ```
 
 ## Comentarios {#comments}
 
-El texto entre `<!-- like this -->` permanece en el archivo, pero no aparece en las exportaciones. Pulsa **⌘/** para comentar la selección o la línea actual.
+El texto entre `<!-- like this -->` se queda en el archivo, pero se oculta en las exportaciones. Pulsa **⌘/** para comentar la selección o la línea actual.
 
 ## Propiedades {#properties}
 
-Una nota puede empezar con propiedades en YAML entre dos líneas `---`, el formato que usan muchas herramientas de Markdown. Jetfold muestra las propiedades en un panel en la parte superior de la nota.
+El front matter en YAML entre dos líneas `---` al principio de una nota se muestra como un panel de propiedades.
 
 ```markdown
 ---

@@ -4,7 +4,7 @@ weight: 5
 description: Headings, lists, tables, math, and more
 ---
 
-This page lists the Markdown you can write in a note and how Jetfold displays it. Type any of it by hand, or use the [Format menu](writing#the-format-menu) and the [slash menu](writing#the-slash-menu).
+Type Markdown by hand, or use the [Format menu](writing#the-format-menu) and the [slash menu](writing#the-slash-menu).
 
 ## Headings
 
@@ -59,7 +59,7 @@ A callout is a quote that starts with a type in square brackets. Jetfold display
 
 ![Note, tip, warning, and caution callouts one after another](/assets/screenshots/45-callouts.webp)
 
-The main types are `note`, `tip`, `important`, `warning`, and `caution`. Callouts are plain Markdown, so other apps display them as ordinary quotes.
+The main types are `note`, `tip`, `important`, `warning`, and `caution`.
 
 ## Horizontal rules
 
@@ -67,7 +67,7 @@ A line containing only `---` is displayed as a horizontal divider.
 
 ## Links
 
-`[text](https://example.com)` is displayed as a link labeled "text". **⌘-click** a link to open it.
+**⌘-click** a link (`[text](https://example.com)`) to open it.
 
 - **Paste a web address** to insert a link that shows the page title.
 - **Paste a URL over selected text** to link that text to the URL.
@@ -98,7 +98,7 @@ Jetfold renders Markdown tables as a grid you edit in place:
 | Banana | Yellow | 0.50  |
 ```
 
-Hover over the edge of a row or column for a grip that sorts, aligns, deletes, or moves it. The file keeps an ordinary Markdown table.
+Hover over the edge of a row or column for a grip that sorts, aligns, deletes, or moves it.
 
 ![The Sourdough recipe with a rendered ingredients table, right-aligned numbers, and a numbered method below](/assets/screenshots/15-table.webp)
 
@@ -112,13 +112,13 @@ $$
 $$
 ```
 
-Ordinary dollar amounts like "$5 and $10" remain plain text.
+Dollar amounts like "$5 and $10" stay plain text.
 
 ![Statistics Basics with inline math in a sentence and a display formula below it](/assets/screenshots/16-math.webp)
 
 ## Diagrams
 
-Jetfold draws a code block in the `mermaid` language as a diagram. Write flowcharts, sequence diagrams, timelines, pie charts, and other diagrams as text.
+Jetfold renders `mermaid` code blocks as diagrams.
 
 ````markdown
 ```mermaid
@@ -150,25 +150,25 @@ Leave `fa-` off the name when the icon is the node. Start with `far:` instead of
 
 ## Images
 
-Jetfold displays `![description](path/to/image.png)` as an image in the note. To add one, drop or paste it; see [Images](images).
+Use `![description](path/to/image.png)` for inline images, or drag and paste directly; see [Images](images).
 
 ## Footnotes
 
-Put `[^1]` where a footnote belongs, and write the footnote on a line starting with `[^1]:`, usually at the end of the note. Hover over a footnote number to read it.
+Put `[^1]` in the text and define it on a line starting with `[^1]:`. Hover over a footnote number to read it.
 
 ```markdown
-Plain text lasts[^1] and reads well everywhere.
+Mars has two moons[^1].
 
-[^1]: Text files from the 1970s still open today.
+[^1]: Phobos and Deimos.
 ```
 
 ## Comments
 
-Text inside `<!-- like this -->` remains in the file but is hidden in exports. Press **⌘/** to comment out the selection or the current line.
+Text inside `<!-- like this -->` stays in the file but is hidden in exports. Press **⌘/** to comment out the selection or current line.
 
 ## Properties
 
-A note can start with properties in YAML between two `---` lines, the format many Markdown tools use. Jetfold displays the properties as a panel at the top of the note.
+YAML front matter between two `---` lines at the top of a note displays as a properties panel.
 
 ```markdown
 ---

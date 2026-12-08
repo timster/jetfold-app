@@ -5,21 +5,21 @@ cards:
   - title: Primeros pasos
     text: Elige una carpeta de notas y escribe tu primera nota.
     url: /guide/getting-started/
-  - title: Carpetas y notas
-    text: Cómo usar cada función.
-    url: /guide/organizing-notes/
+  - title: La guía
+    text: Cómo funciona cada función.
+    url: /guide/
   - title: Atajos de teclado
     text: Todos los atajos de teclado de Jetfold.
     url: /guide/shortcuts/
 ---
 
-Casi todas las respuestas están en la guía. Si no encuentras la tuya, escríbenos a {email}, también en español, y te responderemos lo antes posible.
+Casi todas las respuestas están en la guía. Si no encuentras la tuya, escríbenos a {email}, también en español.
 
 {{< cards cols=3 >}}
 
 ## ¿Dónde se guardan mis notas? {#where-are-my-notes-stored}
 
-En la carpeta que elijas, como archivos `.md` y `.txt` normales. Jetfold no usa una base de datos ni guarda una copia en ningún otro sitio.
+En la carpeta que elijas, como archivos `.md` y `.txt` planos. Jetfold no usa una base de datos ni guarda una copia en ningún otro sitio.
 
 ## ¿Puedo usar las notas que ya tengo? {#can-i-use-the-notes-i-already-have}
 
@@ -51,4 +51,4 @@ En cualquier Mac con macOS 14 Sonoma o posterior.
 
 ## ¿Cómo informo de un error? {#how-do-i-report-a-bug}
 
-En Jetfold, elige **Ayuda → Enviar comentarios…** para empezar un correo con tus versiones de Jetfold y macOS ya incluidas. También puedes escribir directamente a [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}). En cualquier caso, cuéntanos qué hiciste, qué esperabas y qué pasó.
+En Jetfold, elige **Ayuda → Enviar comentarios…** para empezar un correo con tus versiones de Jetfold y macOS ya incluidas, o escribe directamente a [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}). Incluye qué hiciste, qué esperabas y qué pasó.

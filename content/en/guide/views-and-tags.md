@@ -4,7 +4,7 @@ weight: 3
 description: Tasks, Agenda, your own views, and tags
 ---
 
-Views and tags list notes from all your folders. Use them to see open tasks and upcoming dates, or to find the notes about a project.
+Views and tags gather notes, tasks, and dates across all your folders. Drag sidebar sections to reorder them.
 
 ## Tasks and Agenda
 
@@ -14,21 +14,17 @@ Views and tags list notes from all your folders. Use them to see open tasks and 
 
 Click a row to open the note at that line. Press **Space** to tick off a task.
 
-A date on a task is a deadline. A date anywhere else is an event, which disappears from the view once the day is over. See [Dates and the agenda](finding#dates-and-the-agenda).
-
-### Arranging the sidebar
-
-Drag sidebar sections to reorder them.
+A date on a task is a deadline. A date anywhere else is an event, which drops off the view once the day is over. See [Dates and the agenda](finding#dates-and-the-agenda).
 
 ## Your own views
 
-You can make custom views, such as work tasks, the dates coming up this week, or the notes with `status: active` in their front matter. Choose **View → Sidebar → New View…** to list tasks, dates, or notes, filtered by tag, folder, title, text, or [front matter](formatting#properties).
+Choose **View → Sidebar → New View…** to build custom lists of tasks, dates, or notes filtered by tag, folder, title, text, or [front matter](formatting#properties).
 
 ![The view editor with an icon, name, Tasks / Agenda / Notes choice, tag and folder chips, and a live preview of matching tasks](/assets/screenshots/60-view-editor.webp)
 
 ### Editing views.json by hand
 
-Views are saved in **`.jetfold/views.json`** in your notes folder, so they sync and are tracked in git with your notes. **⌘P → Edit views.json** opens the file.
+Views are stored in **`.jetfold/views.json`** in your notes folder. Run **⌘P → Edit views.json** to edit it directly.
 
 ```json
 {

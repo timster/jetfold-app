@@ -4,17 +4,17 @@ weight: 9
 description: Adding images and files, and tidying up
 ---
 
-Jetfold displays images inside your notes. Other files, like PDFs and spreadsheets, appear as cards you can click to open.
+Jetfold displays images inline and shows other files as clickable cards.
 
 ![The Garden Redesign note with a garden layout picture shown inline under a heading](/assets/screenshots/34-garden-image.webp)
 
 ## Adding images
 
-When you drag or paste an image into a note, Jetfold copies it into your images folder (see below) and links to the copy, leaving the original unchanged. If an image is already inside your notes folder, Jetfold links to it where it is.
+When you drag or paste an image into a note, Jetfold copies it into your images folder (see below) and links to the copy. If the image is already inside your notes folder, Jetfold links to it in place.
 
 ### From your iPhone or iPad
 
-Right-click in a note, or on an empty spot on a canvas, and choose **Take Photo**, **Scan Documents**, or **Add Sketch** under the name of your iPhone or iPad. The photo, scan, or sketch is inserted where you clicked.
+Right-click in a note or canvas and choose **Take Photo**, **Scan Documents**, or **Add Sketch** under your iPhone or iPad.
 
 ![The right-click menu in a note, with Take Photo, Scan Documents, and Add Sketch under the iPhone's name](/assets/screenshots/62-insert-from-iphone.webp)
 
@@ -47,7 +47,7 @@ When you drop any other file on a note, Jetfold adds it as a card with a preview
 
 ![Three attachment cards in a note: an HTML page, a Python script, and a PDF, showing kind, size, and a thumbnail](/assets/screenshots/58-attachments.webp)
 
-In the Markdown file, a card is an ordinary link on a line by itself, so other Markdown apps display it as a plain link:
+In the Markdown file, a card is a plain link on its own line:
 
 ```markdown
 [Report.pdf](</.assets/Report.pdf>)
@@ -55,16 +55,16 @@ In the Markdown file, a card is an ordinary link on a line by itself, so other M
 
 ## Text in images and PDFs
 
-Jetfold recognizes text in your pictures and PDFs, such as a whiteboard photo, a receipt, or a page scanned with your iPhone, so you can find those notes with [Search in Notes](finding#search-in-notes-f). Text recognition runs entirely on your Mac.
+Jetfold recognizes text in images and PDFs on your Mac so they show up in [Search in Notes](finding#search-in-notes-f).
 
 ![Search in Notes with a result found in a picture](/assets/screenshots/63-search-image-text.webp)
 
-Right-click a picture or PDF and choose **Copy Text from Image** to copy the text to the clipboard.
+Right-click an image or PDF and choose **Copy Text from Image** to extract its text.
 
 ![The right-click menu on a picture in a note, with Copy Text from Image at the top](/assets/screenshots/64-copy-text-from-image.webp)
 
 ## Unused attachments
 
-When you delete a note, Jetfold doesn't delete the images and files it used. Choose **File → Find Unused Attachments…** to list attachments that none of your notes use, so you can clean them up.
+Deleting a note doesn't delete its attachments. Use **File → Find Unused Attachments…** to review and remove unreferenced files.
 
 ![The Unused Attachments sheet listing three images and a PDF with thumbnails, sizes, and dates, two of them ticked](/assets/screenshots/59-unused-attachments.webp)

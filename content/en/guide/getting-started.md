@@ -24,36 +24,24 @@ If you bought Jetfold on another Mac, use **Restore Purchases** in **Settings �
 
 ## The main window
 
-The main window has three columns: your folders, the notes in the selected folder, and the editor.
+The main window has three columns: folders, note list, and editor. Press **⌘1**, **⌘2**, or **⌘3** to show one, two, or all three, and **⌘N** to create a note.
 
 ![The three columns under the toolbar: the window buttons and the folders button over the sidebar, the folder name with the sort and New Note buttons over the note list, and the Note Info and ⋯ buttons over the editor](/assets/screenshots/03-columns.webp)
 
-To add or remove toolbar buttons, choose **View → Customize Toolbar…**.
-
-Press **⌘1**, **⌘2**, or **⌘3** to show one, two, or all three columns.
+Choose **View → Customize Toolbar…** to add or remove toolbar buttons.
 
 ### Turning off what you don't use
 
-Turn off sidebar sections under **View → Sidebar** and note list details under **View → Note List**.
+Hide sidebar sections under **View → Sidebar** and note list details under **View → Note List**.
 
 ![Jetfold with everything turned off but the folders: the notes folder and subfolders, a list of plain note titles, and the Garden Redesign note](/assets/screenshots/61-minimal.webp)
 
-## Creating your first note
-
-Press **⌘N** to create a note. Jetfold saves as you type.
-
 ## Saving and outside changes
 
-If you edit a note in another app, or a sync service downloads a new version, Jetfold updates the open note automatically.
+Jetfold saves as you type. If you edit a note in another app or a sync service downloads a new version, Jetfold updates the open note automatically.
 
 If a note changes on disk **while you have unsaved edits**, Jetfold asks which version to keep.
 
 ![The "This note changed on disk." bar above a note, with the Keep Mine and Use Disk Version buttons](/assets/screenshots/04-conflict.webp)
 
-## Appearance
-
-Jetfold matches the Light or Dark appearance set on your Mac. Pick another theme in **Settings → Appearance**. See [Settings and Themes](settings#appearance-and-theme).
-
-## Language
-
-Jetfold is available in English, Spanish, German, and Japanese, and uses the language set on your Mac.
+Jetfold is available in English, Spanish, German, and Japanese, and supports custom themes in [Settings → Appearance](settings#appearance-and-theme).

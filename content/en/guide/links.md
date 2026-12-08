@@ -12,7 +12,7 @@ To link to a note, type the name of the note in double square brackets:
 See [[Project Plan]] for the details.
 ```
 
-The brackets are hidden, so you see "See Project Plan for the details." **⌘-click** the link to open the note.
+**⌘-click** a wikilink to open the note.
 
 | You type | Links to | You see |
 |---|---|---|
@@ -30,7 +30,7 @@ Type `[[` to pick a note, and `#` after its name to pick a heading.
 
 ### Previewing a linked note
 
-Rest the pointer on a link to preview the linked note without leaving the note you're editing.
+Hover over a link to preview it.
 
 ![A preview of a linked note beside the wikilink under the pointer](/assets/screenshots/20-link-preview.webp)
 
@@ -47,15 +47,15 @@ To show another note inside the current one, put a `!` in front of a wikilink on
 
 ### Links to notes that don't exist yet
 
-When you follow a link to a note that doesn't exist, Jetfold creates the note.
+Following a link to a missing note creates it.
 
-### Updating links when you rename or move notes
+### Renaming and moving
 
-When you rename or move a note or folder in Jetfold, links to it are updated everywhere.
+Renaming or moving a note or folder in Jetfold updates all links to it.
 
 ### Extracting part of a note
 
-When a section gets too big, select it and choose **Note → Extract Selection to New Note**. Jetfold moves the text into a new note and puts a link to the new note where the text was.
+Select text and choose **Note → Extract Selection to New Note** to move it to a new note and leave a link in its place.
 
 ## Backlinks
 

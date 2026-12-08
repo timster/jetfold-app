@@ -4,9 +4,9 @@ weight: 10
 description: Distribuye tus ideas en un tablero
 ---
 
-Un lienzo es un tablero infinito para pensar de forma visual. Distribuye textos, notas, imágenes y archivos, y dibuja flechas para mostrar cómo se relacionan. Usa un lienzo para planificar un proyecto, hacer una lluvia de ideas o reunir material de investigación.
+Coloca tarjetas de texto, notas, imágenes y archivos en un tablero infinito y conéctalos con flechas.
 
-Los lienzos se guardan como archivos `.canvas` en tu carpeta de notas, en el formato abierto [JSON Canvas](https://jsoncanvas.org), así que otras apps compatibles con ese formato pueden abrirlos.
+Los lienzos se guardan como archivos `.canvas` en el formato abierto [JSON Canvas](https://jsoncanvas.org).
 
 ## Crear un lienzo {#making-a-canvas}
 
@@ -27,7 +27,7 @@ Haz doble clic en una tarjeta de nota para editar la nota en el lienzo.
 
 ## Organizar {#arranging}
 
-Para mantener varias tarjetas juntas, selecciónalas y elige **Grupo**.
+Selecciona varias tarjetas y elige **Grupo** para agruparlas.
 
 ## Flechas {#arrows}
 
@@ -45,7 +45,7 @@ Arrastra desde el punto del borde de una tarjeta hasta otra tarjeta para conecta
 
 Consulta [En un lienzo](shortcuts#on-a-canvas) para ver las teclas.
 
-Haz clic derecho en una tarjeta para ver más opciones, como **Convertir en nota**, que convierte una tarjeta de texto en una nota independiente.
+Haz clic derecho en una tarjeta para ver más acciones, incluida **Convertir en nota**.
 
 ## Los lienzos y el resto de Jetfold {#canvases-and-the-rest-of-jetfold}
 

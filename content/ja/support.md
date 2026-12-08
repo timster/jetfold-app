@@ -5,21 +5,21 @@ cards:
   - title: はじめに
     text: ノートフォルダを選んで最初のノートを書く。
     url: /guide/getting-started/
-  - title: フォルダとノート
-    text: 各機能の使い方。
-    url: /guide/organizing-notes/
+  - title: ガイド
+    text: 各機能の詳しい使い方。
+    url: /guide/
   - title: キーボードショートカット
     text: Jetfold のすべてのキーボードショートカット。
     url: /guide/shortcuts/
 ---
 
-ほとんどの答えはガイドにあります。見つからない場合は [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) までお気軽にご連絡ください。日本語でも大丈夫です。できるだけ早くお返事します。
+ほとんどの答えはガイドにあります。見つからない場合は [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) までメールでご連絡ください（日本語でも大丈夫です）。
 
 {{< cards cols=3 >}}
 
 ## ノートはどこに保存されますか? {#where-are-my-notes-stored}
 
-選んだフォルダに、普通の `.md` や `.txt` ファイルとして保存されます。Jetfoldはデータベースを使わず、ほかの場所にコピーを置くこともありません。
+選んだフォルダに、プレーンな `.md` や `.txt` ファイルとして保存されます。Jetfoldはデータベースを使わず、ほかの場所にコピーを置くこともありません。
 
 ## 今あるノートを使えますか? {#can-i-use-the-notes-i-already-have}
 
@@ -51,4 +51,4 @@ macOS 14 Sonoma以降のMacで使えます。
 
 ## 不具合を報告するには? {#how-do-i-report-a-bug}
 
-Jetfoldで**ヘルプ → フィードバックを送信…**を選ぶと、JetfoldとmacOSのバージョンが入ったメールを作成できます。[{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) に直接送っていただいてもかまいません。何をしたか、どうなると思ったか、実際にどうなったかをお知らせください。
+Jetfoldで**ヘルプ → フィードバックを送信…**を選ぶと、JetfoldとmacOSのバージョンが入ったメールを作成できます。または [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) に直接お送りください。何をしたか、どうなると思ったか、実際にどうなったかを添えてお知らせください。

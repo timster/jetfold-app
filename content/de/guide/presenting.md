@@ -4,17 +4,13 @@ weight: 13
 description: Eine Notiz als Folien im Vollbild
 ---
 
-Der Präsentationsmodus zeigt eine Notiz als Folien im Vollbild, etwa für eine Besprechung oder einen geteilten Bildschirm.
+Drücke **⌥⌘P** (**Notiz → Präsentieren**), um jede Notiz als Folien im Vollbild anzuzeigen.
 
 ## Folien erstellen {#making-slides}
 
-Notizen lassen sich mit einer Trennlinie (`---`) in einzelne Folien aufteilen. Hat eine Notiz keine Trennlinien, beginnt jede `#`- und `##`-Überschrift eine neue Folie.
+Teile Folien mit einer Trennlinie (`---`). Ohne Trennlinien beginnt jede `#`- und `##`-Überschrift eine neue Folie.
 
-Folien zeigen Bilder, Diagramme, Formeln und Code genauso wie ein Export, in den Farben deines Themas. Das Front Matter am Anfang einer Notiz wird weggelassen.
-
-## Eine Notiz präsentieren {#presenting-a-note}
-
-Wähle **Notiz → Präsentieren** oder drücke **⌥⌘P**, um die Notiz im Vollbild zu zeigen.
+Folien zeigen Bilder, Diagramme, Formeln und Code in den Farben deines Themas. Front Matter wird weggelassen.
 
 ## Zwischen Folien wechseln {#moving-between-slides}
 

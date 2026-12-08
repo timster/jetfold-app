@@ -6,7 +6,7 @@ description: Der Kalender, Vorlagen und schnelles Erfassen
 
 ## Tagesnotizen {#daily-notes}
 
-Verwende Tagesnotizen als Tagebuch, Arbeitsprotokoll oder Notizzettel. Drücke **⌘T**, um die heutige Notiz zu öffnen. Über das Menü **Gehe zu** öffnest du auch die Notizen von gestern und morgen.
+Drücke **⌘T**, um die heutige Notiz zu öffnen, oder nutze das Menü **Gehe zu** für gestern und morgen.
 
 Jetfold erstellt eine Tagesnotiz, wenn du sie zum ersten Mal öffnest, und verwendet dabei deine [Vorlage für Tagesnotizen](#a-template-for-daily-notes), falls du eine hast.
 
@@ -46,7 +46,7 @@ Standardmäßig werden Tagesnotizen nach dem Datum benannt und im Ordner `Daily`
 
 ## Vorlagen {#templates}
 
-Eine Vorlage ist eine normale Notiz, mit der du neue Notizen beginnst, etwa eine Besprechungsagenda, eine Buchbesprechung oder einen Wochenplan. Lege Vorlagen in einem Ordner **Templates** auf der obersten Ebene deines Notizordners ab und wähle dann **Ablage → Neue Notiz aus Vorlage …** (⌥⌘N). Um eine Vorlage in die Notiz einzufügen, die du gerade bearbeitest, tippe `/` und den Namen der Vorlage.
+Lege Vorlagen-Notizen in einem Ordner **Templates** auf der obersten Ebene deines Notizordners ab, wähle dann **Ablage → Neue Notiz aus Vorlage …** (⌥⌘N) oder tippe in einer beliebigen Notiz `/` und den Namen der Vorlage.
 
 ![„Neue Notiz aus Vorlage“ mit Meeting, Book Review und Weekly Plan aus dem Ordner „Templates“](/assets/screenshots/54-templates.webp)
 
@@ -75,7 +75,7 @@ Zum Beispiel:
 
 ### Eine Vorlage für Tagesnotizen {#a-template-for-daily-notes}
 
-Um Tagesnotizen mit einer Vorlage zu beginnen, wähle sie unter **Einstellungen → Notizen → Tagesnotizen → Vorlage**. Platzhalter verwenden das Datum der Tagesnotiz, die Notiz von morgen zeigt also das Datum von morgen.
+Wähle eine Vorlage für Tagesnotizen unter **Einstellungen → Notizen → Tagesnotizen → Vorlage**. Platzhalter verwenden das Datum der jeweiligen Tagesnotiz.
 
 ## Der Eingang {#the-inbox}
 

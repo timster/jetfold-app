@@ -5,21 +5,21 @@ cards:
   - title: Getting started
     text: Choose a notes folder and write your first note.
     url: /guide/getting-started/
-  - title: Folders and notes
-    text: How to use each feature.
-    url: /guide/organizing-notes/
+  - title: The guide
+    text: How every feature works.
+    url: /guide/
   - title: Keyboard shortcuts
     text: All of Jetfold's keyboard shortcuts.
     url: /guide/shortcuts/
 ---
 
-Most answers are in the guide. If yours isn't, write to us at [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) and we'll get back to you as soon as we can.
+Most answers are in the guide. If yours isn't, email [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}).
 
 {{< cards cols=3 >}}
 
 ## Where are my notes stored?
 
-In the folder you choose, as ordinary `.md` and `.txt` files. Jetfold doesn't keep a database or a copy anywhere else.
+In the folder you choose, as plain `.md` and `.txt` files. Jetfold doesn't keep a database or a copy anywhere else.
 
 ## Can I use the notes I already have?
 
@@ -51,4 +51,4 @@ Any Mac with macOS 14 Sonoma or later.
 
 ## How do I report a bug?
 
-Choose **Help → Send Feedback…** in Jetfold to start an email to us with your Jetfold and macOS versions filled in. You can also write to [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) directly. Either way, tell us what you did, what you expected, and what happened instead.
+Choose **Help → Send Feedback…** in Jetfold to start an email with your Jetfold and macOS versions filled in, or write to [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}) directly. Include what you did, what you expected, and what happened instead.

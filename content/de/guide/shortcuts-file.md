@@ -6,7 +6,7 @@ build:
 
 Jetfold speichert die Kurzbefehle, die du änderst, in `shortcuts.json`. Um die Datei zu öffnen, wähle **shortcuts.json bearbeiten** unter „Einstellungen → Kurzbefehle“ oder in der Befehlspalette.
 
-Die Datei braucht nur die Befehle, die du änderst. Befehle, die du weglässt, behalten ihre Standardkurzbefehle.
+Nimm nur Befehle auf, die du ändern möchtest; alles andere behält den Standard.
 
 Schreibe einen Kurzbefehl ausgeschrieben wie `opt+cmd+y` oder mit Symbolen wie `⌥⌘Y`, und verwende `""` für keinen Kurzbefehl. Alle Befehle mit ihren Standardkurzbefehlen:
 

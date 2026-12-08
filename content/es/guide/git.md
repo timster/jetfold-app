@@ -4,7 +4,7 @@ weight: 11
 description: Estado, líneas modificadas, historial y commits
 ---
 
-Si tu carpeta de notas es un **repositorio git**, puedes ver qué ha cambiado desde el último commit, consultar y restaurar versiones anteriores de cualquier nota y hacer commits desde Jetfold. Si no lo es, las funciones de git permanecen ocultas.
+Si tu carpeta de notas es un **repositorio git**, Jetfold registra los cambios desde tu último commit, muestra el historial de las notas y te permite hacer commit sin salir de la app. Si no lo es, las funciones de git permanecen ocultas.
 
 > Git viene integrado en Jetfold, así que no necesitas tener git instalado. Para compartir tus notas con otro Mac, haz push y pull con git en Terminal o en una app de git. Los cambios que recibes con pull aparecen automáticamente en Jetfold.
 

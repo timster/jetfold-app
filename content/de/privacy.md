@@ -8,19 +8,19 @@ Jetfold erhebt keine Daten über dich oder deine Notizen.
 
 - **Deine Notizen bleiben, wo du sie ablegst.** Jetfold liest und schreibt die Dateien in dem Ordner, den du auswählst. Es gibt kein Konto und keinen Server, und nirgendwo anders wird eine Kopie aufbewahrt.
 - **Keine Analyse oder Tracking.** Jetfold zeichnet nicht auf, wie du die App nutzt, und enthält keinen Code von Drittanbietern, der das tut.
-- **Einstellungen werden lokal gespeichert.** Die Einstellungen für einen Notizordner werden in einem `.jetfold`-Ordner darin abgelegt. Die Liste der Ordner, die du geöffnet hast, wird auf deinem Mac gespeichert.
-- **Git funktioniert nur auf deinem Mac.** Jetfold erstellt Commits im Repository deines Notizordners, pusht oder pullt aber nie.
-- **Text in Bildern wird auf deinem Mac erkannt.** Damit Bilder und PDFs durchsuchbar werden, nutzt Jetfold die in macOS integrierte Texterkennung. Der erkannte Text wird auf deinem Mac zwischengespeichert – außerhalb deines Notizordners – und nie irgendwohin gesendet.
-- **Das Heute-Widget erhält nur, was fällig ist.** Jetfold übergibt deine datierten Aufgaben und Termine an das Widget über einen Ordner auf deinem Mac, den nur Jetfold und das Widget lesen können.
+- **Einstellungen werden lokal gespeichert.** Arbeitsbereich-Einstellungen liegen in einem `.jetfold`-Ordner in deinem Notizordner. Die Liste der geöffneten Ordner bleibt auf deinem Mac.
+- **Git funktioniert nur auf deinem Mac.** Jetfold committet in dein lokales Repository und pusht oder pullt nie.
+- **Texterkennung in Bildern läuft auf deinem Mac.** Jetfold nutzt die in macOS integrierte Texterkennung für Bilder und PDFs. Der erkannte Text wird lokal außerhalb deines Notizordners zwischengespeichert und nie irgendwohin gesendet.
+- **Das Heute-Widget erhält nur, was fällig ist.** Jetfold teilt nur deine datierten Aufgaben und Termine lokal mit dem Widget auf deinem Mac.
 
 ## Wann Jetfold das Internet nutzt {#when-jetfold-uses-the-internet}
 
-Jetfold verbindet sich nur dann mit dem Internet, wenn du etwas dafür angefordert hast:
+Jetfold verbindet sich nur mit dem Internet, wenn du es veranlasst:
 
 - **Link-Titel.** Wenn du eine Webadresse einfügst, holt Jetfold die Seite ab, um den Titel einzutragen. Du kannst das unter Einstellungen → Editor → *Link-Titel beim Einfügen einer URL ausfüllen* abschalten.
-- **Web-Bilder.** Wenn eine Notiz ein Bild von einer Webadresse anzeigt, lädt Jetfold es von dort – so wie ein Browser es tun würde.
+- **Web-Bilder.** Per URL verlinkte Bilder werden direkt von ihrem Server geladen, wie in einem Browser.
 
-Diese Anfragen gehen direkt an die betroffenen Websites; an den Entwickler wird nichts gesendet.
+Diese Anfragen gehen direkt an diese Websites, und an den Entwickler wird nichts gesendet.
 
 ## Käufe {#purchases}
 
@@ -34,5 +34,5 @@ jetfold.app verwendet keine Cookies. Die Seitenaufrufe werden mit [GoatCounter](
 
 Schreibe an [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}).
 
-*Zuletzt aktualisiert am 30. Oktober 2026.*
+*Zuletzt aktualisiert am 8. Dezember 2026.*
 {.text-muted}

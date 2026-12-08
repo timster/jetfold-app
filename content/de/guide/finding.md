@@ -19,35 +19,27 @@ Die Suche ist großzügig. Buchstaben müssen nur in der richtigen Reihenfolge v
 
 ## Befehle (⌘P) {#commands-p}
 
-Die Befehlspalette listet alle Befehle der App, auch solche, die in keinem Menü stehen. Außerdem siehst du Befehle, die zu dem passen, was du gerade tust, etwa Formatierung in einer Notiz oder Commit in einem Git-Repository.
+Listet alle Befehle der App, auch solche ohne Menüeintrag, und priorisiert Aktionen passend zu dem, was du gerade tust.
 
 ![Die Befehlspalette über einer Notiz mit Befehlen und ihren Kurzbefehlen](/assets/screenshots/23-command-palette.webp)
 
 ## Zur Notiz (⌘O) {#go-to-note-o}
 
-Springe nach Namen zu jeder Notiz oder jedem Ordner. Bevor du etwas tippst, listet „Zur Notiz“ deine **zuletzt bearbeiteten** Notizen. Mit ⌘O und Return öffnest du also wieder die Notiz, an der du gerade gearbeitet hast.
+Bevor du etwas tippst, listet „Zur Notiz“ deine **zuletzt bearbeiteten** Notizen – drücke **⌘O** und dann **Return**, um zur vorherigen Notiz zurückzuspringen.
 
 ![„Zur Notiz“ ohne Eingabe mit den zuletzt bearbeiteten Notizen und ihren Ordnern](/assets/screenshots/24-go-to-note.webp)
 
 ## In Notizen suchen (⇧⌘F) {#search-in-notes-f}
 
-„In Notizen suchen“ durchsucht den gesamten Text deiner Notizen schnell, auch bei Tausenden von Notizen. Eine Notiz ist ein Treffer, wenn sie alle Wörter enthält, die du getippt hast.
+Volltextsuche in deinem gesamten Arbeitsbereich; eine Notiz ist ein Treffer, wenn sie alle getippten Wörter enthält.
 
 ![„In Notizen suchen“ mit Ergebnissen für „load test“ und hervorgehobenen Textausschnitten](/assets/screenshots/25-search.webp)
 
-Die Suche findet auch Wörter in **Bildern und gescannten PDFs**. So findest du das Foto eines Whiteboards anhand dessen, was darauf steht. Siehe [Text in Bildern](images#text-in-images-and-pdfs).
-
-## Zur Überschrift (⇧⌘O) {#go-to-heading-o}
-
-„Zur Überschrift“ listet die Überschriften der aktuellen Notiz.
-
-![„Zur Überschrift“ mit den Überschriften in „Atlas Launch Plan“](/assets/screenshots/26-go-to-heading.webp)
+Die Suche indexiert auch Text in **Bildern und gescannten PDFs** – siehe [Text in Bildern und PDFs](images#text-in-images-and-pdfs).
 
 ## Tags {#tags}
 
-Um eine Notiz zu taggen, tippe irgendwo in der Notiz `#` und ein Wort: `#dinner`, `#project/atlas`. Tags werden als reiner Text in deinen Notizen gespeichert.
-
-Deine Tags werden außerdem in der Seitenleiste aufgelistet; siehe [Tags in der Seitenleiste](views-and-tags#tags-in-the-sidebar).
+Tippe irgendwo in einer Notiz `#` und ein Wort (`#dinner`, `#project/atlas`). Tags erscheinen auch in der Seitenleiste; siehe [Tags in der Seitenleiste](views-and-tags#tags-in-the-sidebar).
 
 ## Daten und die Agenda {#dates-and-the-agenda}
 
@@ -57,7 +49,7 @@ Um eine Zeile mit einem Datum zu versehen, tippe irgendwo in einer Notiz `@` und
 
 ### Daten in Worten schreiben {#writing-dates-in-words}
 
-Du musst das Datum nicht ausschreiben. Tippe `@` und ein Wort, um passende Daten zu sehen:
+Tippe `@` und ein Wort, um ein Datum einzufügen:
 
 ![Die Eingabe von „@fr“ in einer Aufgabe schlägt in einer kleinen Liste „@friday“ mit dem Datum „Fri, Oct 16“ vor](/assets/screenshots/47-natural-dates.webp)
 
@@ -69,20 +61,16 @@ Du musst das Datum nicht ausschreiben. Tippe `@` und ein Wort, um passende Daten
 | `@next month` | denselben Tag im nächsten Monat: `@2026-11-13` |
 | `@in 3 days`, `@in 2 weeks` | `@2026-10-16`, `@2026-10-27` |
 
-Jetfold schreibt das tatsächliche Datum in die Notiz, damit es sich später nicht ändert.
+Jetfold schreibt das aufgelöste Datum im Format `YYYY-MM-DD` in die Notiz.
 
-**Gehe zu → Agenda** (⌥⌘A) listet die Daten in deinen Notizen, überfällige zuerst (siehe [Aufgaben und Agenda](views-and-tags#tasks-and-agenda)). Klicke in einer Notiz auf ein Datum, um alles an diesem Tag zu sehen.
+**Gehe zu → Agenda** (⌥⌘A) listet datierte Zeilen aus allen deinen Notizen, überfällige zuerst (siehe [Aufgaben und Agenda](views-and-tags#tasks-and-agenda)). Klicke in einer Notiz auf ein Datum, um alles an diesem Tag zu sehen.
 
 - **An einer Aufgabe** ist das Datum eine Frist: `- [ ] Send the invoice @2026-10-10` ist überfällig, sobald der Tag vorbei ist.
-- **An jeder anderen Stelle** ist das Datum ein Termin, etwa eine Besprechung oder eine Reise.
+- **An jeder anderen Stelle** ist das Datum ein Termin.
 
 ## Aufgaben {#tasks}
 
-**Gehe zu → Aufgaben** (⌥⌘L) listet die offenen Aufgaben in allen deinen Notizen, überfällige zuerst und Aufgaben ohne Datum zuletzt (siehe [Aufgaben und Agenda](views-and-tags#tasks-and-agenda)).
-
-## Zurück und vorwärts {#back-and-forward}
-
-**Gehe zu → Zurück** (⌘[) bringt dich zur vorherigen Notiz an die Stelle, an der du warst. **Gehe zu → Vorwärts** (⌘]) geht wieder vor.
+**Gehe zu → Aufgaben** (⌥⌘L) listet offene Aufgaben aus allen deinen Notizen, überfällige zuerst und Aufgaben ohne Datum zuletzt (siehe [Aufgaben und Agenda](views-and-tags#tasks-and-agenda)).
 
 ## Notizinfo {#note-info}
 

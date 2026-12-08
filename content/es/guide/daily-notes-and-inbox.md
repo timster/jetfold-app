@@ -6,7 +6,7 @@ description: El calendario, las plantillas y la captura rápida
 
 ## Notas diarias {#daily-notes}
 
-Usa las notas diarias como diario, registro de trabajo o borrador. Pulsa **⌘T** para abrir la nota de hoy. El menú **Ir** también abre las notas de ayer y de mañana.
+Pulsa **⌘T** para abrir la nota de hoy, o usa el menú **Ir** para las de ayer y mañana.
 
 Jetfold crea una nota diaria la primera vez que la abres, a partir de tu [plantilla diaria](#a-template-for-daily-notes) si tienes una.
 
@@ -46,7 +46,7 @@ De forma predeterminada, las notas diarias llevan como nombre la fecha y se guar
 
 ## Plantillas {#templates}
 
-Una plantilla es una nota normal a partir de la cual empiezas notas nuevas, como el orden del día de una reunión, la reseña de un libro o un plan semanal. Guarda las plantillas en una carpeta **Templates** en el nivel superior de tu carpeta de notas y luego elige **Archivo → Nueva nota desde plantilla…** (⌥⌘N). Para añadir una plantilla a la nota que estás editando, escribe `/` y el nombre de la plantilla.
+Guarda tus notas de plantilla en una carpeta **Templates** en el nivel superior de tu carpeta de notas y luego elige **Archivo → Nueva nota desde plantilla…** (⌥⌘N), o escribe `/` y el nombre de la plantilla dentro de cualquier nota.
 
 ![Nueva nota desde plantilla abierta, con Meeting, Book Review y Weekly Plan de la carpeta Templates](/assets/screenshots/54-templates.webp)
 
@@ -75,7 +75,7 @@ Por ejemplo:
 
 ### Una plantilla para las notas diarias {#a-template-for-daily-notes}
 
-Para empezar las notas diarias a partir de una plantilla, elígela en **Ajustes → Notas → Notas diarias → Plantilla**. Los marcadores usan la fecha de la nota diaria, así que la nota de mañana muestra la fecha de mañana.
+Elige una plantilla diaria en **Ajustes → Notas → Notas diarias → Plantilla**. Los marcadores toman la fecha de esa nota diaria.
 
 ## La bandeja de entrada {#the-inbox}
 

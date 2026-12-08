@@ -4,7 +4,7 @@ weight: 5
 description: 見出し、リスト、表、数式など
 ---
 
-このページでは、ノートに書けるMarkdownと、Jetfoldでの表示を紹介します。どれも手で入力できるほか、[フォーマットメニュー](writing#the-format-menu)や[スラッシュメニュー](writing#the-slash-menu)からも使えます。
+Markdownを手で入力するか、[フォーマットメニュー](writing#the-format-menu)や[スラッシュメニュー](writing#the-slash-menu)から使えます。
 
 ## 見出し {#headings}
 
@@ -59,7 +59,7 @@ description: 見出し、リスト、表、数式など
 
 ![note、tip、warning、cautionのコールアウトを順に並べたもの](/assets/screenshots/45-callouts.webp)
 
-主な種類は`note`、`tip`、`important`、`warning`、`caution`です。コールアウトはプレーンなMarkdownなので、ほかのアプリでは普通の引用として表示されます。
+主な種類は`note`、`tip`、`important`、`warning`、`caution`です。
 
 ## 水平線 {#horizontal-rules}
 
@@ -67,7 +67,7 @@ description: 見出し、リスト、表、数式など
 
 ## リンク {#links}
 
-`[text](https://example.com)`は「text」というラベルのリンクとして表示されます。リンクを **⌘クリック** すると開きます。
+リンク（`[text](https://example.com)`）を **⌘クリック** すると開きます。
 
 - **Webアドレスをペースト**すると、ページのタイトルを表示するリンクが挿入されます。
 - **選択したテキストの上にURLをペースト**すると、そのテキストがURLへのリンクになります。
@@ -98,7 +98,7 @@ JetfoldはMarkdownの表を、その場で編集できるグリッドとして�
 | Banana | Yellow | 0.50  |
 ```
 
-行や列の端にポインタを置くとグリップが表示され、並べ替え、配置、削除、移動ができます。ファイルには普通のMarkdownの表が保存されます。
+行や列の端にポインタを置くとグリップが表示され、並べ替え、配置、削除、移動ができます。
 
 ![「Sourdough」のレシピ。材料の表が表示され、数値は右揃えで、その下に番号付きの手順があります](/assets/screenshots/15-table.webp)
 
@@ -112,13 +112,13 @@ $$
 $$
 ```
 
-「$5 and $10」のような普通の金額はプレーンテキストのままです。
+「$5 and $10」のような金額はプレーンテキストのままです。
 
 ![「Statistics Basics」。文中のインライン数式と、その下の独立した数式](/assets/screenshots/16-math.webp)
 
 ## ダイアグラム {#diagrams}
 
-Jetfoldは`mermaid`言語のコードブロックをダイアグラムとして描画します。フローチャート、シーケンス図、タイムライン、円グラフなどをテキストで書けます。
+Jetfoldは`mermaid`コードブロックをダイアグラムとして描画します。
 
 ````markdown
 ```mermaid
@@ -150,16 +150,16 @@ flowchart LR
 
 ## 画像 {#images}
 
-Jetfoldは`![description](path/to/image.png)`をノート内の画像として表示します。画像を追加するには、ドロップするかペーストします。[画像](images)を参照してください。
+インライン画像には`![description](path/to/image.png)`を使うか、直接ドラッグまたはペーストします。[画像](images)を参照してください。
 
 ## 脚注 {#footnotes}
 
-脚注を入れたい場所に`[^1]`を置き、`[^1]:`で始まる行に脚注を書きます。通常はノートの末尾に書きます。脚注番号にポインタを置くと内容を読めます。
+本文中に`[^1]`を置き、`[^1]:`で始まる行に脚注を定義します。脚注番号にポインタを置くと内容を読めます。
 
 ```markdown
-Plain text lasts[^1] and reads well everywhere.
+Mars has two moons[^1].
 
-[^1]: Text files from the 1970s still open today.
+[^1]: Phobos and Deimos.
 ```
 
 ## コメント {#comments}
@@ -168,7 +168,7 @@ Plain text lasts[^1] and reads well everywhere.
 
 ## プロパティ {#properties}
 
-ノートの先頭には、2つの`---`行で挟んだYAMLでプロパティを書けます。多くのMarkdownツールで使われている形式です。Jetfoldはプロパティをノート上部のパネルとして表示します。
+ノート先頭の2つの`---`行で挟んだYAMLフロントマターは、プロパティパネルとして表示されます。
 
 ```markdown
 ---

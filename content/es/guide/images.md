@@ -4,17 +4,17 @@ weight: 9
 description: Añadir imágenes y archivos, y poner orden
 ---
 
-Jetfold muestra las imágenes dentro de tus notas. Otros archivos, como PDF y hojas de cálculo, aparecen como tarjetas en las que puedes hacer clic para abrirlos.
+Jetfold muestra las imágenes en línea y otros archivos como tarjetas en las que puedes hacer clic.
 
 ![La nota Garden Redesign con una imagen del plano del jardín bajo un encabezado](/assets/screenshots/34-garden-image.webp)
 
 ## Añadir imágenes {#adding-images}
 
-Cuando arrastras o pegas una imagen en una nota, Jetfold la copia en tu carpeta de imágenes (más abajo) y enlaza con la copia, sin tocar el original. Si la imagen ya está dentro de tu carpeta de notas, Jetfold enlaza con ella donde está.
+Cuando arrastras o pegas una imagen en una nota, Jetfold la copia en tu carpeta de imágenes (más abajo) y enlaza con la copia. Si la imagen ya está dentro de tu carpeta de notas, Jetfold la enlaza en su ubicación actual.
 
 ### Desde tu iPhone o iPad {#from-your-iphone-or-ipad}
 
-Haz clic derecho en una nota, o en un espacio vacío de un lienzo, y elige **Hacer foto**, **Escanear documentos** o **Añadir dibujo** bajo el nombre de tu iPhone o iPad. La foto, el escaneo o el dibujo se inserta donde hiciste clic.
+Haz clic derecho en una nota o lienzo y elige **Hacer foto**, **Escanear documentos** o **Añadir dibujo** bajo tu iPhone o iPad.
 
 ![El menú contextual de una nota, con Hacer foto, Escanear documentos y Añadir dibujo bajo el nombre del iPhone](/assets/screenshots/62-insert-from-iphone.webp)
 
@@ -47,7 +47,7 @@ Cuando sueltas cualquier otro archivo en una nota, Jetfold lo añade como una ta
 
 ![Tres tarjetas de archivos adjuntos en una nota: una página HTML, un script de Python y un PDF, con el tipo, el tamaño y una miniatura](/assets/screenshots/58-attachments.webp)
 
-En el archivo Markdown, una tarjeta es un enlace normal en una línea aparte, así que otras apps de Markdown la muestran como un enlace corriente:
+En el archivo Markdown, una tarjeta es un enlace simple en su propia línea:
 
 ```markdown
 [Report.pdf](</.assets/Report.pdf>)
@@ -55,16 +55,16 @@ En el archivo Markdown, una tarjeta es un enlace normal en una línea aparte, as
 
 ## Texto en imágenes y PDF {#text-in-images-and-pdfs}
 
-Jetfold reconoce el texto de tus imágenes y PDF, como la foto de una pizarra, un recibo o una página escaneada con tu iPhone, así que puedes encontrar esas notas con [Buscar en las notas](finding#search-in-notes-f). El reconocimiento de texto se hace por completo en tu Mac.
+Jetfold reconoce el texto de imágenes y PDF en tu Mac para que aparezcan en [Buscar en las notas](finding#search-in-notes-f).
 
 ![Buscar en las notas con un resultado encontrado en una imagen](/assets/screenshots/63-search-image-text.webp)
 
-Haz clic derecho en una imagen o un PDF y elige **Copiar texto de la imagen** para copiar el texto en el portapapeles.
+Haz clic derecho en una imagen o un PDF y elige **Copiar texto de la imagen** para extraer su texto.
 
 ![El menú contextual de una imagen en una nota, con Copiar texto de la imagen arriba](/assets/screenshots/64-copy-text-from-image.webp)
 
 ## Archivos adjuntos sin usar {#unused-attachments}
 
-Cuando eliminas una nota, Jetfold no elimina las imágenes y los archivos que usaba. Elige **Archivo → Buscar archivos adjuntos sin usar…** para ver los archivos adjuntos que no usa ninguna de tus notas y poder hacer limpieza.
+Eliminar una nota no elimina sus archivos adjuntos. Usa **Archivo → Buscar archivos adjuntos sin usar…** para revisar y eliminar los archivos sin referencias.
 
 ![La hoja Archivos adjuntos sin usar con tres imágenes y un PDF, sus miniaturas, tamaños y fechas, y dos de ellos marcados](/assets/screenshots/59-unused-attachments.webp)

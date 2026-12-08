@@ -12,7 +12,7 @@ Para enlazar una nota, escribe su nombre entre dobles corchetes:
 See [[Project Plan]] for the details.
 ```
 
-Los corchetes quedan ocultos, así que ves «See Project Plan for the details.». Haz **⌘-clic** en el enlace para abrir la nota.
+Haz **⌘-clic** en un wikilink para abrir la nota.
 
 | Escribes | Enlaza con | Ves |
 |---|---|---|
@@ -30,7 +30,7 @@ Escribe `[[` para elegir una nota, y `#` después del nombre para elegir un enca
 
 ### Previsualizar una nota enlazada {#previewing-a-linked-note}
 
-Deja el puntero sobre un enlace para previsualizar la nota enlazada sin salir de la nota que estás editando.
+Pasa el cursor sobre un enlace para previsualizarlo.
 
 ![Una previsualización de una nota enlazada junto al wikilink que está bajo el puntero](/assets/screenshots/20-link-preview.webp)
 
@@ -47,15 +47,15 @@ Para mostrar otra nota dentro de la actual, pon un `!` delante de un wikilink en
 
 ### Enlaces a notas que todavía no existen {#links-to-notes-that-dont-exist-yet}
 
-Cuando sigues un enlace a una nota que no existe, Jetfold crea la nota.
+Seguir un enlace a una nota que no existe la crea.
 
-### Actualizar los enlaces al renombrar o mover notas {#updating-links-when-you-rename-or-move-notes}
+### Renombrar y mover {#renaming-and-moving}
 
-Cuando renombras o mueves una nota o carpeta en Jetfold, los enlaces a ella se actualizan en todas partes.
+Renombrar o mover una nota o carpeta en Jetfold actualiza todos los enlaces que apuntan a ella.
 
 ### Extraer parte de una nota {#extracting-part-of-a-note}
 
-Cuando una sección crece demasiado, selecciónala y elige **Nota → Extraer selección a una nota nueva**. Jetfold mueve el texto a una nota nueva y pone un enlace a ella donde estaba el texto.
+Selecciona texto y elige **Nota → Extraer selección a una nota nueva** para moverlo a una nota nueva y dejar un enlace en su lugar.
 
 ## Enlaces entrantes {#backlinks}
 

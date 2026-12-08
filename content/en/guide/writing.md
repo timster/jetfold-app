@@ -4,29 +4,25 @@ weight: 4
 description: The live-preview editor, selection, and find
 ---
 
-Jetfold has a **live preview** Markdown editor. You write ordinary Markdown, and Jetfold formats it as you type. Markdown symbols are hidden until you move the cursor into them, so a note reads as formatted text and remains easy to edit.
+Jetfold has a **live preview** Markdown editor. Markdown syntax hides as you type and reappears when your cursor enters it.
 
 ![The cursor inside bold text, with the ** markers shown dimmed while the rest of the line remains formatted](/assets/screenshots/11-reveal.webp)
 
-Jetfold saves exactly the characters you typed, so your files are safe to use with other editors, git, or any sync service.
-
-For the Markdown syntax of each format, see [Formatting](formatting).
+For the full syntax reference, see [Formatting](formatting).
 
 ## The Format menu
-
-Format commands are **toggles**: run one again to remove the formatting.
 
 ![The Format menu open, with icons beside the commands and the Headings and Table submenus](/assets/screenshots/12-format-menu.webp)
 
 ## The slash menu
 
-Type `/` at the start of a line to insert a heading, list, callout, table, diagram, date, or one of your [templates](daily-notes-and-inbox#templates) without remembering the Markdown.
+Type `/` at the start of a line to insert blocks, dates, or [templates](daily-notes-and-inbox#templates).
 
 ![The slash menu open under "/", with the Text, Lists, and Callouts groups showing](/assets/screenshots/48-slash-menu.webp)
 
 ## Emoji
 
-Type an emoji's name between colons, like `:tada:`, to show 🎉. The note keeps the text `:tada:`, which GitHub also shows as an emoji. Type `:ta` to pick from matching emoji.
+Type `:tada:` to display 🎉 (stored as `:tada:` in the file). Type `:` and a few letters to autocomplete.
 
 ![Typing ":ta" at the end of a sentence lists matching emoji, with tada 🎉 highlighted](/assets/screenshots/68-emoji-completion.webp)
 
@@ -48,7 +44,7 @@ Variables work too. After a line like `x=265,000`, type `x+43534=` and Jetfold s
 
 ## Pasting from other apps
 
-When you paste text copied from a web page, an email, or a word processor, Jetfold converts it to Markdown with the formatting intact. To paste only the text, choose **Edit → Paste and Match Style** (⇧⌥⌘V).
+Pasting rich text converts it to Markdown. Use **Edit → Paste and Match Style** (⇧⌥⌘V) for plain text.
 
 ## Selecting
 
@@ -70,15 +66,15 @@ To search across *all* notes, use **Search in Notes** (⇧⌘F); see [Finding Th
 
 ## Focus mode
 
-Turn on **View → Focus Mode** (⇧⌘J) to fade everything except the paragraph you're writing and keep the current line in the middle of the window, like paper in a typewriter.
+**View → Focus Mode** (⇧⌘J) fades everything except the current paragraph and keeps the active line centered.
 
 ## Markdown source
 
-Turn on **View → Show Markdown Source** (⌃⌘U) to see the plain Markdown of every note in the monospace font, with links, images, and formatting shown as you typed them. The setting applies to all workspaces.
+**View → Show Markdown Source** (⌃⌘U) switches the editor to monospace plain Markdown across all workspaces.
 
 ## Line numbers
 
-Turn on **View → Line Numbers** to number the lines in all workspaces. A wrapped paragraph counts as one line.
+**View → Line Numbers** shows line numbers in the margin across all workspaces. Wrapped paragraphs count as one line.
 
 ## Vim mode
 

@@ -6,17 +6,17 @@ description: Kurzbefehle, das Teilen-Menü, das Widget „Heute“, Fokusfilter,
 
 ## Kurzbefehle, Siri und Spotlight {#shortcuts-siri-and-spotlight}
 
-Mit den Jetfold-Aktionen in der App „Kurzbefehle“ unter „Apps → Jetfold“ baust du Kurzbefehle für deine Notizen.
+Jetfold-Aktionen findest du in der App „Kurzbefehle“ unter **Apps → Jetfold**:
 
 | Aktion | Wirkung |
 |---|---|
-| **Notiz erstellen** | Erstellt eine Notiz mit Titel und Text im Eingangsordner oder in einem Ordner deiner Wahl |
-| **Zur Notiz hinzufügen** | Fügt Text am Ende einer Notiz hinzu |
-| **Zur Tagesnotiz hinzufügen** | Fügt Text am Ende einer Tagesnotiz hinzu |
-| **Notiz öffnen** / **Heutige Notiz öffnen** / **Tagesnotiz öffnen** | Öffnet eine Notiz oder eine Tagesnotiz |
+| **Notiz erstellen** | Erstellt eine Notiz im Eingangsordner oder in einem gewählten Ordner |
+| **Zur Notiz hinzufügen** | Hängt Text an eine Notiz an |
+| **Zur Tagesnotiz hinzufügen** | Hängt Text an eine Tagesnotiz an |
+| **Notiz öffnen** / **Heutige Notiz öffnen** / **Tagesnotiz öffnen** | Öffnet die angegebene Notiz |
 | **Notiztext abrufen** | Liefert das Markdown einer Notiz |
-| **Notizen suchen** | Liefert Notizen, die alle angegebenen Wörter enthalten, wie „In Notizen suchen“ |
-| **Offene Aufgaben abrufen** | Liefert nicht abgehakte Aufgaben: alle oder nur überfällige, heutige oder anstehende |
+| **Notizen suchen** | Liefert Notizen mit allen angegebenen Wörtern |
+| **Offene Aufgaben abrufen** | Liefert nicht abgehakte Aufgaben (alle, überfällige, heutige oder anstehende) |
 
 Einige Aktionen kannst du verwenden, ohne einen Kurzbefehl zu bauen. Frag Siri, oder tippe eine dieser Formulierungen in Spotlight:
 
@@ -33,13 +33,13 @@ Füge das Jetfold-Widget **Heute** deinem Schreibtisch oder der Mitteilungszentr
 
 ## Fokusfilter {#focus-filters}
 
-Lass Jetfold zu einem anderen Arbeitsbereich wechseln, solange ein Fokus aktiv ist, zum Beispiel um deine Arbeitsnotizen nur während des Fokus „Arbeit“ zu sehen. Füge einem Fokus unter **Systemeinstellungen → Fokus** einen Jetfold-Filter hinzu und wähle optional eine Ansicht, einen Tag oder einen Ordner, der angezeigt werden soll.
+Füge unter **Systemeinstellungen → Fokus** einen Jetfold-Filter hinzu, um bei aktivem Fokus automatisch den Arbeitsbereich zu wechseln, und wähle optional eine bestimmte Ansicht, einen Tag oder einen Ordner.
 
 ![Der Jetfold-Fokusfilter in den Systemeinstellungen mit festgelegtem „Arbeitsbereich“ und „Anzeigen“](/assets/screenshots/65-focus-filter.webp)
 
 ## Teilen-Menü {#share-menu}
 
-Teile eine Seite oder Text aus dem Teilen-Menü in Safari und anderen Apps mit Jetfold und sichere ihn als neue Notiz im Eingang oder füge ihn zur heutigen Notiz hinzu.
+Teile eine Seite oder Text über das Teilen-Menü einer beliebigen App mit Jetfold, um ihn im Eingang zu sichern oder an die heutige Notiz anzuhängen.
 
 ## Der Dienst {#the-service}
 

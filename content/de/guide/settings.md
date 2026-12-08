@@ -4,7 +4,7 @@ weight: 15
 description: Themen, Schriften und wo was gespeichert wird
 ---
 
-Einstellungen werden im Notizordner des geöffneten [Arbeitsbereichs](getting-started#choosing-your-notes-folder) gesichert. Sie gelten also überall, wo du diesen Ordner öffnest.
+Einstellungen werden im Ordner deines [Arbeitsbereichs](getting-started#choosing-your-notes-folder) gespeichert und bleiben so bei deinen Notizen.
 
 ## Erscheinungsbild {#appearance}
 
@@ -40,7 +40,7 @@ Um einem Arbeitsbereich ein eigenes Thema zu geben, lege eine Datei namens `them
 }
 ```
 
-**`base`** ist das integrierte Thema, von dem du ausgehst: `jetfold`, `ayu`, `catppuccin`, `dracula`, `gruvbox`, `high-contrast`, `kanagawa`, `nord`, `rose-pine`, `solarized` oder `tokyo-night`. Farben können beliebige CSS-Farben sein. Dein Thema erscheint als **Arbeitsbereich**, und die Vorschau aktualisiert sich, während du die Datei bearbeitest. Alle, die den Notizordner öffnen, können das Thema verwenden.
+**`base`** ist das integrierte Thema, von dem du ausgehst: `jetfold`, `ayu`, `catppuccin`, `dracula`, `gruvbox`, `high-contrast`, `kanagawa`, `nord`, `rose-pine`, `solarized` oder `tokyo-night`. Farben können beliebige CSS-Farben sein. Dein Thema erscheint als **Arbeitsbereich**, und die Vorschau aktualisiert sich live, während du die Datei bearbeitest.
 
 #### Die Farben {#the-colors}
 

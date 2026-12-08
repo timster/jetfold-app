@@ -4,7 +4,7 @@ weight: 3
 description: Aufgaben, Agenda, eigene Ansichten und Tags
 ---
 
-Ansichten und Tags listen Notizen aus allen deinen Ordnern. Damit siehst du offene Aufgaben und anstehende Termine oder findest die Notizen zu einem Projekt.
+Ansichten und Tags sammeln Notizen, Aufgaben und Daten aus allen deinen Ordnern. Ziehe Bereiche der Seitenleiste, um ihre Reihenfolge zu ändern.
 
 ## Aufgaben und Agenda {#tasks-and-agenda}
 
@@ -16,19 +16,15 @@ Klicke auf eine Zeile, um die Notiz an dieser Stelle zu öffnen. Drücke die **L
 
 Ein Datum an einer Aufgabe ist eine Frist. Ein Datum an jeder anderen Stelle ist ein Termin, der aus der Ansicht verschwindet, sobald der Tag vorbei ist. Siehe [Daten und die Agenda](finding#dates-and-the-agenda).
 
-### Die Seitenleiste anordnen {#arranging-the-sidebar}
-
-Ziehe Bereiche der Seitenleiste, um ihre Reihenfolge zu ändern.
-
 ## Eigene Ansichten {#your-own-views}
 
-Du kannst eigene Ansichten anlegen, etwa für Arbeitsaufgaben, die Termine dieser Woche oder die Notizen mit `status: active` im Front Matter. Wähle **Darstellung → Seitenleiste → Neue Ansicht …**, um Aufgaben, Termine oder Notizen zu listen, gefiltert nach Tag, Ordner, Titel, Text oder [Front Matter](formatting#properties).
+Wähle **Darstellung → Seitenleiste → Neue Ansicht …**, um eigene Listen für Aufgaben, Termine oder Notizen zu erstellen – gefiltert nach Tag, Ordner, Titel, Text oder [Front Matter](formatting#properties).
 
 ![Der Ansichtseditor mit Symbol, Name, der Wahl zwischen Aufgaben, Agenda und Notizen, Tag- und Ordner-Chips und einer Live-Vorschau der passenden Aufgaben](/assets/screenshots/60-view-editor.webp)
 
 ### views.json von Hand bearbeiten {#editing-viewsjson-by-hand}
 
-Ansichten werden in **`.jetfold/views.json`** in deinem Notizordner gespeichert. So werden sie zusammen mit deinen Notizen synchronisiert und in Git versioniert. **⌘P → views.json bearbeiten** öffnet die Datei.
+Ansichten werden in **`.jetfold/views.json`** in deinem Notizordner gespeichert. Mit **⌘P → views.json bearbeiten** bearbeitest du die Datei direkt.
 
 ```json
 {

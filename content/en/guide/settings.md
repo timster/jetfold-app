@@ -4,7 +4,7 @@ weight: 15
 description: Themes, fonts, and where things go
 ---
 
-Settings are saved in the notes folder of the open [workspace](getting-started#choosing-your-notes-folder), so they apply wherever you open that folder.
+Settings are stored in your [workspace](getting-started#choosing-your-notes-folder) folder, so they travel with your notes.
 
 ## Appearance
 
@@ -40,7 +40,7 @@ To give a workspace a custom theme, add a file called `theme.json` to the `.jetf
 }
 ```
 
-**`base`** is the built-in theme to start from: `jetfold`, `ayu`, `catppuccin`, `dracula`, `gruvbox`, `high-contrast`, `kanagawa`, `nord`, `rose-pine`, `solarized`, or `tokyo-night`. Colors can be any CSS color. Your theme appears as **Workspace**, and the preview updates as you edit the file. Anyone who opens the notes folder can use the theme.
+**`base`** is the built-in theme to start from: `jetfold`, `ayu`, `catppuccin`, `dracula`, `gruvbox`, `high-contrast`, `kanagawa`, `nord`, `rose-pine`, `solarized`, or `tokyo-night`. Colors can be any CSS color. Your theme appears as **Workspace**, and the preview updates live as you edit the file.
 
 #### The colors
 

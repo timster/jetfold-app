@@ -24,36 +24,24 @@ Wenn du Jetfold auf einem anderen Mac gekauft hast, schalte die App auf diesem M
 
 ## Das Hauptfenster {#the-main-window}
 
-Das Hauptfenster hat drei Spalten: deine Ordner, die Notizen im ausgewählten Ordner und den Editor.
+Das Hauptfenster hat drei Spalten: Ordner, Notizliste und Editor. Drücke **⌘1**, **⌘2** oder **⌘3**, um eine, zwei oder alle drei anzuzeigen, und **⌘N**, um eine Notiz zu erstellen.
 
 ![Die drei Spalten unter der Symbolleiste: die Fenstertasten und die Ordnertaste über der Seitenleiste, der Ordnername mit den Tasten zum Sortieren und für eine neue Notiz über der Notizliste sowie die Tasten „Notizinfo“ und ⋯ über dem Editor](/assets/screenshots/03-columns.webp)
 
-Um Tasten der Symbolleiste hinzuzufügen oder zu entfernen, wähle **Darstellung → Symbolleiste anpassen …**.
-
-Drücke **⌘1**, **⌘2** oder **⌘3**, um eine, zwei oder alle drei Spalten anzuzeigen.
+Wähle **Darstellung → Symbolleiste anpassen …**, um Tasten der Symbolleiste hinzuzufügen oder zu entfernen.
 
 ### Ausschalten, was du nicht brauchst {#turning-off-what-you-dont-use}
 
-Bereiche der Seitenleiste schaltest du unter **Darstellung → Seitenleiste** aus, Details der Notizliste unter **Darstellung → Notizliste**.
+Blende Bereiche der Seitenleiste unter **Darstellung → Seitenleiste** und Details der Notizliste unter **Darstellung → Notizliste** aus.
 
 ![Jetfold mit allem ausgeschaltet außer den Ordnern: der Notizordner mit Unterordnern, eine Liste schlichter Notiztitel und die Notiz „Garden Redesign“](/assets/screenshots/61-minimal.webp)
 
-## Deine erste Notiz erstellen {#creating-your-first-note}
-
-Drücke **⌘N**, um eine Notiz zu erstellen. Jetfold sichert, während du tippst.
-
 ## Sichern und Änderungen von außen {#saving-and-outside-changes}
 
-Wenn du eine Notiz in einer anderen App bearbeitest oder ein Sync-Dienst eine neue Version lädt, aktualisiert Jetfold die geöffnete Notiz automatisch.
+Jetfold sichert, während du tippst. Wenn du eine Notiz in einer anderen App bearbeitest oder ein Sync-Dienst eine neue Version lädt, aktualisiert Jetfold die geöffnete Notiz automatisch.
 
 Ändert sich eine Notiz auf dem Datenträger, **während du ungesicherte Änderungen hast**, fragt Jetfold, welche Version du behalten möchtest.
 
 ![Der Balken „Diese Notiz wurde auf dem Datenträger geändert.“ über einer Notiz mit den Tasten „Meine behalten“ und „Version vom Datenträger verwenden“](/assets/screenshots/04-conflict.webp)
 
-## Erscheinungsbild {#appearance}
-
-Jetfold übernimmt das Erscheinungsbild „Hell“ oder „Dunkel“, das auf deinem Mac eingestellt ist. Ein anderes Thema wählst du unter **Einstellungen → Erscheinungsbild**. Siehe [Einstellungen und Themen](settings#appearance-and-theme).
-
-## Sprache {#language}
-
-Jetfold gibt es auf Englisch, Spanisch, Deutsch und Japanisch. Die App verwendet die Sprache, die auf deinem Mac eingestellt ist.
+Jetfold gibt es auf Englisch, Spanisch, Deutsch und Japanisch und unterstützt eigene Themen unter [Einstellungen → Erscheinungsbild](settings#appearance-and-theme).

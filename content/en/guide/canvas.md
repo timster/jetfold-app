@@ -4,9 +4,9 @@ weight: 10
 description: Spread your ideas out on a board
 ---
 
-A canvas is an endless board for thinking visually. Lay out text, notes, images, and files, and draw arrows to show how they relate. Use a canvas to plan a project, brainstorm, or collect research.
+Arrange text cards, notes, images, and files on an endless board and connect them with arrows.
 
-Canvases are saved as `.canvas` files in your notes folder, in the open [JSON Canvas](https://jsoncanvas.org) format, so other apps that support the format can open them.
+Canvases are saved as `.canvas` files in the open [JSON Canvas](https://jsoncanvas.org) format.
 
 ## Making a canvas
 
@@ -27,7 +27,7 @@ Double-click a note card to edit the note on the canvas.
 
 ## Arranging
 
-To keep cards together, select them and choose **Group**.
+Select multiple cards and choose **Group** to group them.
 
 ## Arrows
 
@@ -45,7 +45,7 @@ Drag from the dot on a card's edge to another card to connect them, or to empty 
 
 See [On a canvas](shortcuts#on-a-canvas) for the keys.
 
-Right-click a card for more options, such as **Convert to Note**, which turns a text card into a separate note.
+Right-click a card for more actions, including **Convert to Note**.
 
 ## Canvases and the rest of Jetfold
 

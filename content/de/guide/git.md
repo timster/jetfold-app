@@ -4,7 +4,7 @@ weight: 11
 description: Status, geänderte Zeilen, Verlauf und Commits
 ---
 
-Ist dein Notizordner ein **Git-Repository**, siehst du, was sich seit deinem letzten Commit geändert hat, kannst ältere Versionen jeder Notiz durchsehen und wiederherstellen und direkt aus Jetfold committen. Andernfalls sind die Git-Funktionen ausgeblendet.
+Ist dein Notizordner ein **Git-Repository**, verfolgt Jetfold Änderungen seit dem letzten Commit, zeigt den Notizverlauf und lässt dich direkt in der App committen. Andernfalls bleiben die Git-Funktionen ausgeblendet.
 
 > Git ist in Jetfold eingebaut, du musst Git also nicht installieren. Um deine Notizen mit einem anderen Mac zu teilen, pushe und pulle sie mit Git im Terminal oder in einer Git-App. Änderungen, die du pullst, erscheinen automatisch in Jetfold.
 

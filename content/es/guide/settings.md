@@ -4,7 +4,7 @@ weight: 15
 description: Temas, tipos de letra y dónde se guarda cada cosa
 ---
 
-Los ajustes se guardan en la carpeta de notas del [espacio de trabajo](getting-started#choosing-your-notes-folder) abierto, así que se aplican dondequiera que abras esa carpeta.
+Los ajustes se guardan en la carpeta de tu [espacio de trabajo](getting-started#choosing-your-notes-folder), así que viajan con tus notas.
 
 ## Apariencia {#appearance}
 
@@ -40,7 +40,7 @@ Para darle a un espacio de trabajo un tema personalizado, añade un archivo llam
 }
 ```
 
-**`base`** es el tema integrado del que partes: `jetfold`, `ayu`, `catppuccin`, `dracula`, `gruvbox`, `high-contrast`, `kanagawa`, `nord`, `rose-pine`, `solarized` o `tokyo-night`. Los colores pueden ser cualquier color CSS. Tu tema aparece como **Espacio de trabajo**, y la previsualización se actualiza mientras editas el archivo. Cualquier persona que abra la carpeta de notas puede usar el tema.
+**`base`** es el tema integrado del que partes: `jetfold`, `ayu`, `catppuccin`, `dracula`, `gruvbox`, `high-contrast`, `kanagawa`, `nord`, `rose-pine`, `solarized` o `tokyo-night`. Los colores pueden ser cualquier color CSS. Tu tema aparece como **Espacio de trabajo**, y la previsualización se actualiza en vivo mientras editas el archivo.
 
 #### Los colores {#the-colors}
 

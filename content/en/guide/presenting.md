@@ -4,17 +4,13 @@ weight: 13
 description: A note as full-screen slides
 ---
 
-Presentation mode shows a note full screen as slides, for presenting in a meeting or on a shared screen.
+Press **⌥⌘P** (**Note → Present**) to show any note as full-screen slides.
 
 ## Making slides
 
-Notes can be divided into separate slides by a divider line (`---`). If a note has no divider lines, each `#` and `##` heading starts a slide.
+Divide slides with a horizontal rule (`---`). Without divider lines, each `#` and `##` heading starts a new slide.
 
-Slides show images, diagrams, math, and code the same way an export does, in the colors of your theme. The front matter at the top of a note is left off.
-
-## Presenting a note
-
-Choose **Note → Present** or press **⌥⌘P** to show the note full screen.
+Slides render images, diagrams, math, and code in your theme's colors. Front matter is omitted.
 
 ## Moving between slides
 

@@ -12,7 +12,7 @@ Um auf eine Notiz zu verlinken, tippe den Namen der Notiz in doppelte eckige Kla
 See [[Project Plan]] for the details.
 ```
 
-Die Klammern werden ausgeblendet, du siehst also „See Project Plan for the details.“ **⌘-Klicke** auf den Link, um die Notiz zu öffnen.
+**⌘-Klicke** auf einen Wikilink, um die Notiz zu öffnen.
 
 | Du tippst | Verlinkt auf | Du siehst |
 |---|---|---|
@@ -30,7 +30,7 @@ Tippe `[[`, um eine Notiz auszuwählen, und `#` nach ihrem Namen, um eine Übers
 
 ### Vorschau einer verlinkten Notiz {#previewing-a-linked-note}
 
-Lass den Zeiger auf einem Link ruhen, um die verlinkte Notiz in einer Vorschau zu sehen, ohne die Notiz zu verlassen, die du gerade bearbeitest.
+Bewege den Zeiger über einen Link für eine Vorschau.
 
 ![Eine Vorschau der verlinkten Notiz neben dem Wikilink unter dem Zeiger](/assets/screenshots/20-link-preview.webp)
 
@@ -47,15 +47,15 @@ Um eine andere Notiz in der aktuellen anzuzeigen, setze ein `!` vor einen Wikili
 
 ### Links auf Notizen, die es noch nicht gibt {#links-to-notes-that-dont-exist-yet}
 
-Wenn du einem Link auf eine Notiz folgst, die es nicht gibt, erstellt Jetfold die Notiz.
+Wenn du einem Link auf eine fehlende Notiz folgst, wird sie erstellt.
 
-### Links beim Umbenennen oder Bewegen aktualisieren {#updating-links-when-you-rename-or-move-notes}
+### Umbenennen und Bewegen {#updating-links-when-you-rename-or-move-notes}
 
 Wenn du eine Notiz oder einen Ordner in Jetfold umbenennst oder bewegst, werden alle Links darauf aktualisiert.
 
 ### Einen Teil einer Notiz auslagern {#extracting-part-of-a-note}
 
-Wird ein Abschnitt zu groß, wähle ihn aus und wähle **Notiz → Auswahl in neue Notiz verschieben**. Jetfold verschiebt den Text in eine neue Notiz und setzt an seine Stelle einen Link auf die neue Notiz.
+Wähle Text aus und wähle **Notiz → Auswahl in neue Notiz verschieben**, um ihn in eine neue Notiz auszulagern und an seiner Stelle einen Link einzufügen.
 
 ## Rückverweise {#backlinks}
 

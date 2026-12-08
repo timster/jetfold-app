@@ -6,7 +6,7 @@ build:
 
 Jetfold guarda los atajos que cambias en `shortcuts.json`. Para abrirlo, elige **Editar shortcuts.json** en Ajustes → Atajos o en la paleta de comandos.
 
-El archivo solo necesita los comandos que cambies. Los comandos que no incluyas conservan sus atajos predeterminados.
+Incluye solo los comandos que quieras cambiar; el resto conserva el valor predeterminado.
 
 Escribe un atajo con palabras, como `opt+cmd+y`, o con símbolos, como `⌥⌘Y`, y usa `""` para dejar un comando sin atajo. Estos son todos los comandos con su atajo predeterminado:
 

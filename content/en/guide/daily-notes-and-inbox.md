@@ -6,7 +6,7 @@ description: The calendar, templates, and capture
 
 ## Daily notes
 
-Use daily notes as a journal, a work log, or a scratchpad. Press **⌘T** to open today's note. The **Go** menu also opens yesterday's and tomorrow's notes.
+Press **⌘T** to open today's note, or use the **Go** menu for yesterday's and tomorrow's.
 
 Jetfold creates a daily note the first time you open it, using your [daily template](#a-template-for-daily-notes) if you have one.
 
@@ -46,7 +46,7 @@ By default, daily notes are named after the date and saved in a `Daily` folder: 
 
 ## Templates
 
-A template is an ordinary note that you start new notes from, such as a meeting agenda, a book review, or a weekly plan. Keep templates in a **Templates** folder at the top level of your notes folder, then choose **File → New Note from Template…** (⌥⌘N). To add a template to the note you're editing, type `/` and the template name.
+Keep template notes in a **Templates** folder at the top level of your notes folder, then choose **File → New Note from Template…** (⌥⌘N), or type `/` and the template name inside any note.
 
 ![New Note from Template open, listing Meeting, Book Review, and Weekly Plan from the Templates folder](/assets/screenshots/54-templates.webp)
 
@@ -75,7 +75,7 @@ For example:
 
 ### A template for daily notes
 
-To start daily notes from a template, choose it in **Settings → Notes → Daily notes → Template**. Placeholders use the date of the daily note, so tomorrow's note shows tomorrow's date.
+Choose a daily template in **Settings → Notes → Daily notes → Template**. Placeholders resolve to that daily note's date.
 
 ## The Inbox
 

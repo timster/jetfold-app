@@ -6,17 +6,17 @@ description: Atajos, el menú Compartir, el widget Hoy, los filtros de concentra
 
 ## Atajos, Siri y Spotlight {#shortcuts-siri-and-spotlight}
 
-Usa las acciones de Jetfold en la app Atajos, en Apps → Jetfold, para crear atajos para tus notas.
+Encuentra las acciones de Jetfold en la app Atajos, en **Apps → Jetfold**:
 
 | Acción | Qué hace |
 |---|---|
-| **Crear nota** | Crea una nota con un título y un texto, en la carpeta de entrada o en la carpeta que elijas |
+| **Crear nota** | Crea una nota en la carpeta de entrada o en la carpeta que elijas |
 | **Añadir a la nota** | Añade texto al final de una nota |
 | **Añadir a la nota diaria** | Añade texto al final de una nota diaria |
-| **Abrir nota** / **Abrir la nota de hoy** / **Abrir nota diaria** | Abre una nota, o una nota diaria |
+| **Abrir nota** / **Abrir la nota de hoy** / **Abrir nota diaria** | Abre la nota especificada |
 | **Obtener texto de la nota** | Devuelve el Markdown de una nota |
-| **Buscar notas** | Devuelve las notas que contienen todas las palabras indicadas, como Buscar en las notas |
-| **Obtener tareas abiertas** | Devuelve las tareas sin marcar: todas, o solo las atrasadas, las de hoy o las próximas |
+| **Buscar notas** | Devuelve las notas que coinciden con todas las palabras indicadas |
+| **Obtener tareas abiertas** | Devuelve las tareas sin marcar (todas, atrasadas, de hoy o próximas) |
 
 Puedes usar algunas acciones sin crear un atajo. Pídeselo a Siri o escribe una de estas frases en Spotlight:
 
@@ -33,13 +33,13 @@ Añade el widget **Hoy** de Jetfold a tu escritorio o al centro de notificacione
 
 ## Filtros de concentración {#focus-filters}
 
-Configura un modo de concentración para que Jetfold cambie a otro espacio de trabajo mientras está activo; por ejemplo, para ver tus notas del trabajo solo durante el modo de concentración Trabajo. Añade un filtro de Jetfold a un modo de concentración en **Ajustes del Sistema → Concentración** y, si quieres, elige una vista, una etiqueta o una carpeta para mostrar.
+Añade un filtro de Jetfold en **Ajustes del Sistema → Concentración** para cambiar de espacio de trabajo automáticamente cuando un modo de concentración esté activo y, opcionalmente, elige una vista, etiqueta o carpeta concreta para mostrar.
 
 ![El filtro de concentración de Jetfold en Ajustes del Sistema, con Espacio de trabajo y Mostrar configurados](/assets/screenshots/65-focus-filter.webp)
 
 ## Menú Compartir {#share-menu}
 
-Comparte una página o un texto con Jetfold desde el menú Compartir de Safari y de otras apps, y guárdalo como una nota nueva en la carpeta de entrada o añádelo a la nota de hoy.
+Comparte una página o texto con Jetfold desde el menú Compartir de cualquier app para guardarlo en tu carpeta de entrada o añadirlo a la nota de hoy.
 
 ## El servicio {#the-service}
 
