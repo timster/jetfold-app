@@ -55,7 +55,7 @@ Wenn du eine Notiz oder einen Ordner in Jetfold umbenennst oder bewegst, werden 
 
 ### Einen Teil einer Notiz auslagern {#extracting-part-of-a-note}
 
-Wähle Text aus und wähle **Notiz → Auswahl in neue Notiz verschieben**, um ihn in eine neue Notiz auszulagern und an seiner Stelle einen Link einzufügen.
+Wähle Text aus und wähle **Notiz → Auswahl in neue Notiz verschieben**, um ihn in eine neue Notiz auszulagern und einen Link einzufügen.
 
 ## Rückverweise {#backlinks}
 

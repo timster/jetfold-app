@@ -16,7 +16,7 @@ Klicke auf eine Zeile, um die Notiz an dieser Stelle zu öffnen. Drücke die **L
 
 Ein Datum an einer Aufgabe ist eine Frist. Ein Datum an jeder anderen Stelle ist ein Termin, der aus der Ansicht verschwindet, sobald der Tag vorbei ist. Siehe [Daten und die Agenda](finding#dates-and-the-agenda).
 
-## Eigene Ansichten {#your-own-views}
+## Eigene Ansichten {#custom-views}
 
 Wähle **Darstellung → Seitenleiste → Neue Ansicht …**, um eigene Listen für Aufgaben, Termine oder Notizen zu erstellen – gefiltert nach Tag, Ordner, Titel, Text oder [Front Matter](formatting#properties).
 

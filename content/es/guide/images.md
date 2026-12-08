@@ -39,7 +39,7 @@ De forma predeterminada, Jetfold guarda las imágenes con su nombre de archivo o
 | `{uuid}` | Un identificador único aleatorio |
 | cualquier código de fecha, p. ej. `{YYYY-MM-DD}` | La fecha actual. También funcionan los códigos de hora `HH`, `mm` y `ss` |
 
-Por ejemplo, `.assets/{note}/{original}` guarda las imágenes en una carpeta distinta para cada nota, y `media/{YYYY}/{uuid}` las guarda en una carpeta por año.
+Por ejemplo, `.assets/{note}/{original}` agrupa las imágenes por nota, y `media/{YYYY}/{uuid}` las agrupa por año.
 
 ## Otros archivos {#other-files}
 
@@ -47,7 +47,7 @@ Cuando sueltas cualquier otro archivo en una nota, Jetfold lo añade como una ta
 
 ![Tres tarjetas de archivos adjuntos en una nota: una página HTML, un script de Python y un PDF, con el tipo, el tamaño y una miniatura](/assets/screenshots/58-attachments.webp)
 
-En el archivo Markdown, una tarjeta es un enlace simple en su propia línea:
+En el archivo Markdown, una tarjeta es un enlace independiente:
 
 ```markdown
 [Report.pdf](</.assets/Report.pdf>)
@@ -59,7 +59,7 @@ Jetfold reconoce el texto de imágenes y PDF en tu Mac para que aparezcan en [Bu
 
 ![Buscar en las notas con un resultado encontrado en una imagen](/assets/screenshots/63-search-image-text.webp)
 
-Haz clic derecho en una imagen o un PDF y elige **Copiar texto de la imagen** para extraer su texto.
+Haz clic derecho en una imagen o un PDF y elige **Copiar texto de la imagen** para extraer el texto.
 
 ![El menú contextual de una imagen en una nota, con Copiar texto de la imagen arriba](/assets/screenshots/64-copy-text-from-image.webp)
 

@@ -12,13 +12,13 @@ Einstellungen werden im Ordner deines [Arbeitsbereichs](getting-started#choosing
 
 ### Erscheinungsbild und Thema {#appearance-and-theme}
 
-Jetfold hat elf integrierte Themen, jeweils in einer hellen und einer dunklen Version ([alle ansehen](/themes/)). Das Thema Jetfold verwendet außerdem die Akzentfarbe, die du unter **Systemeinstellungen → Erscheinungsbild** festlegst.
+Jetfold enthält elf integrierte Themen für den hellen und dunklen Modus ([alle ansehen](/themes/)). Das Thema Jetfold verwendet außerdem die Akzentfarbe, die du unter **Systemeinstellungen → Erscheinungsbild** festlegst.
 
 ![Das Hauptfenster im Thema Catppuccin, hell: Seitenleiste, Notizliste und Editor in passenden, sanften Lavendel-Grautönen mit malvenfarbener Auswahl](/assets/screenshots/41-theme-catppuccin.webp)
 
 ![Dasselbe Fenster im Thema Nord, dunkel](/assets/screenshots/42-theme-nord.webp)
 
-### Ein eigenes Thema {#your-own-theme}
+### Benutzerdefiniertes Thema {#custom-theme}
 
 Um einem Arbeitsbereich ein eigenes Thema zu geben, lege eine Datei namens `theme.json` im Ordner `.jetfold` in deinem Notizordner an. Die Datei nennt ein integriertes Thema als Ausgangspunkt und listet nur die Farben, die sich ändern sollen. Sie kann also aus einer einzigen Farbe bestehen:
 

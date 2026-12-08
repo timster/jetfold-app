@@ -12,13 +12,13 @@ Los ajustes se guardan en la carpeta de tu [espacio de trabajo](getting-started#
 
 ### Apariencia y tema {#appearance-and-theme}
 
-Jetfold incluye once temas, todos con versión clara y oscura ([verlos todos](/themes/)). El tema Jetfold también usa el color de acento que configures en **Ajustes del Sistema → Apariencia**.
+Jetfold incluye once temas integrados en modo claro y oscuro ([verlos todos](/themes/)). El tema Jetfold también usa el color de acento que configures en **Ajustes del Sistema → Apariencia**.
 
 ![La ventana principal con el tema Catppuccin claro: la barra lateral, la lista de notas y el editor en suaves grises lavanda, con las selecciones en malva](/assets/screenshots/41-theme-catppuccin.webp)
 
 ![La misma ventana con el tema Nord oscuro](/assets/screenshots/42-theme-nord.webp)
 
-### Tu propio tema {#your-own-theme}
+### Tema personalizado {#custom-theme}
 
 Para darle a un espacio de trabajo un tema personalizado, añade un archivo llamado `theme.json` a la carpeta `.jetfold` dentro de la carpeta de notas. El archivo indica un tema integrado como punto de partida y solo los colores que quieres cambiar, así que puede ser tan breve como un solo color:
 

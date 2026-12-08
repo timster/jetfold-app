@@ -39,7 +39,7 @@ Standardmäßig sichert Jetfold Bilder mit ihrem ursprünglichen Dateinamen in e
 | `{uuid}` | Eine zufällige, eindeutige ID |
 | ein beliebiger Datumscode, z. B. `{YYYY-MM-DD}` | Das aktuelle Datum. Die Zeitcodes `HH`, `mm` und `ss` funktionieren auch |
 
-`.assets/{note}/{original}` sichert Bilder zum Beispiel in einem eigenen Ordner pro Notiz, und `media/{YYYY}/{uuid}` sichert sie in einem Ordner pro Jahr.
+`.assets/{note}/{original}` gruppiert Bilder zum Beispiel nach Notiz, und `media/{YYYY}/{uuid}` gruppiert sie nach Jahr.
 
 ## Andere Dateien {#other-files}
 
@@ -47,7 +47,7 @@ Wenn du eine andere Datei auf eine Notiz ziehst, fügt Jetfold sie als Karte mit
 
 ![Drei Anhangskarten in einer Notiz: eine HTML-Seite, ein Python-Skript und ein PDF, jeweils mit Art, Größe und Miniatur](/assets/screenshots/58-attachments.webp)
 
-In der Markdown-Datei ist eine Karte ein einfacher Link in einer eigenen Zeile:
+In der Markdown-Datei ist eine Karte ein eigenständiger Link:
 
 ```markdown
 [Report.pdf](</.assets/Report.pdf>)

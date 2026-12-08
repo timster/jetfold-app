@@ -55,7 +55,7 @@ Renaming or moving a note or folder in Jetfold updates all links to it.
 
 ### Extracting part of a note
 
-Select text and choose **Note → Extract Selection to New Note** to move it to a new note and leave a link in its place.
+Select text and choose **Note → Extract Selection to New Note** to move it into a new note and insert a link.
 
 ## Backlinks
 

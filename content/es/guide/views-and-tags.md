@@ -1,7 +1,7 @@
 ---
 title: Vistas y etiquetas
 weight: 3
-description: Tareas, Agenda, tus propias vistas y las etiquetas
+description: Tareas, Agenda, vistas personalizadas y etiquetas
 ---
 
 Las vistas y las etiquetas reúnen notas, tareas y fechas de todas tus carpetas. Arrastra las secciones de la barra lateral para cambiar su orden.
@@ -16,7 +16,7 @@ Haz clic en una fila para abrir la nota en esa línea. Pulsa **Espacio** para ma
 
 Una fecha en una tarea es una fecha límite. Una fecha en cualquier otro lugar es un evento, que desaparece de la vista cuando termina el día. Consulta [Fechas y la agenda](finding#dates-and-the-agenda).
 
-## Tus propias vistas {#your-own-views}
+## Vistas personalizadas {#custom-views}
 
 Elige **Visualización → Barra lateral → Nueva vista…** para crear listas personalizadas de tareas, fechas o notas filtradas por etiqueta, carpeta, título, texto o [propiedades](formatting#properties).
 

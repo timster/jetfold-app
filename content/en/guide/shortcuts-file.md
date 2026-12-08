@@ -8,7 +8,7 @@ Jetfold keeps the shortcuts you change in `shortcuts.json`. To open it, choose *
 
 Only include commands you want to change; everything else keeps the default.
 
-Write a shortcut spelled out, like `opt+cmd+y`, or with symbols, like `⌥⌘Y`, and use `""` for no shortcut. Every command with its default shortcut:
+Write a shortcut spelled out, like `opt+cmd+y`, or with symbols, like `⌥⌘Y`, and use `""` for no shortcut. Default shortcuts:
 
 ```json
 {

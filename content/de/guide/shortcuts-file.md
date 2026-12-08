@@ -8,7 +8,7 @@ Jetfold speichert die Kurzbefehle, die du änderst, in `shortcuts.json`. Um die 
 
 Nimm nur Befehle auf, die du ändern möchtest; alles andere behält den Standard.
 
-Schreibe einen Kurzbefehl ausgeschrieben wie `opt+cmd+y` oder mit Symbolen wie `⌥⌘Y`, und verwende `""` für keinen Kurzbefehl. Alle Befehle mit ihren Standardkurzbefehlen:
+Schreibe einen Kurzbefehl ausgeschrieben wie `opt+cmd+y` oder mit Symbolen wie `⌥⌘Y`, und verwende `""` für keinen Kurzbefehl. Standardkurzbefehle:
 
 ```json
 {

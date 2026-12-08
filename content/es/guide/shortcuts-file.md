@@ -8,7 +8,7 @@ Jetfold guarda los atajos que cambias en `shortcuts.json`. Para abrirlo, elige *
 
 Incluye solo los comandos que quieras cambiar; el resto conserva el valor predeterminado.
 
-Escribe un atajo con palabras, como `opt+cmd+y`, o con símbolos, como `⌥⌘Y`, y usa `""` para dejar un comando sin atajo. Estos son todos los comandos con su atajo predeterminado:
+Escribe un atajo con palabras, como `opt+cmd+y`, o con símbolos, como `⌥⌘Y`, y usa `""` para dejar un comando sin atajo. Atajos predeterminados:
 
 ```json
 {

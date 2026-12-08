@@ -12,13 +12,13 @@ Settings are stored in your [workspace](getting-started#choosing-your-notes-fold
 
 ### Appearance and theme
 
-Jetfold has eleven built-in themes, each with light and dark versions ([see them all](/themes/)). The Jetfold theme also uses the accent color you set in **System Settings → Appearance**.
+Jetfold includes eleven built-in themes in light and dark ([see them all](/themes/)). The Jetfold theme also uses the accent color you set in **System Settings → Appearance**.
 
 ![The main window in the Catppuccin theme, light: sidebar, note list, and editor in matching soft lavender greys with mauve selections](/assets/screenshots/41-theme-catppuccin.webp)
 
 ![The same window in the Nord theme, dark](/assets/screenshots/42-theme-nord.webp)
 
-### Your own theme
+### Custom theme
 
 To give a workspace a custom theme, add a file called `theme.json` to the `.jetfold` folder inside the notes folder. The file names a built-in theme to start from and lists only the colors to change, so it can be as short as one color:
 

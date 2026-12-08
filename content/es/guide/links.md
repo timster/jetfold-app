@@ -55,7 +55,7 @@ Renombrar o mover una nota o carpeta en Jetfold actualiza todos los enlaces que 
 
 ### Extraer parte de una nota {#extracting-part-of-a-note}
 
-Selecciona texto y elige **Nota → Extraer selección a una nota nueva** para moverlo a una nota nueva y dejar un enlace en su lugar.
+Selecciona texto y elige **Nota → Extraer selección a una nota nueva** para moverlo a una nota nueva e insertar un enlace.
 
 ## Enlaces entrantes {#backlinks}
 

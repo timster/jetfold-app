@@ -1,7 +1,7 @@
 ---
 title: Views and Tags
 weight: 3
-description: Tasks, Agenda, your own views, and tags
+description: Tasks, Agenda, custom views, and tags
 ---
 
 Views and tags gather notes, tasks, and dates across all your folders. Drag sidebar sections to reorder them.
@@ -16,7 +16,7 @@ Click a row to open the note at that line. Press **Space** to tick off a task.
 
 A date on a task is a deadline. A date anywhere else is an event, which drops off the view once the day is over. See [Dates and the agenda](finding#dates-and-the-agenda).
 
-## Your own views
+## Custom views
 
 Choose **View → Sidebar → New View…** to build custom lists of tasks, dates, or notes filtered by tag, folder, title, text, or [front matter](formatting#properties).
 

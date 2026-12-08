@@ -39,7 +39,7 @@ iPhoneやiPadが近くにあり、Macと同じApple Accountでサインインし
 | `{uuid}` | ランダムな一意のID |
 | 任意の日付コード（例：`{YYYY-MM-DD}`） | 現在の日付。時刻のコード`HH`、`mm`、`ss`も使えます |
 
-たとえば`.assets/{note}/{original}`ではノートごとに別のフォルダに、`media/{YYYY}/{uuid}`では年ごとのフォルダに画像が保存されます。
+たとえば`.assets/{note}/{original}`ではノートごとに、`media/{YYYY}/{uuid}`では年ごとに画像がまとまります。
 
 ## ほかのファイル {#other-files}
 
@@ -47,7 +47,7 @@ iPhoneやiPadが近くにあり、Macと同じApple Accountでサインインし
 
 ![ノート内の3つの添付ファイルカード。HTMLページ、Pythonスクリプト、PDFで、種類、サイズ、サムネールが表示されています](/assets/screenshots/58-attachments.webp)
 
-Markdownファイルの中では、カードは単独の行に置かれたプレーンなリンクになります。
+Markdownファイルの中では、カードは独立したリンクになります。
 
 ```markdown
 [Report.pdf](</.assets/Report.pdf>)

@@ -39,7 +39,7 @@ By default, Jetfold saves images with their original file names in a hidden `.as
 | `{uuid}` | A random unique ID |
 | any date code, e.g. `{YYYY-MM-DD}` | The current date. The time codes `HH`, `mm`, and `ss` also work |
 
-For example, `.assets/{note}/{original}` saves images in a separate folder for each note, and `media/{YYYY}/{uuid}` saves them in a folder for each year.
+For example, `.assets/{note}/{original}` groups images by note, and `media/{YYYY}/{uuid}` groups them by year.
 
 ## Other files
 
@@ -47,7 +47,7 @@ When you drop any other file on a note, Jetfold adds it as a card with a preview
 
 ![Three attachment cards in a note: an HTML page, a Python script, and a PDF, showing kind, size, and a thumbnail](/assets/screenshots/58-attachments.webp)
 
-In the Markdown file, a card is a plain link on its own line:
+In the Markdown file, a card is a standalone link:
 
 ```markdown
 [Report.pdf](</.assets/Report.pdf>)
@@ -59,7 +59,7 @@ Jetfold recognizes text in images and PDFs on your Mac so they show up in [Searc
 
 ![Search in Notes with a result found in a picture](/assets/screenshots/63-search-image-text.webp)
 
-Right-click an image or PDF and choose **Copy Text from Image** to extract its text.
+Right-click an image or PDF and choose **Copy Text from Image** to extract the text.
 
 ![The right-click menu on a picture in a note, with Copy Text from Image at the top](/assets/screenshots/64-copy-text-from-image.webp)
 
