@@ -11,6 +11,7 @@ Jetfold no recopila ningún dato sobre ti ni sobre tus notas.
 - **La configuración se almacena localmente.** Los ajustes del espacio de trabajo se guardan en una carpeta `.jetfold` dentro de tu carpeta de notas. La lista de carpetas que has abierto se queda en tu Mac.
 - **Git funciona solo en tu Mac.** Jetfold hace commits en tu repositorio local y nunca hace push ni pull.
 - **El reconocimiento de texto en imágenes funciona en tu Mac.** Jetfold usa el reconocimiento de texto integrado en macOS para imágenes y PDF. El texto reconocido se guarda en caché localmente fuera de tu carpeta de notas y nunca se envía a ningún sitio.
+- **El acceso al calendario es opcional.** Si activas los eventos del calendario, Jetfold los lee en tu Mac para mostrarlos junto a tus notas y nunca modifica tu calendario. Cuando creas una nota de reunión, los detalles del evento, como la hora, el lugar y los asistentes, se guardan en esa nota, en tu carpeta.
 - **El widget de Hoy solo recibe lo pendiente.** Jetfold comparte únicamente tus tareas y eventos con fecha de forma local con el widget en tu Mac.
 
 ## Cuando Jetfold usa internet {#when-jetfold-uses-the-internet}
@@ -34,5 +35,5 @@ jetfold.app no usa cookies. Cuenta las visitas a las páginas con [GoatCounter](
 
 Escribe a [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}).
 
-*Última actualización: 8 de diciembre de 2026.*
+*Última actualización: 22 de diciembre de 2026.*
 {.text-muted}

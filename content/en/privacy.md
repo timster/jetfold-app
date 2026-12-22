@@ -11,6 +11,7 @@ Jetfold doesn't collect any data about you or your notes.
 - **Settings are stored locally.** Workspace settings live in a `.jetfold` folder inside your notes folder. The list of folders you've opened stays on your Mac.
 - **Git works only on your Mac.** Jetfold commits to your local repository and never pushes or pulls.
 - **Image text recognition runs on your Mac.** Jetfold uses macOS's built-in text recognition for images and PDFs. Recognized text is cached locally outside your notes folder and never sent anywhere.
+- **Calendar access is optional.** If you turn on calendar events, Jetfold reads them on your Mac to show them beside your notes, and never changes your calendar. When you create a meeting note, the event's details, such as the time, location, and attendees, are saved in that note in your folder.
 - **The Today widget receives only what's due.** Jetfold shares only your dated tasks and events locally with the widget on your Mac.
 
 ## When Jetfold uses the internet
@@ -34,5 +35,5 @@ jetfold.app uses no cookies. It counts page visits with [GoatCounter](https://ww
 
 Write to [{{< param "supportEmail" >}}](mailto:{{< param "supportEmail" >}}).
 
-*Last updated December 8, 2026.*
+*Last updated December 22, 2026.*
 {.text-muted} 
