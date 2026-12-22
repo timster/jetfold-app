@@ -18,7 +18,7 @@ En la parte inferior de la barra lateral se muestra un pequeño calendario. Un p
 
 ### Dónde se guardan las notas diarias {#where-daily-notes-are-saved}
 
-De forma predeterminada, las notas diarias llevan como nombre la fecha y se guardan en una carpeta `Daily`: `Daily/2026-10-06.md`. Puedes cambiarlo en **Ajustes → Notas → Ruta de la nota diaria**, donde el texto entre `{llaves}` es un formato de fecha:
+De forma predeterminada, las notas diarias llevan como nombre la fecha y se guardan en una carpeta `Daily`: `Daily/2026-10-06.md`. Puedes cambiarlo en **Ajustes → Calendario → Ruta de la nota diaria**, donde el texto entre `{llaves}` es un formato de fecha:
 
 | Plantilla | Nota de hoy |
 |---|---|
@@ -27,7 +27,7 @@ De forma predeterminada, las notas diarias llevan como nombre la fecha y se guar
 | `Journal/{YYYY}/{MM} {MMMM}/{D}` | `Journal/2026/10 October/6.md` |
 | `{dddd, MMMM D, YYYY}` | `Tuesday, October 6, 2026.md` |
 
-![Ajustes → Notas con el campo Ruta de la nota diaria y la ruta resultante para hoy](/assets/screenshots/32-settings-notes.webp)
+![Ajustes → Calendario con el campo Ruta de la nota diaria y la ruta resultante para hoy](/assets/screenshots/32-settings-notes.webp)
 
 ### Códigos de formato de fecha {#date-format-codes}
 
@@ -43,6 +43,12 @@ De forma predeterminada, las notas diarias llevan como nombre la fecha y se guar
 | `D` | Día | 6 |
 | `dddd` | Día de la semana | Tuesday |
 | `ddd` | Día de la semana abreviado | Tue |
+
+## Eventos del calendario y notas de reunión {#calendar-events-and-meeting-notes}
+
+Activa **Ajustes → Calendario → Mostrar eventos del calendario** para ver los eventos del calendario de tu Mac en la Agenda y en el calendario de la barra lateral. Jetfold solo lee tu calendario y nunca lo modifica.
+
+Haz clic en un evento para abrir una nota de la reunión, con la hora, el lugar y los asistentes ya puestos. Las notas de reunión se guardan en una carpeta `Meetings`. En los mismos ajustes puedes cambiar la ruta, elegir qué calendarios se muestran y usar tu propia plantilla.
 
 ## Plantillas {#templates}
 
@@ -75,7 +81,7 @@ Por ejemplo:
 
 ### Una plantilla para las notas diarias {#a-template-for-daily-notes}
 
-Elige una plantilla diaria en **Ajustes → Notas → Notas diarias → Plantilla**. Los marcadores toman la fecha de esa nota diaria.
+Elige una plantilla diaria en **Ajustes → Calendario → Notas diarias → Plantilla**. Los marcadores toman la fecha de esa nota diaria.
 
 ## La bandeja de entrada {#the-inbox}
 

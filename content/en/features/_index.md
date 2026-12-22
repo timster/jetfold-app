@@ -1,6 +1,6 @@
 ---
 title: Features
-description: "Everything Jetfold does: a live-preview Markdown editor, links between notes, tasks and an agenda, canvases, git history, exports, and more."
+description: "Everything Jetfold does: a live-preview Markdown editor, links between notes, tasks and an agenda, Kanban boards, canvases, git history, exports, and more."
 heading: Everything in the box
 intro: |
   Fast, native, and built around plain Markdown files on your Mac.
@@ -77,7 +77,20 @@ sections:
     shots:
       - { src: screenshots/08-stacked.webp, alt: Three daily notes selected in the list and shown one after another in the editor, caption: Multi-note editing }
       - { src: screenshots/05-sidebar.webp, alt: "The sidebar with folders, note counts, and the Tags group", caption: Sidebar, width: 170 }
-      - { src: screenshots/57-custom-views.webp, alt: "The sidebar with Work, This Week, Reading, and Active views", caption: Custom views, width: 170 }
+      - { src: screenshots/57-custom-views.webp, alt: "The sidebar with Work, This Week, Reading, Active, and Blog views", caption: Custom views, width: 170 }
+
+  - id: boards
+    title: "Kanban boards"
+    text: "See your notes as cards, and drag them along as the work moves."
+    items:
+      - "Notes open beside the board"
+      - "Previews, tags, and properties on cards"
+      - "Columns from any property, like status or priority"
+      - "Boards for a folder, a tag, or everything"
+      - "Drag to reorder columns"
+    guide: { text: "More about Kanban boards", page: /kanban }
+    shots:
+      - { src: screenshots/69-kanban-board.webp, alt: "A Kanban board of blog posts in four columns, Idea, Drafting, Editing, and Published, with previews, due dates, and tags on the cards", caption: "Kanban board" }
 
   - id: canvases
     title: Canvases
@@ -99,6 +112,7 @@ sections:
     items:
       - Shortcut for today's note
       - Calendar of daily notes and due dates
+      - Your Mac's calendar events, with meeting notes
       - Templates with date placeholders
       - Capture text from any app
       - "`jetfold://` links for other apps"
@@ -143,7 +157,9 @@ sections:
     text: Export formatted documents with images included, or present any note as slides.
     items:
       - PDF and HTML, with embedded images
+      - Word and PowerPoint
       - EPUB
+      - Several notes, a folder, or a tag in one document
       - TextBundle and plain text
       - Full-screen slide presentations
     guide: { text: Exporting in the guide, page: guide/exporting.md }

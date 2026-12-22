@@ -1,6 +1,6 @@
 ---
 title: Funciones
-description: "Todo lo que hace Jetfold: un editor de Markdown con vista previa en vivo, enlaces entre notas, tareas y agenda, lienzos, historial de git, exportación y mucho más."
+description: "Todo lo que hace Jetfold: un editor de Markdown con vista previa en vivo, enlaces entre notas, tareas y agenda, tableros Kanban, lienzos, historial de git, exportación y mucho más."
 heading: Todo incluido
 intro: |
   Rápida, nativa y diseñada en torno a archivos Markdown planos en tu Mac.
@@ -75,7 +75,20 @@ sections:
     shots:
       - { src: screenshots/08-stacked.webp, alt: Tres notas diarias seleccionadas en la lista y mostradas una tras otra en el editor, caption: Edición de varias notas }
       - { src: screenshots/05-sidebar.webp, alt: "La barra lateral con carpetas, recuentos de notas y el grupo Etiquetas", caption: Barra lateral, width: 170 }
-      - { src: screenshots/57-custom-views.webp, alt: "La barra lateral con las vistas Work, This Week, Reading y Active", caption: Vistas personalizadas, width: 170 }
+      - { src: screenshots/57-custom-views.webp, alt: "La barra lateral con las vistas Work, This Week, Reading, Active y Blog", caption: Vistas personalizadas, width: 170 }
+
+  - id: boards
+    title: "Tableros Kanban"
+    text: "Ve tus notas como tarjetas y arrástralas a medida que avanza el trabajo."
+    items:
+      - "Las notas se abren junto al tablero"
+      - "Previsualizaciones, etiquetas y propiedades en las tarjetas"
+      - "Columnas de cualquier propiedad, como estado o prioridad"
+      - "Tableros para una carpeta, una etiqueta o todo"
+      - "Arrastra para reordenar las columnas"
+    guide: { text: "Más sobre los tableros Kanban", page: /kanban }
+    shots:
+      - { src: screenshots/69-kanban-board.webp, alt: "Un tablero Kanban de entradas de blog en cuatro columnas, Idea, Drafting, Editing y Published, con previsualizaciones, fechas límite y etiquetas en las tarjetas", caption: "Tablero Kanban" }
 
   - id: canvases
     title: Lienzos
@@ -97,6 +110,7 @@ sections:
     items:
       - Atajo para la nota de hoy
       - Calendario de notas diarias y fechas de vencimiento
+      - Los eventos del calendario de tu Mac, con notas de reunión
       - Plantillas con marcadores de fecha
       - Captura texto desde cualquier app
       - "Enlaces `jetfold://` para otras apps"
@@ -141,7 +155,9 @@ sections:
     text: Exporta documentos con formato e imágenes incluidas, o presenta cualquier nota como diapositivas.
     items:
       - PDF y HTML con imágenes incrustadas
+      - Word y PowerPoint
       - EPUB
+      - Varias notas, una carpeta o una etiqueta en un solo documento
       - TextBundle y texto plano
       - Presentaciones de diapositivas a pantalla completa
     guide: { text: Exportar en la guía, page: guide/exporting.md }

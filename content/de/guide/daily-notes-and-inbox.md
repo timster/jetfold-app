@@ -18,7 +18,7 @@ Unten in der Seitenleiste wird ein kleiner Kalender angezeigt. Ein Punkt unter e
 
 ### Wo Tagesnotizen gesichert werden {#where-daily-notes-are-saved}
 
-Standardmäßig werden Tagesnotizen nach dem Datum benannt und im Ordner `Daily` gesichert: `Daily/2026-10-06.md`. Das kannst du unter **Einstellungen → Notizen → Pfad der Tagesnotiz** ändern. Text in geschweiften Klammern (`{curly braces}`) ist dort ein Datumsformat:
+Standardmäßig werden Tagesnotizen nach dem Datum benannt und im Ordner `Daily` gesichert: `Daily/2026-10-06.md`. Das kannst du unter **Einstellungen → Kalender → Pfad der Tagesnotiz** ändern. Text in geschweiften Klammern (`{curly braces}`) ist dort ein Datumsformat:
 
 | Vorlage | Heutige Notiz |
 |---|---|
@@ -27,7 +27,7 @@ Standardmäßig werden Tagesnotizen nach dem Datum benannt und im Ordner `Daily`
 | `Journal/{YYYY}/{MM} {MMMM}/{D}` | `Journal/2026/10 October/6.md` |
 | `{dddd, MMMM D, YYYY}` | `Tuesday, October 6, 2026.md` |
 
-![„Einstellungen → Notizen“ mit dem Feld „Pfad der Tagesnotiz“ und dem daraus entstehenden Pfad für heute](/assets/screenshots/32-settings-notes.webp)
+![„Einstellungen → Kalender“ mit dem Feld „Pfad der Tagesnotiz“ und dem daraus entstehenden Pfad für heute](/assets/screenshots/32-settings-notes.webp)
 
 ### Codes für Datumsformate {#date-format-codes}
 
@@ -43,6 +43,12 @@ Standardmäßig werden Tagesnotizen nach dem Datum benannt und im Ordner `Daily`
 | `D` | Tag | 6 |
 | `dddd` | Wochentag | Tuesday |
 | `ddd` | Kurzer Wochentag | Tue |
+
+## Kalenderereignisse und Meeting-Notizen {#calendar-events-and-meeting-notes}
+
+Schalte **Einstellungen → Kalender → Kalenderereignisse anzeigen** ein, um Ereignisse aus dem Kalender deines Mac in der Agenda und im Kalender der Seitenleiste zu sehen. Jetfold liest deinen Kalender nur und ändert ihn nie.
+
+Klicke auf ein Ereignis, um eine Notiz für das Meeting zu öffnen, in der Uhrzeit, Ort und Teilnehmer schon eingetragen sind. Meeting-Notizen werden im Ordner `Meetings` gesichert. In denselben Einstellungen kannst du den Pfad ändern, die angezeigten Kalender auswählen und eine eigene Vorlage verwenden.
 
 ## Vorlagen {#templates}
 
@@ -75,7 +81,7 @@ Zum Beispiel:
 
 ### Eine Vorlage für Tagesnotizen {#a-template-for-daily-notes}
 
-Wähle eine Vorlage für Tagesnotizen unter **Einstellungen → Notizen → Tagesnotizen → Vorlage**. Platzhalter verwenden das Datum der jeweiligen Tagesnotiz.
+Wähle eine Vorlage für Tagesnotizen unter **Einstellungen → Kalender → Tagesnotizen → Vorlage**. Platzhalter verwenden das Datum der jeweiligen Tagesnotiz.
 
 ## Der Eingang {#the-inbox}
 

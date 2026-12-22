@@ -1,7 +1,7 @@
 ---
 title: 書き出し
 weight: 12
-description: HTML、PDF、EPUB、TextBundle、プレーンテキスト
+description: HTML、PDF、Word、PowerPoint、EPUB、TextBundle、プレーンテキスト
 ---
 
 **ファイル → 書き出す** を選択するか、**⇧⌘E** を押してPDFを書き出します。
@@ -10,6 +10,8 @@ description: HTML、PDF、EPUB、TextBundle、プレーンテキスト
 |---|---|
 | **HTML** | 画像を埋め込んだ単体のWebページ |
 | **PDF** | 書式付きのPDF書類 |
+| **DOCX** | Word書類 |
+| **PPTX** | PowerPointのプレゼンテーション（スライドの分け方は[プレゼンテーション](presenting)と同じ） |
 | **EPUB** | 画像を含む電子書籍 |
 | **TextBundle** | Markdownと画像を1つにまとめたパッケージ（多くのMarkdownアプリに対応） |
 | **プレーンテキスト** | Markdownの記号を除いたテキスト |
@@ -19,6 +21,10 @@ description: HTML、PDF、EPUB、TextBundle、プレーンテキスト
 これらの書き出しでは、書式、コードのハイライト、数式、画像が、すっきりしたライトなレイアウトで保たれます。
 
 ![PDFとして書き出した「Atlas Launch Plan」。見出し、引用、表、タスクリスト](/assets/screenshots/39-pdf-export.webp)
+
+## 複数のノートを1つの書類に {#several-notes-in-one-document}
+
+複数のノートを選択して **ファイル → 書き出す** を選ぶと、1つの書類にまとめられます。フォルダ、タグ、ビューを右クリックして **書き出す** を選ぶこともできます。TextBundleは1つのノートの書き出しでのみ使えます。
 
 ## キャンバス {#canvases}
 

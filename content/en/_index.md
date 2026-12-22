@@ -15,12 +15,12 @@ screenshot: { src: screenshots/01-main-window.webp, alt: "The main window in thr
 # Rows of text beside screenshots, alternating sides. `band` (dark or light) sets a row on a band of color; `button` links to a page; `tiles` are shown
 # under the row, each with a Heroicons icon from layouts/_partials/icon.html and linking to its `page` in the guide.
 rows:
-  - title: More room to think
+  - title: From idea to done
     band: dark
-    text: Lay out ideas that don't fit on a page, and add photos and sketches from your iPhone.
-    button: { text: See all the features, page: features.md }
+    text: "Turn your notes into a Kanban board. Drag a card when things move along, and the note keeps up."
+    button: { text: Explore Kanban boards, page: /kanban }
     shots:
-      - { src: screenshots/67-canvas.webp, alt: "A canvas planning a launch: a text card, two note cards, and a group holding a whiteboard photo and a checklist, joined by labelled arrows", card: true }
+      - { src: screenshots/69-kanban-board.webp, alt: "A Kanban board of blog posts in four columns, Idea, Drafting, Editing, and Published, with previews, due dates, and tags on the cards", card: true }
     tiles:
       - { icon: rectangle-group, page: guide/canvas.md, title: Canvases, text: "Arrange notes, text cards, and images on an endless board." }
       - { icon: device-phone-mobile, page: "guide/images.md#from-your-iphone-or-ipad", title: From your iPhone, text: "Take photos, scan documents, or sketch straight into a note." }

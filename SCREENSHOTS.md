@@ -34,7 +34,7 @@ Every screenshot the site needs, in order, kept in `assets/screenshots/`. Pages 
 | 29 | partial | The Agenda view: dated tasks and events grouped under Overdue, Today, Tomorrow and Next 7 days (cropped just above Later, without the divider on the right) | home |
 | 30 | partial | Note Info open on its Statistics tab: words, characters, paragraphs, read time, and the created and modified dates | finding.md |
 | 31 | partial | Note Info open on its Table of Contents tab, with the heading the cursor is in highlighted | finding.md |
-| 32 | partial | Settings → Notes: the Daily note path field with its hint, and the resulting path for today below it | daily-notes-and-inbox.md |
+| 32 | partial | Settings → Calendar: the Daily note path field with its hint, and the resulting path for today below it | daily-notes-and-inbox.md |
 | 34 | full app | The Garden Redesign note with a garden layout picture shown inline under a heading | images.md |
 | 35 | partial | Git letters M, A and U beside notes in the list, and dots on folders with changes in the sidebar | git.md |
 | 36 | partial | Changed-line marks in the margin: an orange bar beside a modified line, a green bar beside an added one, and a red triangle where lines were deleted | git.md |
@@ -57,7 +57,7 @@ Every screenshot the site needs, in order, kept in `assets/screenshots/`. Pages 
 | 54 | partial | New Note from Template open, listing Meeting, Book Review and Weekly Plan from the Templates folder | daily-notes-and-inbox.md |
 | 55 | partial | A flowchart drawn from a mermaid block, in the theme's colors, beside the same block being edited with its preview underneath | formatting.md |
 | 56 | partial | The sidebar calendar under the folders: October with dots under days that have daily notes, accent dots under days with dated tasks, today highlighted, and a picked day's daily note, tasks and events in the middle column | daily-notes-and-inbox.md |
-| 57 | partial | The sidebar with Work, This Week, Reading and Active views under Tasks and Agenda, each with its icon and count | views-and-tags.md |
+| 57 | partial | The sidebar with Work, This Week, Reading and Active views and the Blog board under Tasks and Agenda, each with its icon and count | views-and-tags.md |
 | 58 | partial | Three attachment cards in a note: an HTML page, a Python script and a PDF, each with its kind, size and a thumbnail | images.md |
 | 59 | partial | The Unused Attachments sheet listing three images and a PDF with thumbnails, sizes and dates, two of them ticked | images.md |
 | 60 | partial | The view editor: an icon and name, Tasks / Agenda / Notes, tag and folder chips, and a live preview listing the matching tasks with a count | views-and-tags.md |
@@ -69,6 +69,9 @@ Every screenshot the site needs, in order, kept in `assets/screenshots/`. Pages 
 | 66 | partial | The medium Today widget on the desktop, with a little of the wallpaper around it: the date (WED 4) beside an open task and an event due today, and the workspace name. Take it by hand (desktop widgets must be on: System Settings → Desktop & Dock → Show Widgets) | url-scheme.md, features |
 | 67 | partial | The Launch Board canvas (Projects/Atlas), fitted with ⇧1: the Atlas beta text card joined to the Atlas Launch Plan note card ("the plan"), and the From the design review group holding the whiteboard photo and a checklist, joined to the Meeting Notes card ("discussed in"); the editor column only | features |
 | 68 | partial | Typing "Printed the first copy of the cookbook :ta" below Ideas' list: the emoji list open under ":ta" with tada 🎉 highlighted; the editor column only | writing.md |
+| 69 | full app | The demo notes' Blog board, columns Idea, Drafting, Editing and Published, with previews, properties and tags on the cards and no note open | home, kanban, features |
+| 70 | full app | The same board with "Why I Moved My Notes to Plain Text" open in the editor beside it and its card highlighted in Drafting | kanban, views-and-tags.md |
+| 71 | partial | The view editor for the Blog board: Board picked, the Blog folder chip, Columns by status and the four column names | kanban, views-and-tags.md |
 
 ## Themes page
 

@@ -18,7 +18,7 @@ A small calendar is shown at the bottom of the sidebar. A dot under a day means 
 
 ### Where daily notes are saved
 
-By default, daily notes are named after the date and saved in a `Daily` folder: `Daily/2026-10-06.md`. You can change this in **Settings → Notes → Daily note path**, where text inside `{curly braces}` is a date format:
+By default, daily notes are named after the date and saved in a `Daily` folder: `Daily/2026-10-06.md`. You can change this in **Settings → Calendar → Daily note path**, where text inside `{curly braces}` is a date format:
 
 | Template | Today's note |
 |---|---|
@@ -27,7 +27,7 @@ By default, daily notes are named after the date and saved in a `Daily` folder: 
 | `Journal/{YYYY}/{MM} {MMMM}/{D}` | `Journal/2026/10 October/6.md` |
 | `{dddd, MMMM D, YYYY}` | `Tuesday, October 6, 2026.md` |
 
-![Settings → Notes with the Daily note path field and the resulting path for today](/assets/screenshots/32-settings-notes.webp)
+![Settings → Calendar with the Daily note path field and the resulting path for today](/assets/screenshots/32-settings-notes.webp)
 
 ### Date format codes
 
@@ -43,6 +43,12 @@ By default, daily notes are named after the date and saved in a `Daily` folder: 
 | `D` | Day | 6 |
 | `dddd` | Weekday | Tuesday |
 | `ddd` | Short weekday | Tue |
+
+## Calendar events and meeting notes
+
+Turn on **Settings → Calendar → Show calendar events** to see events from your Mac's calendar in Agenda and the sidebar calendar. Jetfold only reads your calendar and never changes it.
+
+Click an event to open a note for the meeting, with the time, location, and attendees already filled in. Meeting notes are saved in a `Meetings` folder. You can change the path, choose which calendars to show, and use your own template in the same settings.
 
 ## Templates
 
@@ -75,7 +81,7 @@ For example:
 
 ### A template for daily notes
 
-Choose a daily template in **Settings → Notes → Daily notes → Template**. Placeholders resolve to that daily note's date.
+Choose a daily template in **Settings → Calendar → Daily notes → Template**. Placeholders resolve to that daily note's date.
 
 ## The Inbox
 

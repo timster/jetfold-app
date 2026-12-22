@@ -10,12 +10,12 @@ guideButton: Anleitung lesen
 screenshot: { src: screenshots/01-main-window.webp, alt: "Das Hauptfenster mit drei Spalten: die Seitenleiste mit Ansichten, Ordnern und dem Kalender, die Notizen im Ordner Projects und die Notiz Garden Redesign mit einem Bild, einer Aufgabenliste und einem Tag" }
 
 rows:
-  - title: Mehr Raum zum Denken
+  - title: Von der Idee zum Ergebnis
     band: dark
-    text: Ordne Ideen an, die nicht auf eine Seite passen, und füge Fotos und Skizzen von deinem iPhone hinzu.
-    button: { text: Alle Funktionen ansehen, page: features.md }
+    text: "Mach aus deinen Notizen ein Kanban-Board. Zieh eine Karte weiter, wenn es vorangeht, und die Notiz zieht mit."
+    button: { text: Kanban-Boards entdecken, page: /kanban }
     shots:
-      - { src: screenshots/67-canvas.webp, alt: "Eine Leinwand zur Planung eines Starts: eine Textkarte, zwei Notizkarten und eine Gruppe mit einem Whiteboard-Foto und einer Checkliste, verbunden durch beschriftete Pfeile", card: true }
+      - { src: screenshots/69-kanban-board.webp, alt: "Ein Kanban-Board mit Blogbeiträgen in den vier Spalten Idea, Drafting, Editing und Published, mit Vorschauen, Fälligkeiten und Tags auf den Karten", card: true }
     tiles:
       - { icon: rectangle-group, page: guide/canvas.md, title: Leinwände, text: "Ordne Notizen, Textkarten und Bilder auf einer endlosen Fläche an." }
       - { icon: device-phone-mobile, page: "guide/images.md#from-your-iphone-or-ipad", title: Von deinem iPhone, text: "Mach Fotos, scanne Dokumente oder skizziere direkt in eine Notiz." }

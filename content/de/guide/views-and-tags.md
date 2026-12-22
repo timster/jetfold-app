@@ -1,7 +1,7 @@
 ---
 title: Ansichten und Tags
 weight: 3
-description: Aufgaben, Agenda, eigene Ansichten und Tags
+description: Aufgaben, Agenda, eigene Ansichten, Kanban-Boards und Tags
 ---
 
 Ansichten und Tags sammeln Notizen, Aufgaben und Daten aus allen deinen Ordnern. Ziehe Bereiche der Seitenleiste, um ihre Reihenfolge zu ändern.
@@ -37,9 +37,9 @@ Ansichten werden in **`.jetfold/views.json`** in deinem Notizordner gespeichert.
 }
 ```
 
-![Die Seitenleiste mit den Ansichten „Work“, „This Week“, „Reading“ und „Active“ unter „Aufgaben“ und „Agenda“, mit Symbolen und Anzahl](/assets/screenshots/57-custom-views.webp)
+![Die Seitenleiste mit den Ansichten „Work“, „This Week“, „Reading“, „Active“ und „Blog“ unter „Aufgaben“ und „Agenda“, mit Symbolen und Anzahl](/assets/screenshots/57-custom-views.webp)
 
-**`show`** ist `tasks`, `agenda` oder `notes` (Standard). **`icon`** ist der Name eines beliebigen SF Symbol.
+**`show`** ist `tasks`, `agenda`, `board` oder `notes` (Standard). Für ein Board gibt es außerdem **`groupBy`**, die Eigenschaft für die Spalten, und **`columns`**, ihre Reihenfolge, etwa `["Idea", "Drafting", "Published"]`. **`icon`** ist der Name eines beliebigen SF Symbol.
 
 Filter schränken ein, was eine Ansicht listet. Eine Notiz oder Zeile muss alle Filter erfüllen. Ein Filter mit einer Liste von Werten passt zu jedem dieser Werte:
 
@@ -56,6 +56,29 @@ Filter schränken ein, was eine Ansicht listet. Eine Notiz oder Zeile muss alle 
 | `sort` | Notizen nach `title`, `edited` oder `created` | `"sort": "title"` |
 
 Wenn Jetfold einen Teil der Datei nicht verwenden kann, erscheint in der Seitenleiste eine Zeile **views.json enthält Fehler** mit Details.
+
+## Kanban-Boards {#kanban-boards}
+
+Ein Board ist eine eigene Ansicht, die Notizen als Karten in Spalten zeigt. Die Spalten stammen aus einer [Eigenschaft](formatting#properties): Richten sie sich nach `status`, steht eine Notiz mit `status: drafting` in der Spalte „Drafting“.
+
+Wähle **Darstellung → Seitenleiste → Neue Ansicht …** und dann **Board**. Du kannst ein Board wie jede andere Ansicht filtern. Ein Filter nach Ordner oder Tag hält andere Notizen heraus.
+
+![Der Ansichtseditor mit der Auswahl „Board“, einem Ordnerfilter und den Namen von vier Spalten](/assets/screenshots/71-kanban-view-editor.webp)
+
+Zieh eine Karte in eine andere Spalte, um die Eigenschaft in der Notiz zu ändern. Notizen ohne diese Eigenschaft stehen in einer eigenen Spalte.
+
+![Eine Notiz, die neben dem Board im Editor geöffnet ist; die Karte ist in der Spalte Drafting hervorgehoben](/assets/screenshots/70-kanban-note.webp)
+
+- **Doppelklicke auf eine Karte**, um die Notiz in einem neuen Fenster zu öffnen.
+- **Leg eine Karte auf „Neue Spalte“ ab**, um mit ihr eine Spalte zu beginnen.
+- **Zieh eine Spalte** am Namen, um sie zu verschieben, oder klicke auf den Namen, um sie einzuklappen.
+- **Klicke mit der rechten Maustaste auf das Board**, um festzulegen, ob Karten Vorschauen, Tags und Eigenschaften zeigen.
+
+Neue Notizen werden in dem Ordner gesichert, nach dem das Board gefiltert ist. Tag und Eigenschaften des Boards sind schon eingetragen.
+
+## Ansichten in der Seitenleiste gruppieren {#grouping-a-view-in-the-sidebar}
+
+Wähle im Ansichtseditor unter **Gruppieren nach** (bei einem Board unter **Seitenleiste**) eine Eigenschaft, um ihre Werte in der Seitenleiste unter der Ansicht aufzulisten, zum Beispiel eine Zeile pro Kunde. Zieh Notizen auf einen Wert, um ihnen diese Eigenschaft zu geben.
 
 ## Tags in der Seitenleiste {#tags-in-the-sidebar}
 

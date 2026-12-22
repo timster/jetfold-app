@@ -1,6 +1,6 @@
 ---
 title: Funktionen
-description: "Alles, was Jetfold kann: ein Markdown-Editor mit Live-Vorschau, Links zwischen Notizen, Aufgaben und eine Agenda, Leinwände, Git-Verlauf, Exporte und mehr."
+description: "Alles, was Jetfold kann: ein Markdown-Editor mit Live-Vorschau, Links zwischen Notizen, Aufgaben und eine Agenda, Kanban-Boards, Leinwände, Git-Verlauf, Exporte und mehr."
 heading: Alles dabei
 intro: |
   Schnell, nativ und rund um reine Markdown-Dateien auf deinem Mac gebaut.
@@ -75,7 +75,20 @@ sections:
     shots:
       - { src: screenshots/08-stacked.webp, alt: Drei Tagesnotizen in der Liste ausgewählt und im Editor untereinander angezeigt, caption: Mehrere Notizen gleichzeitig bearbeiten }
       - { src: screenshots/05-sidebar.webp, alt: "Die Seitenleiste mit Ordnern, Notizzahlen und der Gruppe „Tags“", caption: Seitenleiste, width: 170 }
-      - { src: screenshots/57-custom-views.webp, alt: "Die Seitenleiste mit den Ansichten Work, This Week, Reading und Active", caption: Eigene Ansichten, width: 170 }
+      - { src: screenshots/57-custom-views.webp, alt: "Die Seitenleiste mit den Ansichten Work, This Week, Reading, Active und Blog", caption: Eigene Ansichten, width: 170 }
+
+  - id: boards
+    title: "Kanban-Boards"
+    text: "Sieh deine Notizen als Karten und zieh sie weiter, wenn die Arbeit vorangeht."
+    items:
+      - "Notizen öffnen sich neben dem Board"
+      - "Vorschauen, Tags und Eigenschaften auf den Karten"
+      - "Spalten aus jeder Eigenschaft, etwa Status oder Priorität"
+      - "Boards für einen Ordner, einen Tag oder alles"
+      - "Spalten durch Ziehen umordnen"
+    guide: { text: "Mehr über Kanban-Boards", page: /kanban }
+    shots:
+      - { src: screenshots/69-kanban-board.webp, alt: "Ein Kanban-Board mit Blogbeiträgen in den vier Spalten Idea, Drafting, Editing und Published, mit Vorschauen, Fälligkeiten und Tags auf den Karten", caption: "Kanban-Board" }
 
   - id: canvases
     title: Leinwände
@@ -97,6 +110,7 @@ sections:
     items:
       - Kurzbefehl für die heutige Notiz
       - Kalender mit Tagesnotizen und Fälligkeiten
+      - Kalenderereignisse deines Mac mit Meeting-Notizen
       - Vorlagen mit Datums-Platzhaltern
       - Text aus jeder App erfassen
       - "`jetfold://`-Links für andere Apps"
@@ -141,7 +155,9 @@ sections:
     text: Exportiere formatierte Dokumente inklusive Bildern oder präsentiere jede Notiz als Folien.
     items:
       - PDF und HTML mit eingebetteten Bildern
+      - Word und PowerPoint
       - EPUB
+      - Mehrere Notizen, ein Ordner oder ein Tag in einem Dokument
       - TextBundle und reiner Text
       - Vollbild-Folienpräsentationen
     guide: { text: Exportieren in der Anleitung, page: guide/exporting.md }

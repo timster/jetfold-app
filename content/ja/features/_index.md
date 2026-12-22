@@ -1,6 +1,6 @@
 ---
 title: 機能
-description: "Jetfoldでできること：ライブプレビュー付きのMarkdownエディタ、ノート間のリンク、タスクとアジェンダ、キャンバス、Gitの履歴、書き出しなど。"
+description: "Jetfoldでできること：ライブプレビュー付きのMarkdownエディタ、ノート間のリンク、タスクとアジェンダ、カンバンボード、キャンバス、Gitの履歴、書き出しなど。"
 heading: すべてそろっています
 intro: |
   高速でネイティブ。Mac上のプレーンなMarkdownファイルを中心に作られています。
@@ -75,7 +75,20 @@ sections:
     shots:
       - { src: screenshots/08-stacked.webp, alt: リストで3つのデイリーノートを選択し、エディタに続けて表示した様子, caption: 複数ノートの同時編集 }
       - { src: screenshots/05-sidebar.webp, alt: "フォルダ、ノート数、タググループがあるサイドバー", caption: サイドバー, width: 170 }
-      - { src: screenshots/57-custom-views.webp, alt: "Work、This Week、Reading、Activeのビューがあるサイドバー", caption: カスタムビュー, width: 170 }
+      - { src: screenshots/57-custom-views.webp, alt: "Work、This Week、Reading、Active、Blogのビューがあるサイドバー", caption: カスタムビュー, width: 170 }
+
+  - id: boards
+    title: "カンバンボード"
+    text: "ノートをカードとして並べ、進み具合に合わせてドラッグできます。"
+    items:
+      - "ボードの横でノートを開ける"
+      - "カードにプレビュー、タグ、プロパティを表示"
+      - "ステータスや優先度など、どのプロパティでも列に"
+      - "フォルダ、タグ、またはすべてのノートのボード"
+      - "ドラッグで列を並べ替え"
+    guide: { text: "カンバンボードについて詳しく", page: /kanban }
+    shots:
+      - { src: screenshots/69-kanban-board.webp, alt: "ブログ記事のカンバンボード。Idea、Drafting、Editing、Publishedの4つの列に、プレビュー、期限、タグの付いたカードが並んでいる", caption: "カンバンボード" }
 
   - id: canvases
     title: キャンバス
@@ -141,7 +154,9 @@ sections:
     text: 画像を含めた書式付き文書として書き出したり、どのノートもスライドとして発表したりできます。
     items:
       - 画像埋め込みのPDFとHTML
+      - WordとPowerPoint
       - EPUB
+      - 複数のノート、フォルダ、タグを1つの書類に
       - TextBundleとプレーンテキスト
       - フルスクリーンのスライド発表
     guide: { text: ガイドの「書き出し」, page: guide/exporting.md }
@@ -163,3 +178,4 @@ sections:
       - { src: screenshots/04-conflict.webp, alt: "「このノートはディスク上で変更されました」バーと、「自分の変更を残す」「ディスクのバージョンを使う」ボタン", caption: 競合解決バー }
       - { src: screenshots/59-unused-attachments.webp, alt: 画像とPDFが並ぶ「使われていない添付ファイル」シート, caption: 使われていない添付ファイル }
 ---
+      - Macのカレンダーのイベントとミーティングノート

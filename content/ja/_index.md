@@ -10,12 +10,12 @@ guideButton: ガイドを読む
 screenshot: { src: screenshots/01-main-window.webp, alt: "3列レイアウトのメインウインドウ：ビュー、フォルダ、カレンダーがあるサイドバー、Projectsフォルダのノート、画像とタスクリストとタグがあるGarden Redesignノート" }
 
 rows:
-  - title: 考えるためのスペースを広く
+  - title: アイデアから完成まで
     band: dark
-    text: 1ページに収まらないアイデアを並べたり、iPhoneから写真やスケッチを追加したりできます。
-    button: { text: すべての機能を見る, page: features.md }
+    text: "ノートをカンバンボードに。進んだらカードをドラッグするだけで、ノートにも反映されます。"
+    button: { text: カンバンボードを見る, page: /kanban }
     shots:
-      - { src: screenshots/67-canvas.webp, alt: "公開を計画するキャンバス：テキストカード、2つのノートカード、ホワイトボードの写真とチェックリストを含むグループがラベル付きの矢印でつながっている", card: true }
+      - { src: screenshots/69-kanban-board.webp, alt: "ブログ記事のカンバンボード。Idea、Drafting、Editing、Publishedの4つの列に、プレビュー、期限、タグの付いたカードが並んでいる", card: true }
     tiles:
       - { icon: rectangle-group, page: guide/canvas.md, title: キャンバス, text: ノート、テキストカード、画像を果てしないボードに並べられます。 }
       - { icon: device-phone-mobile, page: "guide/images.md#from-your-iphone-or-ipad", title: iPhoneから, text: 写真撮影、書類スキャン、スケッチをそのままノートに追加できます。 }

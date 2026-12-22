@@ -1,10 +1,16 @@
-{{- /* Used by the features page (content/<lang>/features/_index.md): the intro, then one section per entry in the `sections` front matter, with its text beside its screenshots (the text remains in view while they scroll), and the download button at the end. */ -}}
+{{- /* Used by the features page (content/<lang>/features/_index.md) and the Kanban page (content/<lang>/kanban/_index.md): the intro, a `screenshot` if there is one, then one section per entry in the `sections` front matter, with its text beside its screenshots (the text remains in view while they scroll), and the download button at the end. */ -}}
 {{ define "main" }}
 <div class="mx-auto max-w-6xl">
-  <div class="prose prose-lg prose-jetfold">
+  <div class="prose prose-lg prose-jetfold max-w-none">
     <h1>{{ .Params.heading | default .Title }}</h1>
-    {{ with .Params.intro }}<p>{{ . | $.RenderString }}</p>{{ end }}
+    {{ with .Params.intro }}<p class="max-w-prose">{{ . | $.RenderString }}</p>{{ end }}
   </div>
+
+  {{- with .Params.screenshot }}
+  <div class="prose-jetfold mt-12">
+    {{ partial "shot.html" (dict "shot" . "page" $) }}
+  </div>
+  {{- end }}
 
   {{- range .Params.sections }}
   <section class="mt-12 grid gap-12 border-t border-rule pt-12 md:grid-cols-3">

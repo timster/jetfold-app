@@ -10,12 +10,12 @@ guideButton: Leer la guía
 screenshot: { src: screenshots/01-main-window.webp, alt: "La ventana principal con tres columnas: la barra lateral con vistas, carpetas y el calendario, las notas de la carpeta Projects y la nota Garden Redesign con una imagen, una lista de tareas y una etiqueta" }
 
 rows:
-  - title: Más espacio para pensar
+  - title: De la idea al resultado
     band: dark
-    text: Organiza ideas que no caben en una página y añade fotos y bocetos desde tu iPhone.
-    button: { text: Ver todas las funciones, page: features.md }
+    text: "Convierte tus notas en un tablero Kanban. Arrastra una tarjeta cuando algo avance y la nota se pone al día."
+    button: { text: Descubre los tableros Kanban, page: /kanban }
     shots:
-      - { src: screenshots/67-canvas.webp, alt: "Un lienzo para planificar un lanzamiento: una tarjeta de texto, dos tarjetas de notas y un grupo con una foto de una pizarra y una lista, unidos por flechas con etiquetas", card: true }
+      - { src: screenshots/69-kanban-board.webp, alt: "Un tablero Kanban de entradas de blog en cuatro columnas, Idea, Drafting, Editing y Published, con previsualizaciones, fechas límite y etiquetas en las tarjetas", card: true }
     tiles:
       - { icon: rectangle-group, page: guide/canvas.md, title: Lienzos, text: "Coloca notas, tarjetas de texto e imágenes en un tablero infinito." }
       - { icon: device-phone-mobile, page: "guide/images.md#from-your-iphone-or-ipad", title: Desde tu iPhone, text: "Haz fotos, escanea documentos o dibuja directamente en una nota." }
